@@ -1,0 +1,20 @@
+/* New app/web-app theme collection. The legacy six .wthm/.athm themes are untouched. */
+html[data-cd-app-theme="cashdublo-blue"] {
+  color-scheme: dark;
+  --cd-background: #0A1120; --cd-surface: #121C30; --cd-raised: #182642;
+  --cd-text: #EEF3FB; --cd-text-muted: #8FA3C4; --cd-border: #1F3050;
+  --cd-accent: #3B82F6; --cd-accent-active: #5EA0F8; --cd-accent-text: #0A1120;
+  --ink: var(--cd-text); --muted: var(--cd-text-muted); --paper: var(--cd-background);
+  --white: var(--cd-surface); --lime: var(--cd-accent); --coral: var(--cd-accent-active);
+  --line: var(--cd-border); --deep: var(--cd-raised);
+}
+html[data-cd-app-theme="cashdublo-blue"] body { background: var(--cd-background); color: var(--cd-text); }
+html[data-cd-app-theme="cashdublo-blue"] .hero,
+html[data-cd-app-theme="cashdublo-blue"] footer { background: var(--cd-raised); color: var(--cd-text); }
+html[data-cd-app-theme="cashdublo-blue"] .card,
+html[data-cd-app-theme="cashdublo-blue"] .cd-card { background: var(--cd-surface); color: var(--cd-text); border-color: var(--cd-border); }
+html[data-cd-app-theme="cashdublo-blue"] .card p,
+html[data-cd-app-theme="cashdublo-blue"] .intro,
+html[data-cd-app-theme="cashdublo-blue"] .note { color: var(--cd-text-muted); }
+html[data-cd-app-theme="cashdublo-blue"] a { text-decoration-color: var(--cd-accent); }
+html[data-cd-app-theme="cashdublo-blue"] :focus-visible { outline-color: var(--cd-accent-active); }
