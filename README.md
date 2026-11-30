@@ -88,3 +88,7 @@ production website — a Vercel production site, a Cloudflare
 production site, or a production site on any other service —
 belongs in the "cashtheblow.com production servers" folder,
 labeled with the name of its service.
+
+## New CashDublo Blue web-app theme
+
+The five web-app front-end pages now opt into a separate CashDublo Blue app-facing theme through `assets/cashdublo-blue-webapps.css`. The legacy six-theme `.wthm` / `.athm` shelf remains unchanged. The public marketing-site pages retain their existing design. The static HTML pages use the shared CSS-variable renderer; Tamagui 3 itself is not installed in this repository. See `themes/README.md`.

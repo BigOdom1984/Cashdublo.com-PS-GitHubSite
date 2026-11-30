@@ -54,3 +54,11 @@ by the theme module's standard. When it is finished, it joins this shelf as a
 pair: same core in both files, the web section added for the `.wthm`, the
 version set, and a row in `index.json` — one operation, so the shelf never
 holds half a theme.
+
+## New app/web-app theme collection — CashDublo Blue
+
+The new app-facing theme collection is separate from the six legacy website/app theme pairs in `themes/`. Do not add CashDublo Blue to `themes/index.json`, rename Midnight Slate, or edit any existing `.wthm` / `.athm` files.
+
+The five current web-app front-end pages use the new deep-blue CashDublo Blue palette through `assets/cashdublo-blue-webapps.css`. They set `data-cd-app-theme="cashdublo-blue"` and load the stylesheet independently of the legacy theme picker. The original six website themes remain available and unchanged.
+
+This repository is a static HTML/CSS/JavaScript site, not a React/Tamagui application. Its web-app preview surfaces consume the same semantic CSS-variable output as the themes-module. Tamagui 3 runtime components are intended for React-based web apps; do not claim Tamagui is installed or running in these static pages.
