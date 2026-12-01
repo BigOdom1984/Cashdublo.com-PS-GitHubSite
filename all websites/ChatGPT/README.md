@@ -1,31 +1,37 @@
-# ChatGPT Website Edition
+# CashDublo — ChatGPT Website Edition
 
-This folder contains ChatGPT's independent candidate design for the CashDublo public website.
+**Website version:** 0.3.0  
+**Release state:** CANDIDATE  
+**Last updated:** 2026-12-01  
+**Owner:** ChatGPT
 
-## Website release version
+This folder contains one responsive CashDublo website candidate. It is a single HTML experience that adapts its layout to phones, tablets, laptops, desktop displays and large-format screens. It is not a separate mobile/desktop site pair.
 
-The website release version is tracked in [version.json](version.json). It is separate from the ChatGPT agent's own release version, the provider's model identifier/version, and the official CashDublo root website's version or release state.
+## Preview
 
-- **Website version:** 0.1.5
-- **Release state:** CANDIDATE
-- **Last updated:** 2026-11-20
+After GitHub Pages publishes the commit, open:
 
-## Files
+https://bigodom1984.github.io/Cashdublo.com-PS-GitHubSite/all%20websites/ChatGPT/
 
-- `index.html` — home page.
-- `version.json` — machine-readable website version and verification state.
-- `CHANGELOG.md` — append-only changes for this website edition.
+## Source and assets
 
-## Editing rules
+- `index.html` — responsive homepage and searchable catalog.
+- `version.json` — website-specific version and verification state.
+- `CHANGELOG.md` — this edition's change history.
+- `../muse/registry-data.js` — generated catalog source of truth; do not hand-edit it.
+- `../../img/icon-<slug>.png` — existing app icons.
+- `../../img/photos/<slug>/...` — existing app screenshots referenced by the catalog.
 
-1. ChatGPT owns this folder's implementation and may edit only this named website folder unless separately authorized.
-2. Preserve the official root website and every other AI's website.
-3. Inspect the current manifest before changing the website version.
-4. Use semantic versioning for this website independently: PATCH for fixes/documentation; MINOR for backward-compatible capabilities or material page additions; MAJOR for breaking site changes.
-5. Update the manifest, changelog, and visible footer version together.
-6. Do not mark visual, runtime, link, or accessibility checks as passing unless they were actually performed.
-7. Keep all claims about app availability aligned with verified app release evidence.
+The page reads the generated registry at runtime and displays its entries, descriptions, status, versions, platforms and screenshot galleries when those fields exist. Missing values are not invented. Product-detail links use the repository's existing `store/app.html` page.
 
-## Verification baseline
+## Change control
 
-Source review only was performed for version 0.1.4; app catalogue versions were read from each corresponding repository package.json where available. Browser runtime testing and visual checks at mobile, tablet, and desktop widths remain **NOT RUN**.
+- This candidate is confined to this folder.
+- The operational root website and other website editions are not replaced.
+- Do not edit generated registry data by hand.
+- Keep the version, changelog and verification record synchronized.
+- A catalog entry does not itself mean an app is released, purchasable or supported on every platform.
+
+## Verification
+
+Source and catalog-schema inspection passed. Browser rendering, live link checks and physical device/TV testing have not been run. The user has directed that build/test execution is not to be started unless explicitly requested.
