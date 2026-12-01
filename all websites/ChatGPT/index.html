@@ -1,269 +1,77 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Layout - CashDublo</title>
-<meta name="description" content="The CashDublo webserver's layout: the front ends, the back ends, and the online app store being built - each piece in its place.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101a17">
+<title>CashDublo — Independent apps. More room to choose.</title>
+<meta name="description" content="Explore CashDublo apps, games, tools, modules and projects. Independent software, built with purpose.">
 <style>
-  :root{
-    --gold:#d4af37;
-    --gold-light:#f0d47a;
-    --bg:#0a0a0a;
-    --card:#161616;
-    --card-border:#2b2b2b;
-    --text:#f2ead2;
-    --muted:#b8b09a;
-  }
-  *{box-sizing:border-box;}
-  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5;}
-  header{text-align:center;padding:44px 16px 8px;}
-  header img.logo{width:min(420px,82vw);height:auto;display:block;margin:0 auto;}
-  header .tagline{color:var(--gold);font-size:1.25rem;font-weight:600;margin:14px 0 4px;letter-spacing:.04em;}
-  header .sub{color:var(--muted);margin:0 auto;max-width:560px;font-size:1rem;}
-  header nav{margin-top:16px;}
-  header nav a{color:var(--gold);text-decoration:none;font-weight:600;margin:0 10px;}
-  header nav a:hover{text-decoration:underline;}
-  .door-note{max-width:720px;margin:22px auto 0;background:var(--card);border:1px solid var(--card-border);border-radius:14px;padding:16px 18px;text-align:center;}
-  .door-note p{margin:0 0 8px;color:var(--muted);}
-  .door-note p:last-child{margin-bottom:0;}
-  .door-note a{color:var(--gold);text-decoration:none;font-weight:600;}
-  main{max-width:1080px;margin:0 auto;padding:28px 16px 8px;}
-  section.block{margin-top:40px;}
-  section.block:first-child{margin-top:8px;}
-  h2.section-title{color:var(--gold);text-align:center;font-size:1.35rem;margin:0 0 6px;}
-  p.section-sub{color:var(--muted);text-align:center;margin:0 auto 18px;max-width:640px;}
-  .stack{display:flex;flex-direction:column;gap:22px;}
-  .card{background:var(--card);border:1px solid var(--card-border);border-radius:14px;padding:22px 20px;display:flex;flex-direction:column;}
-  .card-head{display:flex;gap:16px;align-items:center;flex-wrap:wrap;}
-  .card img.icon{width:104px;height:104px;border-radius:22px;display:block;flex:0 0 auto;}
-  .card-head-text{flex:1;min-width:200px;text-align:left;}
-  .card h3{margin:0 0 4px;font-size:1.3rem;color:var(--text);text-align:left;}
-  .card .version{color:var(--gold);font-size:.9rem;margin:0;}
-  .card p.desc{margin:14px 0 10px;color:var(--muted);font-size:.98rem;text-align:left;}
-  .card ul.caps{margin:0 0 12px;padding:0 0 0 18px;text-align:left;color:var(--text);font-size:.92rem;}
-  .card ul.caps li{margin:0 0 5px;}
-  .card p.why{margin:0 0 6px;color:var(--muted);font-size:.92rem;font-style:italic;text-align:left;}
-  .card .note{color:#7d7867;font-size:.8rem;margin:10px 0 0;text-align:center;}
-  .demo-box{margin-top:18px;border-top:1px solid var(--card-border);padding-top:16px;text-align:center;}
-  .dl-btn{display:inline-block;background:var(--gold);color:#111;font-weight:700;text-decoration:none;padding:11px 22px;border-radius:9px;font-size:1rem;min-width:170px;}
-  .dl-btn:hover{background:var(--gold-light);}
-  .dl-btn.disabled{background:#2e2e2e;color:#8f8a7a;pointer-events:none;}
-  .updates-box{background:var(--card);border:1px solid var(--card-border);border-radius:14px;padding:22px 20px;text-align:center;max-width:720px;margin:0 auto;}
-  .updates-box p{margin:0 0 10px;color:var(--muted);}
-  .updates-box p:last-child{margin-bottom:0;}
-  .updates-box a{color:var(--gold);text-decoration:none;font-weight:600;}
-  .updates-box a:hover{text-decoration:underline;}
-  footer{text-align:center;padding:40px 16px 34px;color:var(--muted);font-size:.95rem;}
-  footer .thanks{max-width:560px;margin:0 auto 10px;}
-  footer a{color:var(--gold);text-decoration:none;}
-  footer a:hover{text-decoration:underline;}
-  footer .links{margin:6px 0;}
-  footer .links span.sep{margin:0 8px;color:#55503f;}
-  footer .brand{margin-top:18px;color:var(--gold);font-weight:700;letter-spacing:.06em;}
-</style>
-</head>
+:root{color-scheme:dark;--bg:#101a17;--panel:#192621;--panel2:#20312a;--ink:#f3f5ed;--muted:#b4c2b8;--lime:#c9ed72;--mint:#a8dbc0;--line:#34463c;--max:1760px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit}button,input{font:inherit}
+.shell{width:min(var(--max),calc(100% - clamp(28px,6vw,112px)));margin-inline:auto}
+header{position:sticky;top:0;z-index:20;background:#101a17ed;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.top{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-size:1.45rem;font-weight:950;letter-spacing:-.07em;text-decoration:none}.brand span{color:var(--lime)}
+nav{display:flex;align-items:center;gap:clamp(12px,2.5vw,30px)}nav a{text-decoration:none;color:var(--muted);font-size:.92rem;font-weight:750}nav a:hover{color:var(--lime)}
+.menu{display:none;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:9px 13px;border-radius:10px}
+.hero{padding:clamp(64px,9vw,150px) 0 clamp(54px,7vw,100px);background:radial-gradient(ellipse 55% 90% at 90% 0%,#31543b 0%,transparent 70%),linear-gradient(135deg,#14251e,#101a17 68%)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.7fr);gap:clamp(30px,6vw,100px);align-items:center}
+.eyebrow,.kicker{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--lime);font-weight:900}
+h1{font-size:clamp(3.3rem,8.5vw,8.8rem);line-height:.91;letter-spacing:-.085em;max-width:1050px;margin:20px 0 26px}
+.hero p{max-width:680px;color:#d1ddd3;font-size:clamp(1.05rem,1.6vw,1.3rem)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:13px 19px;border-radius:10px;background:var(--lime);color:#172019;font-weight:900}.btn.ghost{background:transparent;border:1px solid #80958a;color:var(--ink)}
+.hero-mark{border:1px solid #6e8978;border-radius:28px;padding:clamp(22px,3vw,42px);background:#1a2b23aa;min-height:300px;display:flex;flex-direction:column;justify-content:space-between}
+.mark{font-size:clamp(5rem,12vw,11rem);line-height:.8;font-weight:1000;letter-spacing:-.14em;color:var(--lime)}.hero-mark p{font-size:.92rem;color:#d1ddd3;margin:30px 0 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-block:1px solid var(--line)}.stat{background:var(--bg);padding:22px 16px;text-align:center}.stat strong{display:block;font-size:clamp(1.6rem,3vw,2.5rem);color:var(--lime);line-height:1.1}.stat span{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-weight:800}
+section{padding:clamp(58px,7vw,105px) 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:30px}.section-head h2{font-size:clamp(2.4rem,5.4vw,5rem);line-height:.96;letter-spacing:-.075em;margin:10px 0 0}.section-head p{max-width:520px;color:var(--muted);margin:0}
+.catalog{background:#14211b}.catalog-tools{display:grid;grid-template-columns:minmax(220px,1fr) auto;gap:14px;align-items:center;margin:26px 0 18px}
+.search{width:100%;border:1px solid var(--line);background:#0f1914;color:var(--ink);border-radius:12px;padding:14px 16px;outline:none}.search:focus{border-color:var(--lime);box-shadow:0 0 0 3px #c9ed7222}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.filter{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:8px 13px;border-radius:999px;font-size:.84rem;font-weight:800;cursor:pointer}.filter[aria-pressed="true"],.filter:hover{background:var(--lime);border-color:var(--lime);color:#172019}
+.results-line{display:flex;justify-content:space-between;gap:14px;align-items:center;color:var(--muted);font-size:.88rem;margin:10px 0 18px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(17px,2vw,25px);display:flex;flex-direction:column;gap:12px;container-type:inline-size}
+.card-head{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:center}
+.iconbox{width:72px;height:72px;border-radius:17px;background:var(--panel2);display:grid;place-items:center;color:var(--lime);font-size:1.35rem;font-weight:950;overflow:hidden}.iconbox img{width:100%;height:100%;object-fit:cover}
+.card h3{font-size:clamp(1.02rem,5.5cqw,1.35rem);line-height:1.12;letter-spacing:-.035em;margin:0;overflow-wrap:anywhere}
+.category{display:inline-flex;align-self:flex-start;background:#2a3b30;color:var(--mint);border-radius:999px;padding:4px 9px;font-size:.68rem;font-weight:900;text-transform:uppercase;letter-spacing:.1em}
+.card .tagline{font-weight:800;color:#e2eadf;margin:0}.card .desc{color:var(--muted);font-size:.91rem;margin:0;white-space:pre-line}
+.meta{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.meta span{font-size:.72rem;color:#d4e0d5;border:1px solid #405448;border-radius:7px;padding:4px 7px}
+.shots{display:flex;gap:9px;overflow-x:auto;padding:3px 0 8px;scroll-snap-type:x mandatory;scrollbar-width:thin}.shots img{height:190px;width:auto;max-width:78%;object-fit:contain;border-radius:10px;border:1px solid var(--line);scroll-snap-align:start;background:#0d1511}
+.card-link{display:inline-flex;align-self:flex-start;margin-top:4px;text-decoration:none;color:var(--lime);font-weight:900;font-size:.9rem}.card-link:hover{text-decoration:underline}
+.empty{grid-column:1/-1;padding:45px 20px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:16px}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,7vw,100px);align-items:start}.about h2{font-size:clamp(2.5rem,5vw,4.8rem);line-height:.96;letter-spacing:-.075em;margin:12px 0}.about p{color:var(--muted);max-width:760px}
+.callout{background:var(--lime);color:#172019;padding:clamp(28px,5vw,65px);border-radius:22px;display:flex;align-items:center;justify-content:space-between;gap:30px}.callout h2{font-size:clamp(2.3rem,5vw,4.8rem);line-height:.96;letter-spacing:-.075em;margin:0;max-width:850px}.callout p{font-weight:750;max-width:360px}
+footer{border-top:1px solid var(--line);padding:35px 0 48px;color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot a{color:var(--lime);text-decoration:none}
+@media(min-width:1800px){body{font-size:18px}.cards{grid-template-columns:repeat(4,minmax(0,1fr))}.card{padding:28px}.card-head{grid-template-columns:86px minmax(0,1fr)}.iconbox{width:86px;height:86px}.shots img{height:230px}}
+@media(min-width:2600px){:root{--max:2200px}.cards{grid-template-columns:repeat(5,minmax(0,1fr))}h1{font-size:clamp(8rem,7vw,12rem)}}
+@media(max-width:1050px){.hero-grid{grid-template-columns:1fr}.hero-mark{min-height:220px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.catalog-tools{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:14px}}
+@media(max-width:680px){.shell{width:calc(100% - 30px)}.top{min-height:66px}.top nav{display:none}.menu{display:inline-flex}.hero{padding-top:55px}.stats{grid-template-columns:1fr}.stat{padding:16px}.cards{grid-template-columns:1fr}.card-head{grid-template-columns:64px minmax(0,1fr)}.iconbox{width:64px;height:64px}.about{grid-template-columns:1fr}.callout{display:block}.callout p{margin-bottom:0}.shots img{height:175px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style></head>
 <body>
-<header>
-  <img class="logo" src="../../img/cashdublo-logo.png" alt="CashDublo" decoding="async" fetchpriority="high">
-  <p class="tagline">The Layout</p>
-  <p class="sub">The webserver's own layout, worn by this page: the front ends, the back ends, and the online app store CashDublo is building - each piece in its place.</p>
-  <nav>
-    <a href="https://bigodom1984.github.io/">Home</a>
-    <a href="https://bigodom1984.github.io/apps.html">The Apps</a>
-    <a href="apps.html">All apps in this edition</a>
-    <a href="rss-receiver.html">RSS Receiver</a>
-    <a href="privacy.html">Privacy</a>
-  </nav>
-  <div class="door-note">
-    <p>This page is laid out the way the production webserver lays out its own page - the same black-and-gold card stack - so the plan and the server read the same way.</p>
-    <p><a href="https://cashdublo.vercel.app/">Visit the webserver</a></p>
-  </div>
-</header>
-<main>
-  <section class="block">
-    <h2 class="section-title">The webserver</h2>
-    <p class="section-sub">One address the CashDublo apps talk to for their updates and the CashDublo AI.</p>
-    <div class="stack">
-      <div class="card">
-        <div class="card-head">
-          <div class="card-head-text">
-            <h3>CashDublo Server</h3>
-            <p class="version">The back end &middot; cashdublo.vercel.app</p>
-          </div>
-        </div>
-        <p class="desc">The production server. Every CashDublo app checks in here for its updates, its license, and its AI - one server, one address, every app fed from the same place.</p>
-        <ul class="caps">
-          <li>App updates and the CashDublo AI door</li>
-          <li>The license, location, voice, and store doors</li>
-          <li>The module package the apps read - 78 modules in one file</li>
-        </ul>
-        <p class="why">Why have it: nothing ships alone - the apps, the site, and the store all draw from this one well.</p>
-        <div class="demo-box">
-          <a class="dl-btn" href="https://cashdublo.vercel.app/">Visit the webserver</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block">
-    <h2 class="section-title">Front ends</h2>
-    <p class="section-sub">The pages people see - the site, the showcase, and the web apps.</p>
-    <div class="stack">
-      <div class="card">
-        <div class="card-head">
-          <div class="card-head-text">
-            <h3>The Main Website</h3>
-            <p class="version">The hub &middot; bigodom1984.github.io</p>
-          </div>
-        </div>
-        <p class="desc">The front door of the whole house. The main site links out to every front end and to the back end, and it is the workshop where the pages are built before they move to their own clean addresses.</p>
-        <ul class="caps">
-          <li>Links to the front ends and the back end, each in its own segment</li>
-          <li>The app pages, the store pages, and the course</li>
-          <li>The house themes live here as files any page can wear</li>
-        </ul>
-        <p class="why">Why have it: one hub, honestly labelled - what is live says so, and what is still being built says that too.</p>
-        <div class="demo-box">
-          <a class="dl-btn" href="https://bigodom1984.github.io/">Open the main website</a>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-head">
-          <div class="card-head-text">
-            <h3>The Showcase</h3>
-            <p class="version">The apps catalog &middot; front end</p>
-          </div>
-        </div>
-        <p class="desc">Every CashDublo app on one page - what each one does, what it can do, and why it is worth having. The showcase stands on GitHub Pages, with a mirror on Cloudflare Pages.</p>
-        <ul class="caps">
-          <li>Every app, in the webserver's card layout</li>
-          <li>Rendered pictures from each app's own design files until real screenshots replace them</li>
-        </ul>
-        <p class="why">Why have it: a visitor can read the whole shelf in one scroll and know what each app is for.</p>
-        <div class="demo-box">
-          <a class="dl-btn" href="https://bigodom1984.github.io/front-ends.html">See the front ends</a>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-head">
-          <div class="card-head-text">
-            <h3>The Web Apps</h3>
-            <p class="version">Nine web editions &middot; built</p>
-          </div>
-        </div>
-        <p class="desc">The apps, rebuilt to open in a browser. Nine web editions are built; most have no live address yet, and Travel Journal Web stands dormant until its turn comes.</p>
-        <ul class="caps">
-          <li>The same apps, the same jobs, in the browser</li>
-          <li>Each web app wears the house themes from the hub's theme files</li>
-        </ul>
-        <p class="why">Why have it: an app that opens anywhere - no install, no store, just the address.</p>
-        <div class="demo-box">
-          <a class="dl-btn" href="https://bigodom1984.github.io/front-ends.html">See the front ends</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block">
-    <h2 class="section-title">Back ends</h2>
-    <p class="section-sub">The machinery behind the doors - the production server and its offline twin.</p>
-    <div class="stack">
-      <div class="card">
-        <div class="card-head">
-          <div class="card-head-text">
-            <h3>The Production Server</h3>
-            <p class="version">Live &middot; the doors</p>
-          </div>
-        </div>
-        <p class="desc">The back end itself: a row of doors, each doing one job - updates, the AI, licenses, location, voice credits, and the store. It is live now; its newest build, the store doors, is being switched on.</p>
-        <ul class="caps">
-          <li>One door file can hold many doors, so the plan's door limit is never the boss</li>
-          <li>Service switches let the owner turn a door off in plain words</li>
-          <li>The offline copy below mirrors it for testing</li>
-        </ul>
-        <p class="why">Why have it: the apps never talk to a page - they talk to doors, and doors do not need to be pretty, they need to answer.</p>
-      </div>
-      <div class="card">
-        <div class="card-head">
-          <div class="card-head-text">
-            <h3>The Offline Server</h3>
-            <p class="version">The Production Emulator &middot; testing</p>
-          </div>
-        </div>
-        <p class="desc">The same server, copied to run on Cash's own machines as a background service. Desktop apps on the same computer connect to it for testing - same doors, same shapes, test keys only. Production has no same-machine door.</p>
-        <ul class="caps">
-          <li>Runs with the machine, no window open</li>
-          <li>The full server snapshot rides inside it, refreshed as the server grows</li>
-        </ul>
-        <p class="why">Why have it: every change is proven at home before it ever faces the live doors.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="block">
-    <h2 class="section-title">The online app store</h2>
-    <p class="section-sub">The store CashDublo is building - its own shelf, its own delivery, no middleman.</p>
-    <div class="stack">
-      <div class="card">
-        <div class="card-head">
-          <div class="card-head-text">
-            <h3>The App Store</h3>
-            <p class="version">Being built &middot; the shelf</p>
-          </div>
-        </div>
-        <p class="desc">CashDublo's own store: the apps on one shelf, sold and delivered by the house itself. The store's back end is built; the shelf fills as the apps are placed on it.</p>
-        <ul class="caps">
-          <li>One shelf for every CashDublo app</li>
-          <li>Licenses granted and checked by the server's license doors</li>
-        </ul>
-        <p class="why">Why have it: the house sells its own work in its own store, on its own terms.</p>
-      </div>
-      <div class="card">
-        <div class="card-head">
-          <div class="card-head-text">
-            <h3>The Store Back End</h3>
-            <p class="version">Built &middot; switching on with the server update</p>
-          </div>
-        </div>
-        <p class="desc">Three doors do the store's work: the catalog door shows the shelf, the package door delivers an app in pieces so a drop never loses the whole download, and the master ledger records every delivery until it lands.</p>
-        <ul class="caps">
-          <li>Catalog: the shelf, computed from the real packages - sizes and contents never typed by hand</li>
-          <li>Package: delivery in pieces, each piece checked</li>
-          <li>Ledger: every delivery written down until it is complete</li>
-        </ul>
-        <p class="why">Why have it: delivery that does not fail quietly - if a download drops, the ledger knows exactly where it stopped.</p>
-      </div>
-      <div class="card">
-        <div class="card-head">
-          <div class="card-head-text">
-            <h3>The Store App</h3>
-            <p class="version">In the build queue &middot; Android</p>
-          </div>
-        </div>
-        <p class="desc">The store as an app on the phone - the same shelf and the same doors, carried in a pocket. It stands in the build queue behind the training app's Mac face, the password vault's Android shell, and Darkweb Surfer.</p>
-        <p class="why">Why have it: the store where the apps live - on the phone itself.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="block">
-    <h2 class="section-title">How it fits together</h2>
-    <div class="updates-box">
-      <p>The apps talk to the back end. The front ends show the work. The store delivers the apps.</p>
-      <p>One source of truth for every fact - a version, a price, a status - and every page reads from it, so no page ever tells a different story from its neighbor.</p>
-      <p><a href="https://bigodom1984.github.io/">Back to the hub</a></p>
-    </div>
-  </section>
+<header><div class="shell top"><a class="brand" href="#home">CASH<span>DUBLO</span></a><nav aria-label="Main navigation"><a href="#catalog">Explore</a><a href="#about">About</a><a href="https://github.com/BigOdom1984/Cashdublo.com-PS-GitHubSite">Source</a></nav><button class="menu" type="button" onclick="document.getElementById('catalog').scrollIntoView({behavior:'smooth'})">Explore catalog ↓</button></div></header>
+<main id="home">
+<section class="hero"><div class="shell hero-grid"><div><div class="eyebrow">Independent software · Built with purpose</div><h1>More useful tools.<br>More room to choose.</h1><p>Explore the CashDublo collection — apps, games, tools, modules and ideas built around real-world use, creative freedom and thoughtful technology.</p><div class="hero-actions"><a class="btn" href="#catalog">Explore the collection</a><a class="btn ghost" href="#about">Our approach</a></div></div><aside class="hero-mark" aria-label="CashDublo brand"><div class="mark">CD.</div><p>Change the World One App at a Time.</p></aside></div></section>
+<div class="stats shell"><div class="stat"><strong id="total-count">—</strong><span>Catalog entries</span></div><div class="stat"><strong id="image-count">—</strong><span>Screen previews</span></div><div class="stat"><strong>One</strong><span>Responsive experience</span></div></div>
+<section class="catalog" id="catalog"><div class="shell"><div class="section-head"><div><div class="kicker">The collection</div><h2>Find what moves you.</h2></div><p>Browse the current CashDublo catalog. Product descriptions, platforms, versions, status labels and screen previews are drawn from the published catalog data; missing details are left unstated.</p></div><div class="catalog-tools"><input class="search" id="search" type="search" placeholder="Search apps, games, tools and ideas…" aria-label="Search the catalog"><div class="results-line"><span id="results-count">Loading catalog…</span><span>Sort: A–Z</span></div></div><div class="filters" id="filters" aria-label="Filter by category"></div><div class="cards" id="cards" aria-live="polite"></div></div></section>
+<section class="shell about" id="about"><div><div class="kicker">The idea behind it</div><h2>Independent by design.</h2></div><div><p>CashDublo is an independent software and product ecosystem. The goal is to make useful digital tools, give people clear information, and create more room for developers and customers to choose what works for them.</p><p>Catalog entries can represent products at different stages. A listing is not a promise that an app is released, available in every store, or supported on every device. Check the status and platform details shown on each entry.</p></div></section>
+<section class="shell"><div class="callout"><div><h2>Useful ideas deserve room to grow.</h2><p>Built independently. Designed to keep choice in the hands of people.</p></div><a class="btn" href="#catalog">Browse the catalog ↑</a></div></section>
 </main>
-<footer>
-  <p class="thanks">Thanks for stopping by. Everything on this page is a real piece of the house, labelled with its true state - live, built, or still being built.</p>
-  <p class="links"><a href="https://bigodom1984.github.io/">Home</a><span class="sep">&middot;</span><a href="https://github.com/BigOdom1984">GitHub</a><span class="sep">&middot;</span><a href="https://instagram.com/cashdublo">Instagram</a><span class="sep">&middot;</span><a href="mailto:cash.dublo@gmail.com">cash.dublo@gmail.com</a></p>
-  <p class="brand">CASHDUBLO</p>
-  <p><small>ChatGPT website edition &middot; v0.2.0 &middot; Updated 2026-11-20 - this page rebuilt in the webserver's layout on the President's order.</small></p>
-</footer>
-</body>
-</html>
+<footer><div class="shell foot"><div><strong>CashDublo LLC</strong><br>Independent software. Built with purpose.</div><div><a href="#home">Back to top</a> · <a href="https://github.com/BigOdom1984/Cashdublo.com-PS-GitHubSite">GitHub source</a></div><div>© 2026 CashDublo LLC</div></div></footer>
+<script src="../muse/registry-data.js"></script>
+<script>
+(function(){
+"use strict";
+var data=Array.isArray(window.CD_MUSE_APPS)?window.CD_MUSE_APPS.slice():[];
+var cards=document.getElementById("cards"),filters=document.getElementById("filters"),search=document.getElementById("search"),count=document.getElementById("results-count"),selected="all",term="";
+function esc(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function title(v){return String(v||"").replace(/[-_]/g," ").replace(/\b\w/g,function(c){return c.toUpperCase();});}
+function initials(v){return String(v||"CD").replace(/[^\p{L}\p{N} ]/gu," ").trim().split(/\s+/).slice(0,2).map(function(x){return x[0]||"";}).join("").toUpperCase()||"CD";}
+function makeFilters(){var cats=Array.from(new Set(data.map(function(x){return x.category||"other";}))).sort();var items=[["all","All"]].concat(cats.map(function(c){return [c,title(c)];}));filters.innerHTML=items.map(function(x){return '<button class="filter" type="button" data-category="'+esc(x[0])+'" aria-pressed="'+(x[0]==="all")+'">'+esc(x[1])+'</button>';}).join("");filters.addEventListener("click",function(e){var b=e.target.closest("button[data-category]");if(!b)return;selected=b.dataset.category;filters.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",String(x===b));});render();});}
+function card(a){var slug=String(a.slug||"").replace(/[^a-z0-9-]/gi,"");var icon=slug?'../../img/icon-'+encodeURIComponent(slug)+'.png':"";var shots=(Array.isArray(a.screenshots)?a.screenshots:[]).filter(Boolean);var chips=[];if(a.version)chips.push("Version "+a.version);if(a.status)chips.push(a.status);(a.platforms||[]).forEach(function(p){chips.push(p);});var gallery=shots.length?'<div class="shots">'+shots.map(function(src,i){return '<img loading="lazy" src="../../'+esc(src)+'" alt="'+esc(a.display_name)+' screen '+(i+1)+' of '+shots.length+'" onerror="this.hidden=true">';}).join("")+'</div>':"";var detail='../../store/app.html?app='+encodeURIComponent(slug);return '<article class="card"><div class="card-head"><div class="iconbox">'+esc(initials(a.display_name))+(icon?'<img loading="lazy" src="'+icon+'" alt="" onerror="this.remove()">':"")+'</div><h3>'+esc(a.display_name||"Untitled entry")+'</h3></div><span class="category">'+esc(title(a.category||"other"))+'</span>'+(a.tagline?'<p class="tagline">'+esc(a.tagline)+'</p>':"")+(a.description?'<p class="desc">'+esc(a.description)+'</p>':"")+gallery+(chips.length?'<div class="meta">'+chips.map(function(x){return '<span>'+esc(x)+'</span>';}).join("")+'</div>':"")+'<a class="card-link" href="'+esc(detail)+'">Open catalog details ↗</a></article>';}
+function render(){var visible=data.filter(function(a){var cat=a.category||"other";var hay=[a.display_name,a.tagline,a.description,a.category,(a.platforms||[]).join(" ")].join(" ").toLowerCase();return (selected==="all"||cat===selected)&&(!term||hay.indexOf(term)>=0);});visible.sort(function(a,b){return String(a.display_name||"").localeCompare(String(b.display_name||""));});cards.innerHTML=visible.length?visible.map(card).join(""):'<div class="empty">No catalog entries match that search. Try another word or category.</div>';count.textContent=visible.length+" of "+data.length+" entries";}
+if(!data.length){count.textContent="Catalog data could not be loaded.";cards.innerHTML='<div class="empty">The catalog feed is unavailable right now. Please refresh in a moment.</div>';return;}
+document.getElementById("total-count").textContent=data.length;
+document.getElementById("image-count").textContent=data.reduce(function(n,a){return n+(Array.isArray(a.screenshots)?a.screenshots.length:0);},0);
+makeFilters();search.addEventListener("input",function(){term=search.value.trim().toLowerCase();render();});render();
+})();
+</script></body></html>
