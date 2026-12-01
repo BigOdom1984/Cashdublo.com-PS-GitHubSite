@@ -1,28 +1,28 @@
 {
   "product": "CashDublo ChatGPT website edition",
-  "website_version": "0.3.0",
+  "website_version": "0.2.0",
   "version_scheme": "semver",
   "release_status": "CANDIDATE",
-  "release_date": "2026-12-01",
-  "last_updated": "2026-12-01",
+  "release_date": "2026-11-20",
+  "last_updated": "2026-11-20",
   "owner": "ChatGPT",
   "version_scope": "This website folder only; separate from the AI agent release version and provider/model version.",
   "change_summary": [
-    "Replaced the previous layout with one responsive CashDublo discovery website for phones, tablets, desktops and large displays.",
-    "Connected the page to the generated 161-entry catalog registry; catalog details are not manually duplicated.",
-    "Reused existing app icons and all catalog screenshot paths from the site repository.",
-    "Added live search, category filters, alphabetical ordering and responsive catalog cards.",
-    "Kept the operational root website unchanged; this remains a review candidate."
+    "Rebuilt the homepage in the production webserver's layout (black-and-gold card stack) on the President's order: the webserver, the front ends, the back ends, and the online app store, each piece labelled with its true state.",
+    "Preserved the candidate site\u2019s own navigation by preventing shared-header replacement and adding consistent navigation to the RSS preview.",
+    "Replaced vague app-card copy with repository-backed descriptions, added direct source-repository links, and marked Cash Portfolio as BETA based on its README.",
+    "Fixed catalogue note styling, clarified unverified app release/store links, and restored the existing founder artwork on the homepage.",
+    "Synchronized app catalogue version labels with verified package.json versions from each app repository.",
+    "Marked Apple2Player UNVERIFIED because its source version could not be confirmed.",
+    "Kept the website edition version separate from every individual app version."
   ],
   "verification": {
     "source_review": "PASS",
-    "catalog_schema_review": "PASS",
-    "responsive_source_review": "PASS",
+    "responsive_source_review": "NOT RUN",
     "browser_runtime": "NOT RUN",
     "mobile_visual": "NOT RUN",
     "tablet_visual": "NOT RUN",
     "desktop_visual": "NOT RUN",
-    "tv_large_format_visual": "NOT RUN",
     "live_link_check": "NOT RUN"
   }
 }
