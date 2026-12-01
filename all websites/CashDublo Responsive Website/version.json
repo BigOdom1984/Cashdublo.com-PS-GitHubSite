@@ -1,0 +1,22 @@
+{
+  "product": "CashDublo Responsive Website",
+  "website_version": "0.1.0",
+  "version_scheme": "semver",
+  "release_status": "CANDIDATE",
+  "release_date": "2026-12-01",
+  "last_updated": "2026-12-01",
+  "owner": "CashDublo LLC",
+  "change_summary": [
+    "Created as a separate website in its own folder; the existing ChatGPT website folder is restored unchanged.",
+    "One responsive HTML experience for phone, tablet, desktop, ultrawide and large-format displays.",
+    "Reads the generated 161-entry catalog registry and existing catalog screenshot references.",
+    "Includes search, category filters and catalog detail links."
+  ],
+  "verification": {
+    "github_source_saved": "PASS",
+    "catalog_registry_schema_review": "PASS",
+    "browser_runtime": "NOT RUN",
+    "responsive_device_visual_qa": "NOT RUN",
+    "live_link_check": "NOT RUN"
+  }
+}
