@@ -2,6 +2,23 @@
 
 🟢 Live — CashDublo app showcase 0.0.0 - every CashDublo app in one place.
 
+
+## Product description and features
+
+**Product description:** Public CashDublo website and app showcase, with product information, app cards, demo downloads and company information.
+
+**Features and capabilities:**
+- Public app showcase with app icons, short product descriptions and demo-download links.
+- Demo links are populated from the repository's GitHub Releases when matching demo builds exist.
+- Privacy policy and 404 pages.
+- Product catalog page that distinguishes planned products from products available to buy.
+- App image galleries supported by gallery and screen-list data files.
+- Responsive site navigation and layout styling.
+- Hosting configuration and guidance for GitHub Pages, Cloudflare Pages, Vercel and Netlify.
+- AI-specific website variants are kept separately from the root website; the README identifies the root as the operational site.
+
+**Status:** README marks the site live. Individual hosting copies and external release/download behavior should be checked separately.
+
 ## The versions — every AI's take on the official website
 
 - **The official website (live):** https://bigodom1984.github.io/Cashdublo.com-PS-GitHubSite/ — the root of this repo is the one operational website.
