@@ -7,7 +7,7 @@
 - Source blob SHA: 58456701002efe09878c83084c7b5640b6a4efc0
 - Source table: `apps`
 - Destination repository: BigOdom1984/Cashdublo.com-PS-GitHubSite
-- Copy status: COPIED; awaiting independent read-back verification
+- Copy status: VERIFIED — all 26 catalog fields independently read back and matched on 2026-12-04
 
 This file preserves the exact structured app-catalog values formerly held centrally. It is a migration backup, not a claim that the repository's complete requirements, feature history, manuals, or changelog have been migrated. The central SQL record must remain until the destination copy is read back and reconciled.
 
