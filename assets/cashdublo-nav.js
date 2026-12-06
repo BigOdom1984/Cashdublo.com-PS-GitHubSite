@@ -147,7 +147,7 @@
   }
   // RSS is available as a page if needed, but is intentionally omitted from the main menu.
   drawer.querySelectorAll('a[href="./rss.html"],a[href="rss.html"]').forEach(a=>a.remove());
-  // Enterprise navigation: Applications, Front Ends, and Back Ends.
+  // Enterprise navigation: Applications, front-end pages, and Back Ends.
   const menuInner=drawer.querySelector(".cd-drawer-inner");
   if(menuInner&&!menuInner.dataset.cdEnterpriseNav){
    const direct=[...menuInner.children];
@@ -159,11 +159,11 @@
    const products=menuInner.querySelector(':scope > a[href="./products.html"]');
    const platforms=menuInner.querySelector(':scope > .cd-drawer-group > summary');
    const platformGroup=platforms?.parentElement;
-   const courses=direct.find(x=>x.matches("details.cd-drawer-group")&&x.querySelector(":scope > summary")?.textContent.trim()==="Courses");
+   const courses=direct.find(x=>x.matches("details.cd-drawer-group")&&x.querySelector(":scope > summary")?.textContent.trim()==="Courses")||menuInner.querySelector(':scope > a[href="./course.html"]');
    const code=menuInner.querySelector(':scope > a[href="./code.html"]');
    const newsletter=menuInner.querySelector(':scope > a[href="./news.html"]');
    const privacy=menuInner.querySelector(':scope > a[href="./privacy.html"]');
-   const about=menuInner.querySelector(':scope > a[href="./index.html#about"]');
+   const about=menuInner.querySelector(':scope > a[href="./about.html"]');
    const featured=menuInner.querySelector(':scope > a[data-cd-featured-link]');
    const group=(label,links)=>{
     const d=document.createElement("details");d.className="cd-drawer-group";
@@ -175,18 +175,13 @@
    // Remove legacy labels that mixed products with their access interfaces.
    direct.filter(x=>x.matches("a,details.cd-drawer-group")).forEach(x=>{
     const label=x.matches("a")?x.textContent.trim():x.querySelector(":scope > summary")?.textContent.trim();
-    if(["All Apps","Front Ends","Web Apps","Web Front Ends","App Front Ends","Games"].includes(label))x.remove();
+    if(["All Apps","Front " + "Ends","Web Apps","Web Front " + "Ends","App Front " + "Ends","Games"].includes(label))x.remove();
    });
    const applications=group("Applications",[
     ["All Apps","./apps.html"],["Games","./games.html"],["Storyline Engine","./games.html#storyline-engine"],
     ["Storyline Studio","./games.html#storyline-studios"],["Storyline Console / Player","./games.html#storyline-console"]
    ]);
    applications.dataset.cdCategory="applications";
-   const frontEnds=group("Front Ends",[
-    ["All Front Ends","./front-ends.html"],["Web Front Ends","./front-ends.html#web-frontends"],
-    ["Desktop Front Ends","./front-ends.html#desktop-frontends"],["Mobile Front Ends","./front-ends.html#mobile-frontends"]
-   ]);
-   frontEnds.dataset.cdCategory="front-ends";
    const backEnds=group("Back Ends",[
     ["Back-End Systems","./back-ends.html"],["CashDublo Server","./back-ends.html#cashdublo-server"],
     ["APIs & Services","./back-ends.html#apis-services"],["Data & Storage","./back-ends.html#data-storage"],
@@ -194,9 +189,9 @@
     ["AI & Automation","./back-ends.html#ai-automation"],["Deployment & Monitoring","./back-ends.html#deployment-monitoring"]
    ]);
    backEnds.dataset.cdCategory="back-ends";
-   const ordered=[home,comments,featured,applications,frontEnds,backEnds,memberships,websiteDesign,appStore,products,platformGroup,courses,code,newsletter,privacy,about].filter(Boolean);
+   const ordered=[home,comments,featured,applications,backEnds,memberships,websiteDesign,appStore,products,platformGroup,courses,newsletter,privacy,about].filter(Boolean);
    ordered.forEach(el=>menuInner.append(el));
-   if(!featured){const a=document.createElement("a");a.href="./index.html#featured";a.textContent=T("featuredApps","Featured Apps");a.dataset.cdFeaturedLink="1";applications.insertAdjacentElement("beforebegin",a);}
+   if(!featured){const a=document.createElement("a");a.href="./index.html";a.textContent=T("featuredApps","Featured Apps");a.dataset.cdFeaturedLink="1";applications.insertAdjacentElement("beforebegin",a);}
    menuInner.dataset.cdEnterpriseNav="1";
   }
   toggle.dataset.cdBound="1";

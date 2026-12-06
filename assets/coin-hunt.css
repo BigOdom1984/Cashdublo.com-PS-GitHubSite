@@ -1,0 +1,32 @@
+/* CashDublo Coin Hunt — game styles. The counter chip lives inside the
+ * green header bar (see header-bar.css for the bar layout); coins sit
+ * beside content, never over it. */
+.cd-hunt-chip{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:4px 11px;border:1px solid #78958a;border-radius:999px;background:#28534d;color:#fffdf8;font:inherit;font-weight:850;cursor:pointer;touch-action:manipulation;white-space:nowrap;flex:0 0 auto}
+.cd-hunt-chip:hover,.cd-hunt-chip:focus-visible{background:#35645c}
+.cd-hunt-chip:focus-visible{outline:3px solid #c9ed72;outline-offset:2px}
+.cd-hunt-chip svg{width:19px;height:19px;flex:0 0 auto}
+.cd-hunt-chip-n{font-size:.85rem}
+.cd-coin{display:inline-grid;place-items:center;width:34px;height:34px;margin:2px 4px;padding:0;border:0;border-radius:50%;background:transparent;cursor:pointer;vertical-align:middle;touch-action:manipulation;animation:cd-coin-bob 2.6s ease-in-out infinite}
+.cd-coin svg{width:30px;height:30px;filter:drop-shadow(0 2px 3px #0004)}
+.cd-coin:hover svg,.cd-coin:focus-visible svg{transform:scale(1.15)}
+.cd-coin:focus-visible{outline:3px solid #c9ed72;outline-offset:1px}
+@keyframes cd-coin-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@media (prefers-reduced-motion: reduce){.cd-coin{animation:none}}
+.cd-hunt-overlay{position:fixed;inset:0;z-index:2000;background:rgba(23,45,43,.45);display:flex;align-items:flex-start;justify-content:center;padding:18px 12px;overflow:auto}
+.cd-hunt-overlay[hidden]{display:none}
+.cd-hunt-card{position:relative;width:min(480px,100%);background:#fffdf8;color:#20302a;border:1.5px solid #b39b5e;border-radius:18px;box-shadow:0 18px 38px #0005;padding:20px}
+.cd-hunt-x{position:absolute;top:8px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:transparent;font-size:1.5rem;line-height:1;color:#7c5d36;cursor:pointer}
+.cd-hunt-h{margin:0 30px 4px 0;font-size:1.35rem}
+.cd-hunt-progress{margin:0 0 12px;font-weight:850;color:#28534d}
+.cd-hunt-card h3{margin:16px 0 6px;font-size:1.02rem}
+.cd-hunt-card p{margin:0 0 8px;line-height:1.45}
+.cd-hunt-ladder{list-style:none;margin:6px 0;padding:0}
+.cd-hunt-ladder li{display:flex;justify-content:space-between;gap:10px;border:1px solid #d8d4c9;border-radius:12px;padding:9px 12px;margin:6px 0;font-weight:700}
+.cd-hunt-ladder li em{font-style:normal;font-weight:850;color:#8a6d1f}
+.cd-hunt-ladder li.cd-hunt-on{border-color:#b39b5e;background:#fdf6e0}
+.cd-hunt-ladder li.cd-hunt-on em{color:#28534d}
+.cd-hunt-redeem,.cd-hunt-saved,.cd-hunt-reg-note{font-size:.9rem;color:#596d68}
+.cd-hunt-form label{display:block;margin:10px 0;font-weight:700}
+.cd-hunt-form input{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:10px 12px;border:1.5px solid #b39b5e;border-radius:12px;font:inherit;background:#fff}
+.cd-hunt-start,.cd-hunt-logout{margin-top:10px;border:0;border-radius:999px;padding:10px 18px;background:#28534d;color:#fffdf8;font:inherit;font-weight:850;cursor:pointer}
+.cd-hunt-logout{background:transparent;color:#28534d;border:1.5px solid #28534d}

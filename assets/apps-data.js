@@ -3,2215 +3,1408 @@
  * the registry only; a field the registry does not carry stays empty.
  */
 window.CD_APPS = {
- "ai2aisync": {
-  "slug": "ai2aisync",
-  "group": "ai2ai-sync",
-  "name": "AI to AI Sync",
-  "version": "0.0.0",
-  "status": "Standing record",
-  "platforms": [
-   "Android",
-   "Mac"
-  ],
-  "category": "Development Only",
-  "subcategories": [
-   "records"
-  ],
-  "families": [
-   "Apple",
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=ai2ai-sync",
+ "ace-of-the-sky": {
+  "category": "game",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [
+   "Android"
+  ],
   "frontEnd": {
    "type": "preview",
-   "url": "front-ends/preview-ai2aisync.html"
+   "url": "front-ends/preview-ace-of-the-sky.html"
   },
-  "langBuilds": []
- },
- "voice-model": {
-  "slug": "voice-model",
-  "group": "your-voice-model",
-  "name": "Build your own voice",
-  "version": "0.1.0",
-  "status": "In build",
+  "group": "ace-of-the-sky",
+  "langBuilds": [],
+  "name": "Ace of the Sky",
   "platforms": [
    "Android"
   ],
-  "category": "model",
+  "slug": "ace-of-the-sky",
+  "status": "In build",
   "subcategories": [],
+  "version": "0.7.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "ai-calorie-tracker": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=your-voice-model",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
    "type": "preview",
-   "url": "front-ends/preview-voice-model.html"
+   "url": "front-ends/preview-ai-calorie-tracker.html"
   },
-  "langBuilds": []
- },
- "marvin": {
-  "slug": "marvin",
-  "group": "marvin",
-  "name": "Marvin",
-  "version": "0.3.0",
-  "status": "In build",
-  "platforms": [
-   "Android",
-   "web"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=marvin",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "page",
-   "url": "front-ends/marvin-web.html"
-  },
-  "langBuilds": []
- },
- "pictureglobe": {
-  "slug": "pictureglobe",
-  "group": "pictureglobe",
-  "name": "Your photos on a globe",
-  "version": "0.1.1",
-  "status": "In build",
+  "group": "ai-calorie-tracker",
+  "langBuilds": [],
+  "name": "AI Calorie Tracker",
   "platforms": [
    "Android"
   ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=pictureglobe",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-pictureglobe.html"
-  },
-  "langBuilds": []
- },
- "mixology": {
-  "slug": "mixology",
-  "group": "mixology",
-  "name": "Mixology",
-  "version": "0.4.0",
+  "slug": "ai-calorie-tracker",
   "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=mixology",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-mixology.html"
-  },
-  "langBuilds": []
- },
- "hit-record": {
-  "slug": "hit-record",
-  "group": "hit-record",
-  "name": "Hit Record",
-  "version": "0.3.0",
-  "status": "In build",
-  "platforms": [
-   "Android",
-   "web"
-  ],
-  "category": "app",
   "subcategories": [
-   "music",
-   "educational"
+   "health"
   ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=hit-record",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-hit-record.html"
-  },
-  "langBuilds": []
- },
- "testra-accuracy": {
-  "slug": "testra-accuracy",
-  "group": "testra-accuracy",
-  "name": "Testra Accuracy",
-  "version": "0.2.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [
-   "educational"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=testra-accuracy",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-testra-accuracy.html"
-  },
-  "langBuilds": []
- },
- "dear-idea": {
-  "slug": "dear-idea",
-  "group": "dear-idea",
-  "name": "Dear Idea",
-  "version": "0.3.0",
-  "status": "In build",
-  "platforms": [
-   "Android",
-   "iOS"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=dear-idea",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-dear-idea.html"
-  },
-  "langBuilds": []
- },
- "go": {
-  "slug": "go",
-  "group": "go",
-  "name": "GO",
-  "version": "0.3.0",
-  "status": "In build",
-  "platforms": [
-   "Android",
-   "iOS"
-  ],
-  "category": "app",
-  "subcategories": [
-   "travel"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=go",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-go.html"
-  },
-  "langBuilds": []
- },
- "travel-journal": {
-  "slug": "travel-journal",
-  "group": "travel-journal",
-  "name": "Travel Journal",
-  "version": "0.3.0",
-  "status": "In build",
-  "platforms": [
-   "Android",
-   "iOS",
-   "web"
-  ],
-  "category": "app",
-  "subcategories": [
-   "travel"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=travel-journal",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "page",
-   "url": "front-ends/travel-journal-web.html"
-  },
-  "langBuilds": []
- },
- "say": {
-  "slug": "say",
-  "group": "say",
-  "name": "SAY",
-  "version": "0.2.4",
-  "status": "In build",
-  "platforms": [
-   "Android",
-   "iOS"
-  ],
-  "category": "app",
-  "subcategories": [
-   "educational"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=say",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-say.html"
-  },
-  "langBuilds": []
- },
- "tts-widget": {
-  "slug": "tts-widget",
-  "group": "ttswidget",
-  "name": "TTS Widget",
-  "version": "0.5.0",
-  "status": "In build",
-  "platforms": [
-   "Android",
-   "iOS"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=ttswidget",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-tts-widget.html"
-  },
-  "langBuilds": []
- },
- "player": {
-  "slug": "player",
-  "group": "player",
-  "name": "Player",
-  "version": "0.4.4",
-  "status": "In build",
-  "platforms": [
-   "Android",
-   "iOS"
-  ],
-  "category": "app",
-  "subcategories": [
-   "music"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=player",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-player.html"
-  },
-  "langBuilds": []
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
  "ai-cash-portfolio": {
-  "slug": "ai-cash-portfolio",
-  "group": "ai-cash-portfolio",
-  "name": "AI Cash Portfolio",
-  "version": "0.4.5",
-  "status": "Beta, big change in progress",
-  "platforms": [
-   "Android",
-   "iOS",
-   "web"
-  ],
   "category": "app",
-  "subcategories": [
-   "finance"
-  ],
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=ai-cash-portfolio",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
   "frontEnd": {
    "type": "preview",
    "url": "front-ends/preview-ai-cash-portfolio.html"
   },
-  "langBuilds": []
- },
- "cash-portfolio": {
-  "slug": "cash-portfolio",
-  "group": "cash-portfolio",
-  "name": "Cash Portfolio",
-  "version": "0.4.5",
-  "status": "Beta, big change in progress",
+  "group": "ai-cash-portfolio",
+  "langBuilds": [],
+  "name": "AI Cash Portfolio",
   "platforms": [
    "Android",
    "iOS",
    "web"
   ],
-  "category": "app",
+  "slug": "ai-cash-portfolio",
+  "status": "Beta, big change in progress",
   "subcategories": [
    "finance"
   ],
+  "version": "0.4.5",
+  "webStore": "apps/ai-cash-portfolio.html",
+  "webVersion": true
+ },
+ "ai-credit-dashboard": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple",
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-ai-credit-dashboard.html"
+  },
+  "group": "ai-credit-dashboard",
+  "langBuilds": [],
+  "name": "AI Credit Dashboard",
+  "platforms": [
+   "Android",
+   "iOS"
+  ],
+  "slug": "ai-credit-dashboard",
+  "status": "In build",
+  "subcategories": [
+   "finance"
+  ],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "ai-dj-model": {
+  "category": "model",
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cash-portfolio",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-cash-portfolio.html"
-  },
-  "langBuilds": []
- },
- "apple2player": {
-  "slug": "apple2player",
-  "group": "apple2player",
-  "name": "Apple2Player for Mac",
-  "version": "0.0.0",
-  "status": "In build",
-  "platforms": [
-   "Mac",
-   "Windows"
-  ],
-  "category": "app",
-  "subcategories": [
-   "music"
-  ],
-  "families": [
-   "Apple"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=apple2player-mac",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-apple2player.html"
-  },
-  "langBuilds": []
- },
- "dear-idea-desktop": {
-  "slug": "dear-idea-desktop",
-  "group": "dear-idea-desktop",
-  "name": "Dear Idea for Mac and Windows",
-  "version": "0.0.0",
-  "status": "Builds and stable",
-  "platforms": [
-   "Mac",
-   "Windows"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Apple",
-   "Windows"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=dear-idea-desktop",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-dear-idea-desktop.html"
-  },
-  "langBuilds": []
- },
- "github-hq": {
-  "slug": "github-hq",
-  "group": "github-hq-dashboard",
-  "name": "GitHub HQ",
-  "version": "0.0.0",
-  "status": "In build",
-  "platforms": [
-   "Mac"
-  ],
-  "category": "Development Only",
-  "subcategories": [
-   "dashboard"
-  ],
-  "families": [
-   "Apple"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=github-hq-dashboard",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-github-hq.html"
-  },
-  "langBuilds": []
- },
- "script-installer": {
-  "slug": "script-installer",
-  "group": "script-installer",
-  "name": "Script Installer",
-  "version": "0.0.0",
-  "status": "In build",
-  "platforms": [
-   "Mac"
-  ],
-  "category": "Development Only",
-  "subcategories": [
-   "utility"
-  ],
-  "families": [
-   "Apple"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=script-installer",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-script-installer.html"
-  },
-  "langBuilds": []
- },
- "change-app-icons": {
-  "slug": "change-app-icons",
-  "group": "change-app-icons",
-  "name": "Change App Icons",
-  "version": "0.0.0",
-  "status": "In build",
-  "platforms": [
-   "Mac",
-   "Windows"
-  ],
-  "category": "Development Only",
-  "subcategories": [
-   "utility"
-  ],
-  "families": [
-   "Apple",
-   "Windows"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=change-app-icons",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-change-app-icons.html"
-  },
-  "langBuilds": []
- },
- "cashdublo-coder": {
-  "slug": "cashdublo-coder",
-  "group": "cashdublo-coder",
-  "name": "CashDublo Coder",
-  "version": "0.0.0",
-  "status": "In build",
-  "platforms": [
-   "Mac",
-   "Windows"
-  ],
-  "category": "tool",
-  "subcategories": [],
-  "families": [
-   "Apple",
-   "Windows"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-coder",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-cashdublo-coder.html"
-  },
-  "langBuilds": []
- },
- "translator": {
-  "slug": "translator",
-  "group": "app-translator",
-  "name": "App Translator",
-  "version": "0.0.0",
-  "status": "In build",
-  "platforms": [
-   "Mac"
-  ],
-  "category": "Development Only",
-  "subcategories": [
-   "utility"
-  ],
-  "families": [
-   "Apple"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=app-translator",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
    "type": "none",
    "url": null
   },
-  "langBuilds": []
- },
- "build-manager": {
-  "slug": "build-manager",
-  "group": "build-manager",
-  "name": "Build Manager",
-  "version": "0.0.0",
-  "status": "In build",
+  "group": "ai-dj-model",
+  "langBuilds": [],
+  "name": "AI DJ Model",
   "platforms": [
    "Android"
   ],
-  "category": "Development Only",
-  "subcategories": [
-   "builder",
-   "dashboard"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=build-manager",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-build-manager.html"
-  },
-  "langBuilds": []
- },
- "rebuild-all": {
-  "slug": "rebuild-all",
-  "group": "rebuild-all",
-  "name": "Rebuild-All",
-  "version": "0.0.0",
+  "slug": "ai-dj-model",
   "status": "In build",
-  "platforms": [
-   "Mac"
-  ],
-  "category": "Development Only",
   "subcategories": [
-   "utility"
+   "music"
   ],
-  "families": [
-   "Apple"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=rebuild-all",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-rebuild-all.html"
-  },
-  "langBuilds": []
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
- "podedpro": {
-  "slug": "podedpro",
-  "group": "podedpro",
-  "name": "Podedpro Ios",
-  "version": "0.2.0",
-  "status": "In build",
-  "platforms": [
-   "iOS"
-  ],
+ "ai-lawyer": {
   "category": "app",
-  "subcategories": [],
-  "families": [
-   "Apple"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=podedpro-ios",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [
+   "Android"
+  ],
   "frontEnd": {
    "type": "preview",
-   "url": "front-ends/preview-podedpro.html"
+   "url": "front-ends/preview-ai-lawyer.html"
   },
-  "langBuilds": []
- },
- "galaxy-repeat": {
-  "slug": "galaxy-repeat",
-  "group": "galaxy-repeat",
-  "name": "Galaxy Repeat",
-  "version": "0.9.1",
-  "status": "Builds and stable",
+  "group": "ai-lawyer",
+  "langBuilds": [],
+  "name": "AI Lawyer: the app face of the Copyright Infringement Module and the Legal Kit's contingency Response Builder",
   "platforms": [
    "Android"
   ],
-  "category": "app",
-  "subcategories": [
-   "creative"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=galaxy-repeat",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-galaxy-repeat.html"
-  },
-  "langBuilds": []
- },
- "best-mac-file-manager": {
-  "slug": "best-mac-file-manager",
-  "group": "best-mac-file-manager",
-  "name": "Best Mac File Manager",
-  "version": "0.1.3",
+  "slug": "ai-lawyer",
   "status": "In build",
-  "platforms": [
-   "Mac"
-  ],
-  "category": "app",
   "subcategories": [
-   "utility"
-  ],
-  "families": [
-   "Apple"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=best-mac-file-manager",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-best-mac-file-manager.html"
-  },
-  "langBuilds": []
- },
- "patent-it": {
-  "slug": "patent-it",
-  "group": "patent-it",
-  "name": "Patent It!",
-  "version": "0.1.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [
-   "educational",
    "business"
   ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=patent-it",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-patent-it.html"
-  },
-  "langBuilds": []
- },
- "crash-catcher": {
-  "slug": "crash-catcher",
-  "group": "crash-catcher",
-  "name": "Crash Catcher",
-  "version": "0.3.1",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "Development Only",
-  "subcategories": [
-   "testing"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=crash-catcher",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-crash-catcher.html"
-  },
-  "langBuilds": []
- },
- "wifi-tether": {
-  "slug": "wifi-tether",
-  "group": "wifi-tether-app",
-  "name": "Wifi Tether App",
-  "version": "0.7.0",
-  "status": "Builds and stable",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=wifi-tether-app",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-wifi-tether.html"
-  },
-  "langBuilds": []
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
  "ai-teacher": {
-  "slug": "ai-teacher",
-  "group": "ai-teacher",
-  "name": "AI Teacher",
-  "version": "0.1.1",
-  "status": "Builds and stable",
-  "platforms": [
-   "Android"
-  ],
   "category": "app",
-  "subcategories": [
-   "educational"
-  ],
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=ai-teacher",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
    "type": "preview",
    "url": "front-ends/preview-ai-teacher.html"
   },
-  "langBuilds": []
- },
- "apple-dextop": {
-  "slug": "apple-dextop",
-  "group": "apple-dextop",
-  "name": "Apple Dextop",
-  "version": "0.1.0",
-  "status": "In build",
+  "group": "ai-teacher",
+  "langBuilds": [],
+  "name": "AI Teacher",
   "platforms": [
-   "Mac"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Apple"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=apple-dextop",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-apple-dextop.html"
-  },
-  "langBuilds": []
- },
- "contracts": {
-  "slug": "contracts",
-  "group": "contracts",
-  "name": "Contracts",
-  "version": "0.4.1",
-  "status": "Builds and stable",
-  "platforms": [
-   "Android",
-   "iOS"
-  ],
-  "category": "app",
-  "subcategories": [
-   "business"
-  ],
-  "families": [
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=contracts",
+  "slug": "ai-teacher",
+  "status": "Builds and stable",
+  "subcategories": [
+   "educational"
+  ],
+  "version": "0.1.1",
+  "webStore": "apps/ai-teacher.html",
+  "webVersion": false
+ },
+ "ai2aisync": {
+  "category": "Development Only",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "preview",
-   "url": "front-ends/preview-contracts.html"
-  },
-  "langBuilds": []
- },
- "secure-terminal": {
-  "slug": "secure-terminal",
-  "group": "secure-terminal",
-  "name": "Secure Terminal",
-  "version": "1.20.0",
-  "status": "In design",
-  "platforms": [
-   "Android",
-   "Mac"
-  ],
-  "category": "tool",
-  "subcategories": [
-   "security"
-  ],
   "families": [
    "Apple",
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=secure-terminal",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
    "type": "preview",
-   "url": "front-ends/preview-secure-terminal.html"
+   "url": "front-ends/preview-ai2aisync.html"
   },
-  "langBuilds": []
- },
- "build-scripts-enhanced": {
-  "slug": "build-scripts-enhanced",
-  "group": "build-scripts-enhanced",
-  "name": "build-scripts-enhanced",
-  "version": "0.0.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "Development Only",
-  "subcategories": [
-   "builder"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=build-scripts-enhanced",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "cash-grants": {
-  "slug": "cash-grants",
-  "group": "cash-grants",
-  "name": "cash_grants",
-  "version": "0.1.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [
-   "finance",
-   "business"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cash-grants",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "data-rebellion": {
-  "slug": "data-rebellion",
-  "group": "data-rebellion",
-  "name": "data_rebellion",
-  "version": null,
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=data-rebellion",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "hair-studio-3d": {
-  "slug": "hair-studio-3d",
-  "group": "hair-studio-3d",
-  "name": "hair_studio_3d",
-  "version": "0.1.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [
-   "creative"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=hair-studio-3d",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "split-screen": {
-  "slug": "split-screen",
-  "group": "split-screen",
-  "name": "Split Screen",
-  "version": "0.0.0",
-  "status": "Proposed",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=split-screen",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "server": {
-  "slug": "server",
-  "group": "current-production-server",
-  "name": "Current-Production-Server",
-  "version": "0.1.0",
-  "status": "Standing record",
-  "platforms": [],
-  "category": "server",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=current-production-server",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "page",
-   "url": "front-ends/server.html"
-  },
-  "langBuilds": []
- },
- "showcase": {
-  "slug": "showcase",
-  "group": "cashdublo-com-ps-githubsite",
-  "name": "CashDublo app showcase",
-  "version": "0.0.0",
-  "status": "Live",
-  "platforms": [
-   "web"
-  ],
-  "category": "website",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-com-ps-githubsite",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "page",
-   "url": "front-ends/showcase.html"
-  },
-  "langBuilds": []
- },
- "online-course": {
-  "slug": "online-course",
-  "group": "online-course",
-  "name": "CashDublo Online Course",
-  "version": null,
-  "status": "In build",
-  "platforms": [
-   "web"
-  ],
-  "category": "course",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=online-course-web",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "page",
-   "url": "front-ends/online-course.html"
-  },
-  "langBuilds": []
- },
- "travel-journal-web": {
-  "slug": "travel-journal-web",
-  "group": "travel-journal",
-  "name": "Travel Journal",
-  "version": "0.3.0",
-  "status": "In build",
+  "group": "ai2ai-sync",
+  "langBuilds": [],
+  "name": "AI to AI Sync",
   "platforms": [
    "Android",
-   "iOS",
-   "web"
-  ],
-  "category": "app",
-  "subcategories": [
-   "travel"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=travel-journal",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "page",
-   "url": "front-ends/travel-journal-web.html"
-  },
-  "langBuilds": []
- },
- "marvin-web": {
-  "slug": "marvin-web",
-  "group": "marvin",
-  "name": "Marvin",
-  "version": "0.3.0",
-  "status": "In build",
-  "platforms": [
-   "Android",
-   "web"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=marvin",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "page",
-   "url": "front-ends/marvin-web.html"
-  },
-  "langBuilds": []
- },
- "app-translator": {
-  "slug": "app-translator",
-  "group": "app-translator",
-  "name": "App Translator",
-  "version": "0.0.0",
-  "status": "In build",
-  "platforms": [
    "Mac"
   ],
-  "category": "Development Only",
+  "slug": "ai2aisync",
+  "status": "Standing record",
   "subcategories": [
-   "utility"
+   "records"
   ],
+  "version": "0.0.0",
+  "webStore": "apps/ai2aisync.html",
+  "webVersion": false
+ },
+ "airplay-cast": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple",
+   "Windows",
+   "Linux"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-airplay-cast.html"
+  },
+  "group": "airplay-cast",
+  "langBuilds": [],
+  "name": "AirPlay Cast",
+  "platforms": [
+   "Mac",
+   "Windows",
+   "Linux"
+  ],
+  "slug": "airplay-cast",
+  "status": "Proposed",
+  "subcategories": [],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "all-app-manual": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-all-app-manual.html"
+  },
+  "group": "all-app-manual",
+  "langBuilds": [],
+  "name": "Cash Flow Manuals",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "all-app-manual",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "animation": {
+  "category": "record",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "animation",
+  "langBuilds": [],
+  "name": "Animation",
+  "platforms": [],
+  "slug": "animation",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "app-news-laws-rules-archives": {
+  "category": "record",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "app-news-laws-rules-archives",
+  "langBuilds": [],
+  "name": "App news, laws, and rules \u2014 the archive",
+  "platforms": [],
+  "slug": "app-news-laws-rules-archives",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "app-translator": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Apple"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=app-translator",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
    "type": "preview",
    "url": "front-ends/preview-app-translator.html"
   },
-  "langBuilds": []
- },
- "storyline-engine": {
-  "slug": "storyline-engine",
-  "group": "storyline-engine",
-  "name": "Storyline Engine",
-  "version": "0.3.1",
-  "status": "In build",
+  "group": "app-translator",
+  "langBuilds": [],
+  "name": "App Translator",
   "platforms": [
-   "Android"
+   "Mac"
   ],
-  "category": "Development Only",
+  "slug": "app-translator",
+  "status": "In build",
   "subcategories": [
-   "engine"
+   "utility"
   ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=storyline-engine",
+  "version": "0.0.0",
+  "webStore": "apps/app-translator.html",
+  "webVersion": false
+ },
+ "apple-dextop": {
+  "category": "app",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [
+   "Apple"
+  ],
   "frontEnd": {
-   "type": "none",
-   "url": null
+   "type": "preview",
+   "url": "front-ends/preview-apple-dextop.html"
   },
-  "langBuilds": []
- },
- "storyline-studios": {
-  "slug": "storyline-studios",
-  "group": "storyline-studio",
-  "name": "Storyline Studio",
-  "version": "0.2.0",
+  "group": "apple-dextop",
+  "langBuilds": [],
+  "name": "Apple Dextop",
+  "platforms": [
+   "Mac"
+  ],
+  "slug": "apple-dextop",
   "status": "In build",
+  "subcategories": [],
+  "version": "0.1.0",
+  "webStore": "apps/apple-dextop.html",
+  "webVersion": false
+ },
+ "apple2player": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-apple2player.html"
+  },
+  "group": "apple2player",
+  "langBuilds": [],
+  "name": "Apple2Player for Mac",
   "platforms": [
    "Mac",
-   "Windows",
-   "Linux"
+   "Windows"
   ],
-  "category": "game",
-  "subcategories": [
-   "creative"
-  ],
-  "families": [
-   "Apple",
-   "Windows",
-   "Linux"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=storyline-studio",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "hacked": {
-  "slug": "hacked",
-  "group": "hacked",
-  "name": "HACKED!",
-  "version": "0.1.0",
+  "slug": "apple2player",
   "status": "In build",
-  "platforms": [
-   "Android",
-   "web"
-  ],
-  "category": "game",
-  "subcategories": [
-   "educational"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=hacked",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "name-that-flag": {
-  "slug": "name-that-flag",
-  "group": "name-that-flag",
-  "name": "Name That Flag",
-  "version": "0.2.0",
-  "status": "In build",
-  "platforms": [
-   "Android",
-   "web"
-  ],
-  "category": "game",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=name-that-flag",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "kali-linux": {
-  "slug": "kali-linux",
-  "group": "kali-linux-training-course",
-  "name": "Kali Linux Training Course",
-  "version": null,
-  "status": "In build",
-  "platforms": [
-   "Android",
-   "web"
-  ],
-  "category": "course",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=kali-linux-training-course",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "cashdublo-app-course": {
-  "slug": "cashdublo-app-course",
-  "group": "cashdublo-online-course",
-  "name": "The CashDublo Online Course",
-  "version": "0.1.0",
-  "status": "In build",
-  "platforms": [
-   "web"
-  ],
-  "category": "course",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-online-course",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "ace-of-the-sky": {
-  "slug": "ace-of-the-sky",
-  "group": "ace-of-the-sky",
-  "name": "Ace of the Sky",
-  "version": "0.7.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "game",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=ace-of-the-sky",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "ai-calorie-tracker": {
-  "slug": "ai-calorie-tracker",
-  "group": "ai-calorie-tracker",
-  "name": "AI Calorie Tracker",
-  "version": null,
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [
-   "health"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=ai-calorie-tracker",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "ai-credit-dashboard": {
-  "slug": "ai-credit-dashboard",
-  "group": "ai-credit-dashboard",
-  "name": "AI Credit Dashboard",
-  "version": "0.1.0",
-  "status": "In build",
-  "platforms": [
-   "Android",
-   "iOS"
-  ],
-  "category": "app",
-  "subcategories": [
-   "finance"
-  ],
-  "families": [
-   "Apple",
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=ai-credit-dashboard",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "ai-dj-model": {
-  "slug": "ai-dj-model",
-  "group": "ai-dj-model",
-  "name": "AI DJ Model",
-  "version": null,
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "model",
   "subcategories": [
    "music"
   ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=ai-dj-model",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "ai-lawyer": {
-  "slug": "ai-lawyer",
-  "group": "ai-lawyer",
-  "name": "AI Lawyer: the app face of the Copyright Infringement Module and the Legal Kit's contingency Response Builder",
-  "version": "0.1.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [
-   "business"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=ai-lawyer",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "airplay-cast": {
-  "slug": "airplay-cast",
-  "group": "airplay-cast",
-  "name": "AirPlay Cast",
   "version": "0.0.0",
-  "status": "Proposed",
-  "platforms": [
-   "Mac",
-   "Windows",
-   "Linux"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Apple",
-   "Windows",
-   "Linux"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=airplay-cast",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "all-app-manual": {
-  "slug": "all-app-manual",
-  "group": "all-app-manual",
-  "name": "Cash Flow Manuals",
-  "version": "0.0.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=all-app-manual",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "animation": {
-  "slug": "animation",
-  "group": "animation",
-  "name": "Animation",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
-  "category": "record",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=animation",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "app-news-laws-rules-archives": {
-  "slug": "app-news-laws-rules-archives",
-  "group": "app-news-laws-rules-archives",
-  "name": "App news, laws, and rules — the archive",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
-  "category": "record",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=app-news-laws-rules-archives",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
+  "webStore": "apps/apple2player.html",
+  "webVersion": false
  },
  "application-cli-files-doc": {
-  "slug": "application-cli-files-doc",
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-application-cli-files-doc.html"
+  },
   "group": "application-cli-files-doc",
+  "langBuilds": [],
   "name": "Command Line Instructions",
-  "version": null,
-  "status": "In build",
   "platforms": [
    "Android"
   ],
-  "category": "Development Only",
+  "slug": "application-cli-files-doc",
+  "status": "In build",
   "subcategories": [
    "reference"
   ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=application-cli-files-doc",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
  "arduino-for-the-esp32": {
-  "slug": "arduino-for-the-esp32",
-  "group": "arduino-for-the-esp32",
-  "name": "Arduino for the ESP32",
-  "version": null,
-  "status": "In build",
-  "platforms": [],
   "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-arduino-for-the-esp32.html"
+  },
+  "group": "arduino-for-the-esp32",
+  "langBuilds": [],
+  "name": "Arduino for the ESP32",
+  "platforms": [],
+  "slug": "arduino-for-the-esp32",
+  "status": "In build",
   "subcategories": [
    "hardware"
   ],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=arduino-for-the-esp32",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
  "baller-wars": {
-  "slug": "baller-wars",
-  "group": "baller-wars",
-  "name": "Baller Wars",
-  "version": "0.1.0",
-  "status": "In build",
-  "platforms": [],
   "category": "game",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=baller-wars",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [],
   "frontEnd": {
-   "type": "none",
-   "url": null
+   "type": "preview",
+   "url": "front-ends/preview-baller-wars.html"
   },
-  "langBuilds": []
+  "group": "baller-wars",
+  "langBuilds": [],
+  "name": "Baller Wars",
+  "platforms": [],
+  "slug": "baller-wars",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "best-mac-file-manager": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-best-mac-file-manager.html"
+  },
+  "group": "best-mac-file-manager",
+  "langBuilds": [],
+  "name": "Best Mac File Manager",
+  "platforms": [
+   "Mac"
+  ],
+  "slug": "best-mac-file-manager",
+  "status": "In build",
+  "subcategories": [
+   "utility"
+  ],
+  "version": "0.1.3",
+  "webStore": "apps/best-mac-file-manager.html",
+  "webVersion": false
  },
  "block-boss-96": {
-  "slug": "block-boss-96",
-  "group": "block-boss-96",
-  "name": "Block Boss '96",
-  "version": "0.1.1",
-  "status": "In build",
-  "platforms": [],
   "category": "game",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=block-boss-96",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [],
   "frontEnd": {
-   "type": "none",
-   "url": null
+   "type": "preview",
+   "url": "front-ends/preview-block-boss-96.html"
   },
-  "langBuilds": []
- },
- "buildscript": {
-  "slug": "buildscript",
-  "group": "buildscript",
-  "name": "buildscript",
-  "version": "0.0.0",
-  "status": "Standing record",
+  "group": "block-boss-96",
+  "langBuilds": [],
+  "name": "Block Boss '96",
   "platforms": [],
+  "slug": "block-boss-96",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.1.1",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "build-manager": {
   "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-build-manager.html"
+  },
+  "group": "build-manager",
+  "langBuilds": [],
+  "name": "Build Manager",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "build-manager",
+  "status": "In build",
+  "subcategories": [
+   "builder",
+   "dashboard"
+  ],
+  "version": "0.0.0",
+  "webStore": "apps/build-manager.html",
+  "webVersion": false
+ },
+ "build-scripts-enhanced": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-build-scripts-enhanced.html"
+  },
+  "group": "build-scripts-enhanced",
+  "langBuilds": [],
+  "name": "build-scripts-enhanced",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "build-scripts-enhanced",
+  "status": "In build",
   "subcategories": [
    "builder"
   ],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=buildscript",
+  "version": "0.0.0",
+  "webStore": "apps/build-scripts-enhanced.html",
+  "webVersion": false
+ },
+ "buildscript": {
+  "category": "Development Only",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [],
   "frontEnd": {
-   "type": "none",
-   "url": null
+   "type": "preview",
+   "url": "front-ends/preview-buildscript.html"
   },
-  "langBuilds": []
+  "group": "buildscript",
+  "langBuilds": [],
+  "name": "buildscript",
+  "platforms": [],
+  "slug": "buildscript",
+  "status": "Standing record",
+  "subcategories": [
+   "builder"
+  ],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
  "business-model": {
-  "slug": "business-model",
-  "group": "business-model",
-  "name": "Business Model",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
   "category": "record",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=business-model",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [],
   "frontEnd": {
    "type": "none",
    "url": null
   },
-  "langBuilds": []
+  "group": "business-model",
+  "langBuilds": [],
+  "name": "Business Model",
+  "platforms": [],
+  "slug": "business-model",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
- "cashdublo-app-store": {
-  "slug": "cashdublo-app-store",
-  "group": "cashdublo-app-store",
-  "name": "CashDublo App Store (working name)",
-  "version": "0.2.0",
-  "status": "Builds and stable",
+ "cash-grants": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-cash-grants.html"
+  },
+  "group": "cash-grants",
+  "langBuilds": [],
+  "name": "cash_grants",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "cash-grants",
+  "status": "In build",
+  "subcategories": [
+   "finance",
+   "business"
+  ],
+  "version": "0.1.0",
+  "webStore": "apps/cash-grants.html",
+  "webVersion": false
+ },
+ "cash-portfolio": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-cash-portfolio.html"
+  },
+  "group": "cash-portfolio",
+  "langBuilds": [],
+  "name": "Cash Portfolio",
   "platforms": [
    "Android",
-   "iOS"
+   "iOS",
+   "web"
   ],
-  "category": "store",
-  "subcategories": [],
-  "families": [
-   "Apple",
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-app-store",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "cashdublo-coin": {
-  "slug": "cashdublo-coin",
-  "group": "cashdublo-coin",
-  "name": "The CashDublo Coin",
-  "version": "0.0.0",
-  "status": "In design",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
+  "slug": "cash-portfolio",
+  "status": "Beta, big change in progress",
   "subcategories": [
    "finance"
   ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-coin",
+  "version": "0.4.5",
+  "webStore": "apps/cash-portfolio.html",
+  "webVersion": true
+ },
+ "cashdublo-app-course": {
+  "category": "course",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "cashdublo-com-legal-toolkit": {
-  "slug": "cashdublo-com-legal-toolkit",
-  "group": "cashdublo-com-legal-toolkit",
-  "name": "CashDublo Legal Toolkit",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
-  "category": "record",
-  "subcategories": [],
   "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-com-legal-toolkit",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
    "type": "none",
    "url": null
   },
-  "langBuilds": []
- },
- "cashdublo-com-ps-backups": {
-  "slug": "cashdublo-com-ps-backups",
-  "group": "cashdublo-com-ps-backups",
-  "name": "CashDublo.com-PS-Backups",
-  "version": null,
-  "status": null,
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-com-ps-backups",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "cashdublo-com-setup-fixes": {
-  "slug": "cashdublo-com-setup-fixes",
-  "group": "cashdublo-com-setup-fixes",
-  "name": "Fixes",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
-  "category": "record",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-com-setup-fixes",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "cashdublo-game-engine": {
-  "slug": "cashdublo-game-engine",
-  "group": "cashdublo-game-engine",
-  "name": "CashDublo Game Engine",
-  "version": "0.2.0",
-  "status": "Standing record",
-  "platforms": [],
-  "category": "Development Only",
-  "subcategories": [
-   "engine"
-  ],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-game-engine",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "cashdublo-internet-ai": {
-  "slug": "cashdublo-internet-ai",
-  "group": "cashdublo-internet-ai",
-  "name": "CashDublo Internet AI",
-  "version": null,
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "model",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-internet-ai",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "cashdublo-offline-ai": {
-  "slug": "cashdublo-offline-ai",
-  "group": "cashdublo-offline-ai",
-  "name": "CashDublo Offline AI",
-  "version": "0.0.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "model",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-offline-ai",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "cashdublo-server-companion": {
-  "slug": "cashdublo-server-companion",
-  "group": "cashdublo-server-companion",
-  "name": "CashDublo Server Companion",
-  "version": "0.0.0",
-  "status": "Spec stage",
-  "platforms": [],
-  "category": "app",
-  "subcategories": [
-   "utility"
-  ],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-server-companion",
-  "companion": true,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "cashdublo-star-runner": {
-  "slug": "cashdublo-star-runner",
-  "group": "cashdublo-star-runner",
-  "name": "CashDublo Star Runner",
-  "version": "0.1.0",
-  "status": "In design",
-  "platforms": [
-   "desktop"
-  ],
-  "category": "game",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-star-runner",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "cashdublo-tech": {
-  "slug": "cashdublo-tech",
-  "group": "cashdublo-tech",
-  "name": "CashDublo Tech: the information site for the house's free-tier audit",
-  "version": "0.1.0",
-  "status": "In build",
+  "group": "cashdublo-online-course",
+  "langBuilds": [],
+  "name": "The CashDublo Online Course",
   "platforms": [
    "web"
   ],
-  "category": "website",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-tech",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "cashdublo-trashcan": {
-  "slug": "cashdublo-trashcan",
-  "group": "cashdublo-trashcan",
-  "name": "CashDublo Trashcan — the recoverable trashcan",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
-  "category": "record",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-trashcan",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "cashdublo-updates": {
-  "slug": "cashdublo-updates",
-  "group": "cashdublo-updates",
-  "name": "cashdublo-updates",
-  "version": null,
-  "status": "Live",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-updates",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "cashdublo-website-companion": {
-  "slug": "cashdublo-website-companion",
-  "group": "cashdublo-website-companion",
-  "name": "CashDublo Website Companion",
-  "version": "0.0.0",
-  "status": "Spec stage",
-  "platforms": [],
-  "category": "tool",
-  "subcategories": [
-   "business"
-  ],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cashdublo-website-companion",
-  "companion": true,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "chat-log-recorder": {
-  "slug": "chat-log-recorder",
-  "group": "chat-log-recorder",
-  "name": "Chat Log Recorder",
-  "version": "0.1.0",
+  "slug": "cashdublo-app-course",
   "status": "In build",
-  "platforms": [
-   "Android",
-   "iOS"
-  ],
-  "category": "app",
-  "subcategories": [
-   "utility"
-  ],
+  "subcategories": [],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": true
+ },
+ "cashdublo-app-store": {
+  "category": "store",
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Apple",
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=chat-log-recorder",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
    "type": "none",
    "url": null
   },
-  "langBuilds": []
+  "group": "cashdublo-app-store",
+  "langBuilds": [],
+  "name": "CashDublo App Store (working name)",
+  "platforms": [
+   "Android",
+   "iOS"
+  ],
+  "slug": "cashdublo-app-store",
+  "status": "Builds and stable",
+  "subcategories": [],
+  "version": "0.2.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
- "chatgpt-ai-cash-portfolio": {
-  "slug": "chatgpt-ai-cash-portfolio",
-  "group": "chatgpt-ai-cash-portfolio",
-  "name": "chatgpt-ai-cash-portfolio",
+ "cashdublo-coder": {
+  "category": "tool",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple",
+   "Windows"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-cashdublo-coder.html"
+  },
+  "group": "cashdublo-coder",
+  "langBuilds": [],
+  "name": "CashDublo Coder",
+  "platforms": [
+   "Mac",
+   "Windows"
+  ],
+  "slug": "cashdublo-coder",
+  "status": "In build",
+  "subcategories": [],
   "version": "0.0.0",
-  "status": "In design",
+  "webStore": "apps/cashdublo-coder.html",
+  "webVersion": false
+ },
+ "cashdublo-coin": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-cashdublo-coin.html"
+  },
+  "group": "cashdublo-coin",
+  "langBuilds": [],
+  "name": "The CashDublo Coin",
   "platforms": [
    "Android"
   ],
-  "category": "app",
+  "slug": "cashdublo-coin",
+  "status": "In design",
   "subcategories": [
    "finance"
   ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=chatgpt-ai-cash-portfolio",
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "cashdublo-com-legal-toolkit": {
+  "category": "record",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [],
   "frontEnd": {
    "type": "none",
    "url": null
   },
-  "langBuilds": []
- },
- "cmd-services": {
-  "slug": "cmd-services",
-  "group": "cmd-services",
-  "name": "CMD Services",
-  "version": null,
+  "group": "cashdublo-com-legal-toolkit",
+  "langBuilds": [],
+  "name": "CashDublo Legal Toolkit",
+  "platforms": [],
+  "slug": "cashdublo-com-legal-toolkit",
   "status": "Standing record",
-  "platforms": [
-   "Linux"
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "cashdublo-com-ps-backups": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
   ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-cashdublo-com-ps-backups.html"
+  },
+  "group": "cashdublo-com-ps-backups",
+  "langBuilds": [],
+  "name": "CashDublo.com-PS-Backups",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "cashdublo-com-ps-backups",
+  "status": null,
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "cashdublo-com-setup-fixes": {
+  "category": "record",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "cashdublo-com-setup-fixes",
+  "langBuilds": [],
+  "name": "Fixes",
+  "platforms": [],
+  "slug": "cashdublo-com-setup-fixes",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "cashdublo-game-engine": {
   "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-cashdublo-game-engine.html"
+  },
+  "group": "cashdublo-game-engine",
+  "langBuilds": [],
+  "name": "CashDublo Game Engine",
+  "platforms": [],
+  "slug": "cashdublo-game-engine",
+  "status": "Standing record",
+  "subcategories": [
+   "engine"
+  ],
+  "version": "0.2.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "cashdublo-internet-ai": {
+  "category": "model",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "cashdublo-internet-ai",
+  "langBuilds": [],
+  "name": "CashDublo Internet AI",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "cashdublo-internet-ai",
+  "status": "In build",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "cashdublo-offline-ai": {
+  "category": "model",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "cashdublo-offline-ai",
+  "langBuilds": [],
+  "name": "CashDublo Offline AI",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "cashdublo-offline-ai",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "cashdublo-server-companion": {
+  "category": "app",
+  "companion": true,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-cashdublo-server-companion.html"
+  },
+  "group": "cashdublo-server-companion",
+  "langBuilds": [],
+  "name": "CashDublo Server Companion",
+  "platforms": [],
+  "slug": "cashdublo-server-companion",
+  "status": "Spec stage",
   "subcategories": [
    "utility"
   ],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "cashdublo-star-runner": {
+  "category": "game",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-cashdublo-star-runner.html"
+  },
+  "group": "cashdublo-star-runner",
+  "langBuilds": [],
+  "name": "CashDublo Star Runner",
+  "platforms": [
+   "desktop"
+  ],
+  "slug": "cashdublo-star-runner",
+  "status": "In design",
+  "subcategories": [],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "cashdublo-tech": {
+  "category": "website",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "cashdublo-tech",
+  "langBuilds": [],
+  "name": "CashDublo Tech: the information site for the house's free-tier audit",
+  "platforms": [
+   "web"
+  ],
+  "slug": "cashdublo-tech",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": true
+ },
+ "cashdublo-trashcan": {
+  "category": "record",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "cashdublo-trashcan",
+  "langBuilds": [],
+  "name": "CashDublo Trashcan \u2014 the recoverable trashcan",
+  "platforms": [],
+  "slug": "cashdublo-trashcan",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "cashdublo-updates": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-cashdublo-updates.html"
+  },
+  "group": "cashdublo-updates",
+  "langBuilds": [],
+  "name": "cashdublo-updates",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "cashdublo-updates",
+  "status": "Live",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "cashdublo-website-companion": {
+  "category": "tool",
+  "companion": true,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-cashdublo-website-companion.html"
+  },
+  "group": "cashdublo-website-companion",
+  "langBuilds": [],
+  "name": "CashDublo Website Companion",
+  "platforms": [],
+  "slug": "cashdublo-website-companion",
+  "status": "Spec stage",
+  "subcategories": [
+   "business"
+  ],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "change-app-icons": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple",
+   "Windows"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-change-app-icons.html"
+  },
+  "group": "change-app-icons",
+  "langBuilds": [],
+  "name": "Change App Icons",
+  "platforms": [
+   "Mac",
+   "Windows"
+  ],
+  "slug": "change-app-icons",
+  "status": "In build",
+  "subcategories": [
+   "utility"
+  ],
+  "version": "0.0.0",
+  "webStore": "apps/change-app-icons.html",
+  "webVersion": false
+ },
+ "chat-log-recorder": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple",
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-chat-log-recorder.html"
+  },
+  "group": "chat-log-recorder",
+  "langBuilds": [],
+  "name": "Chat Log Recorder",
+  "platforms": [
+   "Android",
+   "iOS"
+  ],
+  "slug": "chat-log-recorder",
+  "status": "In build",
+  "subcategories": [
+   "utility"
+  ],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "chatgpt-ai-cash-portfolio": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-chatgpt-ai-cash-portfolio.html"
+  },
+  "group": "chatgpt-ai-cash-portfolio",
+  "langBuilds": [],
+  "name": "chatgpt-ai-cash-portfolio",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "chatgpt-ai-cash-portfolio",
+  "status": "In design",
+  "subcategories": [
+   "finance"
+  ],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "cmd-services": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Linux"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=cmd-services",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
-   "type": "none",
-   "url": null
+   "type": "preview",
+   "url": "front-ends/preview-cmd-services.html"
   },
-  "langBuilds": []
+  "group": "cmd-services",
+  "langBuilds": [],
+  "name": "CMD Services",
+  "platforms": [
+   "Linux"
+  ],
+  "slug": "cmd-services",
+  "status": "Standing record",
+  "subcategories": [
+   "utility"
+  ],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
  "connection-fixer": {
-  "slug": "connection-fixer",
-  "group": "connection-fixer",
-  "name": "Connection Fixer",
-  "version": "0.1.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
   "category": "tool",
-  "subcategories": [],
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=connection-fixer",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
-   "type": "none",
-   "url": null
+   "type": "preview",
+   "url": "front-ends/preview-connection-fixer.html"
   },
-  "langBuilds": []
- },
- "course-companion": {
-  "slug": "course-companion",
-  "group": "course-companion",
-  "name": "The companion app for the CashDublo course",
-  "version": "0.4.0",
-  "status": "In build",
+  "group": "connection-fixer",
+  "langBuilds": [],
+  "name": "Connection Fixer",
   "platforms": [
    "Android"
   ],
+  "slug": "connection-fixer",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "contracts": {
   "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-contracts.html"
+  },
+  "group": "contracts",
+  "langBuilds": [],
+  "name": "Contracts",
+  "platforms": [
+   "Android",
+   "iOS"
+  ],
+  "slug": "contracts",
+  "status": "Builds and stable",
+  "subcategories": [
+   "business"
+  ],
+  "version": "0.4.1",
+  "webStore": "apps/contracts.html",
+  "webVersion": false
+ },
+ "course-companion": {
+  "category": "app",
+  "companion": true,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-course-companion.html"
+  },
+  "group": "course-companion",
+  "langBuilds": [],
+  "name": "The companion app for the CashDublo course",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "course-companion",
+  "status": "In build",
   "subcategories": [
    "educational"
   ],
+  "version": "0.4.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "crash-catcher": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=course-companion",
-  "companion": true,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
-   "type": "none",
-   "url": null
+   "type": "preview",
+   "url": "front-ends/preview-crash-catcher.html"
   },
-  "langBuilds": []
+  "group": "crash-catcher",
+  "langBuilds": [],
+  "name": "Crash Catcher",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "crash-catcher",
+  "status": "In build",
+  "subcategories": [
+   "testing"
+  ],
+  "version": "0.3.1",
+  "webStore": "apps/crash-catcher.html",
+  "webVersion": false
  },
  "crescent-keyboard": {
-  "slug": "crescent-keyboard",
-  "group": "crescent-keyboard",
-  "name": "Crescent Keyboard",
-  "version": "0.0.1",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
   "category": "app",
-  "subcategories": [],
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=crescent-keyboard",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
-   "type": "none",
-   "url": null
+   "type": "preview",
+   "url": "front-ends/preview-crescent-keyboard.html"
   },
-  "langBuilds": []
+  "group": "crescent-keyboard",
+  "langBuilds": [],
+  "name": "Crescent Keyboard",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "crescent-keyboard",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.0.1",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
  "daily-reports": {
-  "slug": "daily-reports",
-  "group": "daily-reports",
-  "name": "Daily Reports",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
   "category": "record",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=daily-reports",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [],
   "frontEnd": {
    "type": "none",
    "url": null
   },
-  "langBuilds": []
+  "group": "daily-reports",
+  "langBuilds": [],
+  "name": "Daily Reports",
+  "platforms": [],
+  "slug": "daily-reports",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
  "darkweb-surfer": {
-  "slug": "darkweb-surfer",
-  "group": "darkweb-surfer",
-  "name": "Darkweb Surfer",
-  "version": "0.1.0",
-  "status": "Spec stage",
-  "platforms": [
-   "Android"
-  ],
   "category": "app",
-  "subcategories": [],
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=darkweb-surfer",
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-darkweb-surfer.html"
+  },
+  "group": "darkweb-surfer",
+  "langBuilds": [],
+  "name": "Darkweb Surfer",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "darkweb-surfer",
+  "status": "Spec stage",
+  "subcategories": [],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "data-rebellion": {
+  "category": "app",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [
+   "Android"
+  ],
   "frontEnd": {
-   "type": "none",
-   "url": null
+   "type": "preview",
+   "url": "front-ends/preview-data-rebellion.html"
   },
-  "langBuilds": []
+  "group": "data-rebellion",
+  "langBuilds": [],
+  "name": "data_rebellion",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "data-rebellion",
+  "status": "In build",
+  "subcategories": [],
+  "version": null,
+  "webStore": "apps/data-rebellion.html",
+  "webVersion": false
+ },
+ "dear-idea": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-dear-idea.html"
+  },
+  "group": "dear-idea",
+  "langBuilds": [],
+  "name": "Dear Idea",
+  "platforms": [
+   "Android",
+   "iOS"
+  ],
+  "slug": "dear-idea",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.3.0",
+  "webStore": "apps/dear-idea.html",
+  "webVersion": false
+ },
+ "dear-idea-desktop": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple",
+   "Windows"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-dear-idea-desktop.html"
+  },
+  "group": "dear-idea-desktop",
+  "langBuilds": [],
+  "name": "Dear Idea for Mac and Windows",
+  "platforms": [
+   "Mac",
+   "Windows"
+  ],
+  "slug": "dear-idea-desktop",
+  "status": "Builds and stable",
+  "subcategories": [],
+  "version": "0.0.0",
+  "webStore": "apps/dear-idea-desktop.html",
+  "webVersion": false
  },
  "device-compatibility-module": {
-  "slug": "device-compatibility-module",
-  "group": "device-compatibility-module",
-  "name": "⚠️ LEGAL CLEARANCE: NOT SCANNED — the clearance gate (patent scan, copyright/open-source scan, name/look scan) has not been run for this app. No production release until the gate clears or the President rules otherwise.",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
   "category": "record",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=device-compatibility-module",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [],
   "frontEnd": {
    "type": "none",
    "url": null
   },
-  "langBuilds": []
+  "group": "device-compatibility-module",
+  "langBuilds": [],
+  "name": "\u26a0\ufe0f LEGAL CLEARANCE: NOT SCANNED \u2014 the clearance gate (patent scan, copyright/open-source scan, name/look scan) has not been run for this app. No production release until the gate clears or the President rules otherwise.",
+  "platforms": [],
+  "slug": "device-compatibility-module",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
  "everyday-extraordinary": {
-  "slug": "everyday-extraordinary",
+  "category": "game",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple",
+   "Android",
+   "Windows",
+   "Linux"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-everyday-extraordinary.html"
+  },
   "group": "everyday-extraordinary",
+  "langBuilds": [],
   "name": "Everyday Extraordinary",
-  "version": "0.1.1",
-  "status": "In build",
   "platforms": [
    "Android",
    "iOS",
@@ -2219,1268 +1412,2075 @@ window.CD_APPS = {
    "Windows",
    "Linux"
   ],
-  "category": "game",
+  "slug": "everyday-extraordinary",
+  "status": "In build",
   "subcategories": [],
-  "families": [
-   "Apple",
-   "Android",
-   "Windows",
-   "Linux"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=everyday-extraordinary",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
+  "version": "0.1.1",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
  "fix-my-feed": {
-  "slug": "fix-my-feed",
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-fix-my-feed.html"
+  },
   "group": "fix-my-feed",
+  "langBuilds": [],
   "name": "Fix My Feed",
-  "version": "0.1.1",
-  "status": "In build",
   "platforms": [
    "Android"
   ],
-  "category": "app",
+  "slug": "fix-my-feed",
+  "status": "In build",
   "subcategories": [
    "social"
   ],
+  "version": "0.1.1",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "food-ai-model": {
+  "category": "model",
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=fix-my-feed",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
    "type": "none",
    "url": null
   },
-  "langBuilds": []
- },
- "food-ai-model": {
-  "slug": "food-ai-model",
   "group": "food-ai-model",
+  "langBuilds": [],
   "name": "Food AI Model",
-  "version": null,
-  "status": "In build",
   "platforms": [
    "Android"
   ],
-  "category": "model",
+  "slug": "food-ai-model",
+  "status": "In build",
   "subcategories": [
    "health"
   ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=food-ai-model",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
  "free-ai-research": {
-  "slug": "free-ai-research",
+  "category": "record",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
   "group": "free-ai-research",
-  "name": "Free AI research — what fits the CashDublo business",
-  "version": null,
-  "status": "Standing record",
+  "langBuilds": [],
+  "name": "Free AI research \u2014 what fits the CashDublo business",
   "platforms": [],
-  "category": "record",
+  "slug": "free-ai-research",
+  "status": "Standing record",
   "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=free-ai-research",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
- "gallery-auto-sorter": {
-  "slug": "gallery-auto-sorter",
-  "group": "gallery-auto-sorter",
-  "name": "Gallery Auto Sorter",
-  "version": "0.1.1",
-  "status": "In build",
-  "platforms": [
-   "Android",
-   "iOS"
-  ],
+ "galaxy-repeat": {
   "category": "app",
-  "subcategories": [
-   "utility"
-  ],
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=gallery-auto-sorter",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
-   "type": "none",
-   "url": null
+   "type": "preview",
+   "url": "front-ends/preview-galaxy-repeat.html"
   },
-  "langBuilds": []
- },
- "github": {
-  "slug": "github",
-  "group": "github",
-  "name": "House templates",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
-  "category": "Development Only",
-  "subcategories": [
-   "templates"
-  ],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=github",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "global-errors": {
-  "slug": "global-errors",
-  "group": "global-errors",
-  "name": "Every error from every app and every AI, in one place",
-  "version": "0.0.0",
-  "status": "Standing record",
-  "platforms": [
-   "Android",
-   "iOS"
-  ],
-  "category": "Development Only",
-  "subcategories": [
-   "records"
-  ],
-  "families": [
-   "Apple",
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=global-errors",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "god-mode-training-course": {
-  "slug": "god-mode-training-course",
-  "group": "god-mode-training-course",
-  "name": "God Mode Training Course",
-  "version": null,
-  "status": "In build",
+  "group": "galaxy-repeat",
+  "langBuilds": [],
+  "name": "Galaxy Repeat",
   "platforms": [
    "Android"
   ],
-  "category": "course",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=god-mode-training-course",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "hacked-web-app": {
-  "slug": "hacked-web-app",
-  "group": "hacked-web-app",
-  "name": "The Hack",
-  "version": "0.0.0",
-  "status": "In build",
-  "platforms": [
-   "web"
-  ],
-  "category": "game",
-  "subcategories": [
-   "educational"
-  ],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=hacked-web-app",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "hardware-apps": {
-  "slug": "hardware-apps",
-  "group": "hardware-apps",
-  "name": "Hardware Apps",
-  "version": null,
-  "status": "In design",
-  "platforms": [],
-  "category": "Development Only",
-  "subcategories": [
-   "design",
-   "hardware"
-  ],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=hardware-apps",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "how-it-was-made": {
-  "slug": "how-it-was-made",
-  "group": "how-it-was-made",
-  "name": "How It Was Made — the overall repo",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
-  "category": "record",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=how-it-was-made",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "how-to-harvest": {
-  "slug": "how-to-harvest",
-  "group": "how-to-harvest",
-  "name": "How to Harvest",
-  "version": "0.0.0",
-  "status": "In design",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=how-to-harvest",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "icon-save": {
-  "slug": "icon-save",
-  "group": "icon-save",
-  "name": "Icon Save",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
-  "category": "record",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=icon-save",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "ig-watch": {
-  "slug": "ig-watch",
-  "group": "ig-watch",
-  "name": "IG Watch",
-  "version": "0.1.1",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [
-   "social"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=ig-watch",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "indy-travel": {
-  "slug": "indy-travel",
-  "group": "indy-travel",
-  "name": "Indy Travel",
-  "version": "0.1.1",
+  "slug": "galaxy-repeat",
   "status": "Builds and stable",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [
-   "travel"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=indy-travel",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "ip-protection": {
-  "slug": "ip-protection",
-  "group": "ip-protection",
-  "name": "IP Protection",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
-  "category": "record",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=ip-protection",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "jobping": {
-  "slug": "jobping",
-  "group": "jobping",
-  "name": "JobPing",
-  "version": "0.0.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [
-   "business"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=jobping",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "launcher-home-ui-app": {
-  "slug": "launcher-home-ui-app",
-  "group": "launcher-home-ui-app",
-  "name": "Launcher Home Ui App",
-  "version": "0.1.1",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=launcher-home-ui-app",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "legal-kit": {
-  "slug": "legal-kit",
-  "group": "legal-kit",
-  "name": "Legal Kit",
-  "version": "0.0.0",
-  "status": "Standing record",
-  "platforms": [
-   "web"
-  ],
-  "category": "record",
-  "subcategories": [
-   "business"
-  ],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=legal-kit",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "memoirs": {
-  "slug": "memoirs",
-  "group": "memoirs",
-  "name": "Memoirs",
-  "version": "0.0.0",
-  "status": "Spec stage",
-  "platforms": [],
-  "category": "app",
   "subcategories": [
    "creative"
   ],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=memoirs",
+  "version": "0.9.1",
+  "webStore": "apps/galaxy-repeat.html",
+  "webVersion": false
+ },
+ "gallery-auto-sorter": {
+  "category": "app",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "military-ai": {
-  "slug": "military-ai",
-  "group": "military-ai",
-  "name": "Military AI: a search-and-chat app over the documented knowledge of every armed force and branch in the world",
-  "version": "0.1.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [],
   "families": [
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=military-ai",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
-   "type": "none",
-   "url": null
+   "type": "preview",
+   "url": "front-ends/preview-gallery-auto-sorter.html"
   },
-  "langBuilds": []
- },
- "mobile-dev-kits": {
-  "slug": "mobile-dev-kits",
-  "group": "mobile-dev-kits",
-  "name": "Mobile dev kits",
-  "version": null,
-  "status": "In build",
+  "group": "gallery-auto-sorter",
+  "langBuilds": [],
+  "name": "Gallery Auto Sorter",
   "platforms": [
-   "Android"
+   "Android",
+   "iOS"
   ],
-  "category": "Development Only",
+  "slug": "gallery-auto-sorter",
+  "status": "In build",
   "subcategories": [
-   "reference"
+   "utility"
   ],
+  "version": "0.1.1",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "github": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-github.html"
+  },
+  "group": "github",
+  "langBuilds": [],
+  "name": "House templates",
+  "platforms": [],
+  "slug": "github",
+  "status": "Standing record",
+  "subcategories": [
+   "templates"
+  ],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "github-hq": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-github-hq.html"
+  },
+  "group": "github-hq-dashboard",
+  "langBuilds": [],
+  "name": "GitHub HQ",
+  "platforms": [
+   "Mac"
+  ],
+  "slug": "github-hq",
+  "status": "In build",
+  "subcategories": [
+   "dashboard"
+  ],
+  "version": "0.0.0",
+  "webStore": "apps/github-hq.html",
+  "webVersion": false
+ },
+ "global-errors": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple",
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-global-errors.html"
+  },
+  "group": "global-errors",
+  "langBuilds": [],
+  "name": "Every error from every app and every AI, in one place",
+  "platforms": [
+   "Android",
+   "iOS"
+  ],
+  "slug": "global-errors",
+  "status": "Standing record",
+  "subcategories": [
+   "records"
+  ],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "go": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=mobile-dev-kits",
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-go.html"
+  },
+  "group": "go",
+  "langBuilds": [],
+  "name": "GO",
+  "platforms": [
+   "Android",
+   "iOS"
+  ],
+  "slug": "go",
+  "status": "In build",
+  "subcategories": [
+   "travel"
+  ],
+  "version": "0.3.0",
+  "webStore": "apps/go.html",
+  "webVersion": false
+ },
+ "god-mode-training-course": {
+  "category": "course",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-god-mode-training-course.html"
+  },
+  "group": "god-mode-training-course",
+  "langBuilds": [],
+  "name": "God Mode Training Course",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "god-mode-training-course",
+  "status": "In build",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "hacked": {
+  "category": "game",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
   "frontEnd": {
    "type": "none",
    "url": null
   },
-  "langBuilds": []
- },
- "mobile-test-generation": {
-  "slug": "mobile-test-generation",
-  "group": "mobile-test-generation",
-  "name": "Mobile Test Generation",
-  "version": "0.1.0",
-  "status": "In build",
+  "group": "hacked",
+  "langBuilds": [],
+  "name": "HACKED!",
   "platforms": [
-   "Android"
+   "Android",
+   "web"
   ],
-  "category": "app",
+  "slug": "hacked",
+  "status": "In build",
   "subcategories": [
    "educational"
   ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=mobile-test-generation",
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": true
+ },
+ "hacked-web-app": {
+  "category": "game",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [],
   "frontEnd": {
-   "type": "none",
-   "url": null
+   "type": "preview",
+   "url": "front-ends/preview-hacked-web-app.html"
   },
-  "langBuilds": []
- },
- "my-modules": {
-  "slug": "my-modules",
-  "group": "my-modules",
-  "name": "CashDublo Reusable Development Foundation",
+  "group": "hacked-web-app",
+  "langBuilds": [],
+  "name": "The Hack",
+  "platforms": [
+   "web"
+  ],
+  "slug": "hacked-web-app",
+  "status": "In build",
+  "subcategories": [
+   "educational"
+  ],
   "version": "0.0.0",
-  "status": "Standing record",
-  "platforms": [],
-  "category": "Development Only",
-  "subcategories": [
-   "library"
-  ],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=my-modules",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": true
  },
- "offline-password-vault": {
-  "slug": "offline-password-vault",
-  "group": "offline-password-vault",
-  "name": "Offline Password Vault",
-  "version": "0.3.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
+ "hair-studio-3d": {
   "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-hair-studio-3d.html"
+  },
+  "group": "hair-studio-3d",
+  "langBuilds": [],
+  "name": "hair_studio_3d",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "hair-studio-3d",
+  "status": "In build",
   "subcategories": [
-   "security"
+   "creative"
   ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=offline-password-vault",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "onyx": {
-  "slug": "onyx",
-  "group": "onyx",
-  "name": "Onyx",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
-  "category": "record",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=onyx",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "onyx-app": {
-  "slug": "onyx-app",
-  "group": "onyx-app",
-  "name": "Onyx: the house assistant as an app",
   "version": "0.1.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=onyx-app",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
+  "webStore": "apps/hair-studio-3d.html",
+  "webVersion": false
  },
- "operation-ai-phase-one": {
-  "slug": "operation-ai-phase-one",
-  "group": "operation-ai-phase-one",
-  "name": "Operation AI Phase One",
-  "version": "0.1.1",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
+ "hardware-apps": {
   "category": "Development Only",
-  "subcategories": [
-   "testing"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=operation-ai-phase-one",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "patent-research": {
-  "slug": "patent-research",
-  "group": "patent-research",
-  "name": "Patent Research",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
-  "category": "record",
-  "subcategories": [],
   "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=patent-research",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
-   "type": "none",
-   "url": null
+   "type": "preview",
+   "url": "front-ends/preview-hardware-apps.html"
   },
-  "langBuilds": []
- },
- "pcb-design": {
-  "slug": "pcb-design",
-  "group": "pcb-design",
-  "name": "Pcb Design",
-  "version": "0.1.0",
+  "group": "hardware-apps",
+  "langBuilds": [],
+  "name": "Hardware Apps",
+  "platforms": [],
+  "slug": "hardware-apps",
   "status": "In design",
-  "platforms": [],
-  "category": "Development Only",
   "subcategories": [
    "design",
    "hardware"
   ],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=pcb-design",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "phone-hub": {
-  "slug": "phone-hub",
-  "group": "phone-hub",
-  "name": "PhoneHub",
-  "version": "0.0.0",
-  "status": "Spec stage",
-  "platforms": [
-   "Android",
-   "iOS"
-  ],
-  "category": "Development Only",
-  "subcategories": [
-   "utility"
-  ],
-  "families": [
-   "Apple",
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=phone-hub",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "production-course": {
-  "slug": "production-course",
-  "group": "production-course",
-  "name": "production-course",
   "version": null,
-  "status": "In build",
-  "platforms": [
-   "web"
-  ],
-  "category": "course",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=production-course",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": true,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
- "production-server-emulator": {
-  "slug": "production-server-emulator",
-  "group": "production-server-emulator",
-  "name": "Production Server Emulator",
-  "version": "0.3.0",
-  "status": "In build",
-  "platforms": [
-   "Android",
-   "Mac",
-   "Windows",
-   "Linux"
-  ],
-  "category": "Development Only",
-  "subcategories": [
-   "testing"
-  ],
-  "families": [
-   "Apple",
-   "Android",
-   "Windows",
-   "Linux"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=production-server-emulator",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "repo-registry": {
-  "slug": "repo-registry",
-  "group": "repo-registry",
-  "name": "Repo registry",
-  "version": "0.0.0",
-  "status": "Standing record",
-  "platforms": [],
-  "category": "Development Only",
-  "subcategories": [
-   "records"
-  ],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=repo-registry",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "repo-undo-backup-log": {
-  "slug": "repo-undo-backup-log",
-  "group": "repo-undo-backup-log",
-  "name": "Repo Undo Backup Log",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
-  "category": "Development Only",
-  "subcategories": [
-   "records"
-  ],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=repo-undo-backup-log",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "social-media": {
-  "slug": "social-media",
-  "group": "social-media",
-  "name": "CashDublo app ads",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
-  "category": "record",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=social-media",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "storyline-engine-web-studio": {
-  "slug": "storyline-engine-web-studio",
-  "group": "storyline-engine-web-studio",
-  "name": "Storyline Engine Studio — web interface",
-  "version": null,
-  "status": "In build",
-  "platforms": [
-   "web"
-  ],
+ "hit-record": {
   "category": "app",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=storyline-engine-web-studio",
   "companion": false,
   "companionFor": null,
-  "webVersion": true,
+  "families": [
+   "Android"
+  ],
   "frontEnd": {
-   "type": "none",
-   "url": null
+   "type": "preview",
+   "url": "front-ends/preview-hit-record.html"
   },
-  "langBuilds": []
- },
- "storyline-player": {
-  "slug": "storyline-player",
-  "group": "storyline-player",
-  "name": "Storyline Player",
-  "version": "0.3.0",
-  "status": "In build",
+  "group": "hit-record",
+  "langBuilds": [],
+  "name": "Hit Record",
   "platforms": [
    "Android",
-   "iOS"
+   "web"
   ],
-  "category": "game",
-  "subcategories": [],
-  "families": [
-   "Apple",
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=storyline-player",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "storyline-studio-games": {
-  "slug": "storyline-studio-games",
-  "group": "storyline-studio-games",
-  "name": "storyline..studio..Games",
-  "version": null,
-  "status": "Still being built",
-  "platforms": [
-   "Android"
-  ],
-  "category": "game",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=storyline-studio-games",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "teaching-games": {
-  "slug": "teaching-games",
-  "group": "teaching-games",
-  "name": "Teaching Games",
-  "version": "0.0.0",
-  "status": "In design",
-  "platforms": [
-   "Android"
-  ],
-  "category": "game",
+  "slug": "hit-record",
+  "status": "In build",
   "subcategories": [
+   "music",
    "educational"
   ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=teaching-games",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
+  "version": "0.3.0",
+  "webStore": "apps/hit-record.html",
+  "webVersion": true
  },
- "theme-studio": {
-  "slug": "theme-studio",
-  "group": "theme-studio",
-  "name": "Theme Studio",
-  "version": "0.4.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "Development Only",
-  "subcategories": [
-   "design"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=theme-studio",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "time-clock": {
-  "slug": "time-clock",
-  "group": "time-clock",
-  "name": "Time Clock",
-  "version": "0.1.1",
-  "status": "Standing record",
-  "platforms": [
-   "Android"
-  ],
-  "category": "tool",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=time-clock",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "train-ai-models-app": {
-  "slug": "train-ai-models-app",
-  "group": "train-ai-models-app",
-  "name": "the training models interface app: a dashboard that touches base with the AI Training service",
-  "version": "0.1.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "Development Only",
-  "subcategories": [
-   "dashboard"
-  ],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=train-ai-models-app",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "train-ai-models-data": {
-  "slug": "train-ai-models-data",
-  "group": "train-ai-models-data",
-  "name": "train-ai-models-data",
-  "version": "0.0.0",
-  "status": "Standing record",
-  "platforms": [],
+ "how-it-was-made": {
   "category": "record",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=train-ai-models-data",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [],
   "frontEnd": {
    "type": "none",
    "url": null
   },
-  "langBuilds": []
- },
- "travel-journal-visa-info": {
-  "slug": "travel-journal-visa-info",
-  "group": "travel-journal-visa-info",
-  "name": "Travel Journal Visa Info",
-  "version": "0.1.0",
-  "status": "Standing record",
+  "group": "how-it-was-made",
+  "langBuilds": [],
+  "name": "How It Was Made \u2014 the overall repo",
   "platforms": [],
-  "category": "record",
+  "slug": "how-it-was-made",
+  "status": "Standing record",
   "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=travel-journal-visa-info",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "undisputed": {
-  "slug": "undisputed",
-  "group": "undisputed",
-  "name": "UNDISPUTED",
-  "version": "0.1.1",
-  "status": "In build",
-  "platforms": [
-   "Android",
-   "iOS"
-  ],
-  "category": "game",
-  "subcategories": [],
-  "families": [
-   "Apple",
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=undisputed",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "usb-file-transfer": {
-  "slug": "usb-file-transfer",
-  "group": "usb-file-transfer",
-  "name": "USB File Transfer",
   "version": null,
-  "status": "In build",
-  "platforms": [
-   "Mac",
-   "Linux"
-  ],
-  "category": "tool",
-  "subcategories": [],
-  "families": [
-   "Apple",
-   "Linux"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=usb-file-transfer",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
- "visually-impaired-ai": {
-  "slug": "visually-impaired-ai",
-  "group": "visually-impaired-ai",
-  "name": "Visually Impaired AI: a home-screen assistant for a blind person",
-  "version": "0.1.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
+ "how-to-harvest": {
   "category": "app",
-  "subcategories": [],
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=visually-impaired-ai",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
   "frontEnd": {
-   "type": "none",
-   "url": null
+   "type": "preview",
+   "url": "front-ends/preview-how-to-harvest.html"
   },
-  "langBuilds": []
- },
- "voice-recorder": {
-  "slug": "voice-recorder",
-  "group": "voice-recorder",
-  "name": "Voice Recorder",
+  "group": "how-to-harvest",
+  "langBuilds": [],
+  "name": "How to Harvest",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "how-to-harvest",
+  "status": "In design",
+  "subcategories": [],
   "version": "0.0.0",
-  "status": "In build",
-  "platforms": [
-   "Android"
-  ],
-  "category": "app",
-  "subcategories": [],
-  "families": [
-   "Android"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=voice-recorder",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "icon-save": {
+  "category": "record",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [],
   "frontEnd": {
    "type": "none",
    "url": null
   },
-  "langBuilds": []
+  "group": "icon-save",
+  "langBuilds": [],
+  "name": "Icon Save",
+  "platforms": [],
+  "slug": "icon-save",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  },
- "we-got-tickets": {
-  "slug": "we-got-tickets",
-  "group": "we-got-tickets",
-  "name": "WE GOT TICKETS: a community board for events",
-  "version": "0.0.0",
-  "status": "In build",
+ "ig-watch": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-ig-watch.html"
+  },
+  "group": "ig-watch",
+  "langBuilds": [],
+  "name": "IG Watch",
   "platforms": [
    "Android"
   ],
-  "category": "app",
+  "slug": "ig-watch",
+  "status": "In build",
   "subcategories": [
    "social"
   ],
+  "version": "0.1.1",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "indy-travel": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
   "families": [
    "Android"
   ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=we-got-tickets",
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-indy-travel.html"
+  },
+  "group": "indy-travel",
+  "langBuilds": [],
+  "name": "Indy Travel",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "indy-travel",
+  "status": "Builds and stable",
+  "subcategories": [
+   "travel"
+  ],
+  "version": "0.1.1",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "ip-protection": {
+  "category": "record",
   "companion": false,
   "companionFor": null,
-  "webVersion": false,
+  "families": [],
   "frontEnd": {
    "type": "none",
    "url": null
   },
-  "langBuilds": []
- },
- "websites-and-dedicated-hosting": {
-  "slug": "websites-and-dedicated-hosting",
-  "group": "websites-and-dedicated-hosting",
-  "name": "Websites and Dedicated Hosting",
+  "group": "ip-protection",
+  "langBuilds": [],
+  "name": "IP Protection",
+  "platforms": [],
+  "slug": "ip-protection",
+  "status": "Standing record",
+  "subcategories": [],
   "version": null,
-  "status": "In build",
-  "platforms": [
-   "web"
-  ],
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "jobping": {
   "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-jobping.html"
+  },
+  "group": "jobping",
+  "langBuilds": [],
+  "name": "JobPing",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "jobping",
+  "status": "In build",
   "subcategories": [
    "business"
   ],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=websites-and-dedicated-hosting",
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "kali-linux": {
+  "category": "course",
   "companion": false,
   "companionFor": null,
-  "webVersion": true,
+  "families": [
+   "Android"
+  ],
   "frontEnd": {
    "type": "none",
    "url": null
   },
-  "langBuilds": []
- },
- "work-log": {
-  "slug": "work-log",
-  "group": "work-log",
-  "name": "Work Log",
-  "version": null,
-  "status": "Standing record",
-  "platforms": [],
-  "category": "record",
-  "subcategories": [],
-  "families": [],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=work-log",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
- },
- "xnot-apk-signer": {
-  "slug": "xnot-apk-signer",
-  "group": "xnot-apk-signer",
-  "name": "Xnot Apk Signer",
-  "version": "0.7.0",
+  "group": "kali-linux-training-course",
+  "langBuilds": [],
+  "name": "Kali Linux Training Course",
+  "platforms": [
+   "Android",
+   "web"
+  ],
+  "slug": "kali-linux",
   "status": "In build",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": true
+ },
+ "launcher-home-ui-app": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-launcher-home-ui-app.html"
+  },
+  "group": "launcher-home-ui-app",
+  "langBuilds": [],
+  "name": "Launcher Home Ui App",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "launcher-home-ui-app",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.1.1",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "legal-kit": {
+  "category": "record",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "legal-kit",
+  "langBuilds": [],
+  "name": "Legal Kit",
+  "platforms": [
+   "web"
+  ],
+  "slug": "legal-kit",
+  "status": "Standing record",
+  "subcategories": [
+   "business"
+  ],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": true
+ },
+ "marvin": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "page",
+   "url": "front-ends/marvin-web.html"
+  },
+  "group": "marvin",
+  "langBuilds": [],
+  "name": "Marvin",
+  "platforms": [
+   "Android",
+   "web"
+  ],
+  "slug": "marvin",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.3.0",
+  "webStore": "apps/marvin.html",
+  "webVersion": true
+ },
+ "marvin-web": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "page",
+   "url": "front-ends/marvin-web.html"
+  },
+  "group": "marvin",
+  "langBuilds": [],
+  "name": "Marvin",
+  "platforms": [
+   "Android",
+   "web"
+  ],
+  "slug": "marvin-web",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.3.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": true
+ },
+ "memoirs": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-memoirs.html"
+  },
+  "group": "memoirs",
+  "langBuilds": [],
+  "name": "Memoirs",
+  "platforms": [],
+  "slug": "memoirs",
+  "status": "Spec stage",
+  "subcategories": [
+   "creative"
+  ],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "military-ai": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-military-ai.html"
+  },
+  "group": "military-ai",
+  "langBuilds": [],
+  "name": "Military AI: a search-and-chat app over the documented knowledge of every armed force and branch in the world",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "military-ai",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "mixology": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-mixology.html"
+  },
+  "group": "mixology",
+  "langBuilds": [],
+  "name": "Mixology",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "mixology",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.4.0",
+  "webStore": "apps/mixology.html",
+  "webVersion": false
+ },
+ "mobile-dev-kits": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-mobile-dev-kits.html"
+  },
+  "group": "mobile-dev-kits",
+  "langBuilds": [],
+  "name": "Mobile dev kits",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "mobile-dev-kits",
+  "status": "In build",
+  "subcategories": [
+   "reference"
+  ],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "mobile-test-generation": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-mobile-test-generation.html"
+  },
+  "group": "mobile-test-generation",
+  "langBuilds": [],
+  "name": "Mobile Test Generation",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "mobile-test-generation",
+  "status": "In build",
+  "subcategories": [
+   "educational"
+  ],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "my-modules": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-my-modules.html"
+  },
+  "group": "my-modules",
+  "langBuilds": [],
+  "name": "CashDublo Reusable Development Foundation",
+  "platforms": [],
+  "slug": "my-modules",
+  "status": "Standing record",
+  "subcategories": [
+   "library"
+  ],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "name-that-flag": {
+  "category": "game",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "name-that-flag",
+  "langBuilds": [],
+  "name": "Name That Flag",
+  "platforms": [
+   "Android",
+   "web"
+  ],
+  "slug": "name-that-flag",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.2.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": true
+ },
+ "offline-password-vault": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-offline-password-vault.html"
+  },
+  "group": "offline-password-vault",
+  "langBuilds": [],
+  "name": "Offline Password Vault",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "offline-password-vault",
+  "status": "In build",
+  "subcategories": [
+   "security"
+  ],
+  "version": "0.3.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "online-course": {
+  "category": "course",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "page",
+   "url": "front-ends/online-course.html"
+  },
+  "group": "online-course",
+  "langBuilds": [],
+  "name": "CashDublo Online Course",
+  "platforms": [
+   "web"
+  ],
+  "slug": "online-course",
+  "status": "In build",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": true
+ },
+ "onyx": {
+  "category": "record",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "onyx",
+  "langBuilds": [],
+  "name": "Onyx",
+  "platforms": [],
+  "slug": "onyx",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "onyx-app": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-onyx-app.html"
+  },
+  "group": "onyx-app",
+  "langBuilds": [],
+  "name": "Onyx: the house assistant as an app",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "onyx-app",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "operation-ai-phase-one": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-operation-ai-phase-one.html"
+  },
+  "group": "operation-ai-phase-one",
+  "langBuilds": [],
+  "name": "Operation AI Phase One",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "operation-ai-phase-one",
+  "status": "In build",
+  "subcategories": [
+   "testing"
+  ],
+  "version": "0.1.1",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "patent-it": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-patent-it.html"
+  },
+  "group": "patent-it",
+  "langBuilds": [],
+  "name": "Patent It!",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "patent-it",
+  "status": "In build",
+  "subcategories": [
+   "educational",
+   "business"
+  ],
+  "version": "0.1.0",
+  "webStore": "apps/patent-it.html",
+  "webVersion": false
+ },
+ "patent-research": {
+  "category": "record",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "patent-research",
+  "langBuilds": [],
+  "name": "Patent Research",
+  "platforms": [],
+  "slug": "patent-research",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "pcb-design": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-pcb-design.html"
+  },
+  "group": "pcb-design",
+  "langBuilds": [],
+  "name": "Pcb Design",
+  "platforms": [],
+  "slug": "pcb-design",
+  "status": "In design",
+  "subcategories": [
+   "design",
+   "hardware"
+  ],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "phone-hub": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple",
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-phone-hub.html"
+  },
+  "group": "phone-hub",
+  "langBuilds": [],
+  "name": "PhoneHub",
+  "platforms": [
+   "Android",
+   "iOS"
+  ],
+  "slug": "phone-hub",
+  "status": "Spec stage",
+  "subcategories": [
+   "utility"
+  ],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "pictureglobe": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-pictureglobe.html"
+  },
+  "group": "pictureglobe",
+  "langBuilds": [],
+  "name": "Your photos on a globe",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "pictureglobe",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.1.1",
+  "webStore": "apps/pictureglobe.html",
+  "webVersion": false
+ },
+ "player": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-player.html"
+  },
+  "group": "player",
+  "langBuilds": [],
+  "name": "Player",
+  "platforms": [
+   "Android",
+   "iOS"
+  ],
+  "slug": "player",
+  "status": "In build",
+  "subcategories": [
+   "music"
+  ],
+  "version": "0.4.4",
+  "webStore": "apps/player.html",
+  "webVersion": false
+ },
+ "podedpro": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-podedpro.html"
+  },
+  "group": "podedpro",
+  "langBuilds": [],
+  "name": "Podedpro Ios",
+  "platforms": [
+   "iOS"
+  ],
+  "slug": "podedpro",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.2.0",
+  "webStore": "apps/podedpro.html",
+  "webVersion": false
+ },
+ "production-course": {
+  "category": "course",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-production-course.html"
+  },
+  "group": "production-course",
+  "langBuilds": [],
+  "name": "production-course",
+  "platforms": [
+   "web"
+  ],
+  "slug": "production-course",
+  "status": "In build",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": true
+ },
+ "production-server-emulator": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple",
+   "Android",
+   "Windows",
+   "Linux"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-production-server-emulator.html"
+  },
+  "group": "production-server-emulator",
+  "langBuilds": [],
+  "name": "Production Server Emulator",
+  "platforms": [
+   "Android",
+   "Mac",
+   "Windows",
+   "Linux"
+  ],
+  "slug": "production-server-emulator",
+  "status": "In build",
+  "subcategories": [
+   "testing"
+  ],
+  "version": "0.3.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "rebuild-all": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-rebuild-all.html"
+  },
+  "group": "rebuild-all",
+  "langBuilds": [],
+  "name": "Rebuild-All",
   "platforms": [
    "Mac"
   ],
+  "slug": "rebuild-all",
+  "status": "In build",
+  "subcategories": [
+   "utility"
+  ],
+  "version": "0.0.0",
+  "webStore": "apps/rebuild-all.html",
+  "webVersion": false
+ },
+ "repo-registry": {
   "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-repo-registry.html"
+  },
+  "group": "repo-registry",
+  "langBuilds": [],
+  "name": "Repo registry",
+  "platforms": [],
+  "slug": "repo-registry",
+  "status": "Standing record",
+  "subcategories": [
+   "records"
+  ],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "repo-undo-backup-log": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-repo-undo-backup-log.html"
+  },
+  "group": "repo-undo-backup-log",
+  "langBuilds": [],
+  "name": "Repo Undo Backup Log",
+  "platforms": [],
+  "slug": "repo-undo-backup-log",
+  "status": "Standing record",
+  "subcategories": [
+   "records"
+  ],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "say": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-say.html"
+  },
+  "group": "say",
+  "langBuilds": [],
+  "name": "SAY",
+  "platforms": [
+   "Android",
+   "iOS"
+  ],
+  "slug": "say",
+  "status": "In build",
+  "subcategories": [
+   "educational"
+  ],
+  "version": "0.2.4",
+  "webStore": "apps/say.html",
+  "webVersion": false
+ },
+ "script-installer": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-script-installer.html"
+  },
+  "group": "script-installer",
+  "langBuilds": [],
+  "name": "Script Installer",
+  "platforms": [
+   "Mac"
+  ],
+  "slug": "script-installer",
+  "status": "In build",
+  "subcategories": [
+   "utility"
+  ],
+  "version": "0.0.0",
+  "webStore": "apps/script-installer.html",
+  "webVersion": false
+ },
+ "secure-terminal": {
+  "category": "tool",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple",
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-secure-terminal.html"
+  },
+  "group": "secure-terminal",
+  "langBuilds": [],
+  "name": "Secure Terminal",
+  "platforms": [
+   "Android",
+   "Mac"
+  ],
+  "slug": "secure-terminal",
+  "status": "In design",
+  "subcategories": [
+   "security"
+  ],
+  "version": "1.20.0",
+  "webStore": "apps/secure-terminal.html",
+  "webVersion": false
+ },
+ "server": {
+  "category": "server",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "page",
+   "url": "front-ends/server.html"
+  },
+  "group": "current-production-server",
+  "langBuilds": [],
+  "name": "Current-Production-Server",
+  "platforms": [],
+  "slug": "server",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "showcase": {
+  "category": "website",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "page",
+   "url": "front-ends/showcase.html"
+  },
+  "group": "cashdublo-com-ps-githubsite",
+  "langBuilds": [],
+  "name": "CashDublo app showcase",
+  "platforms": [
+   "web"
+  ],
+  "slug": "showcase",
+  "status": "Live",
+  "subcategories": [],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": true
+ },
+ "social-media": {
+  "category": "record",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "social-media",
+  "langBuilds": [],
+  "name": "CashDublo app ads",
+  "platforms": [],
+  "slug": "social-media",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "split-screen": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-split-screen.html"
+  },
+  "group": "split-screen",
+  "langBuilds": [],
+  "name": "Split Screen",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "split-screen",
+  "status": "Proposed",
+  "subcategories": [],
+  "version": "0.0.0",
+  "webStore": "apps/split-screen.html",
+  "webVersion": false
+ },
+ "storyline-engine": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "storyline-engine",
+  "langBuilds": [],
+  "name": "Storyline Engine",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "storyline-engine",
+  "status": "In build",
+  "subcategories": [
+   "engine"
+  ],
+  "version": "0.3.1",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "storyline-engine-web-studio": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-storyline-engine-web-studio.html"
+  },
+  "group": "storyline-engine-web-studio",
+  "langBuilds": [],
+  "name": "Storyline Engine Studio \u2014 web interface",
+  "platforms": [
+   "web"
+  ],
+  "slug": "storyline-engine-web-studio",
+  "status": "In build",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": true
+ },
+ "storyline-player": {
+  "category": "game",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple",
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-storyline-player.html"
+  },
+  "group": "storyline-player",
+  "langBuilds": [],
+  "name": "Storyline Player",
+  "platforms": [
+   "Android",
+   "iOS"
+  ],
+  "slug": "storyline-player",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.3.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "storyline-studio-games": {
+  "category": "game",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-storyline-studio-games.html"
+  },
+  "group": "storyline-studio-games",
+  "langBuilds": [],
+  "name": "storyline..studio..Games",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "storyline-studio-games",
+  "status": "Still being built",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "storyline-studios": {
+  "category": "game",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple",
+   "Windows",
+   "Linux"
+  ],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "storyline-studio",
+  "langBuilds": [],
+  "name": "Storyline Studio",
+  "platforms": [
+   "Mac",
+   "Windows",
+   "Linux"
+  ],
+  "slug": "storyline-studios",
+  "status": "In build",
+  "subcategories": [
+   "creative"
+  ],
+  "version": "0.2.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "teaching-games": {
+  "category": "game",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-teaching-games.html"
+  },
+  "group": "teaching-games",
+  "langBuilds": [],
+  "name": "Teaching Games",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "teaching-games",
+  "status": "In design",
+  "subcategories": [
+   "educational"
+  ],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "testra-accuracy": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-testra-accuracy.html"
+  },
+  "group": "testra-accuracy",
+  "langBuilds": [],
+  "name": "Testra Accuracy",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "testra-accuracy",
+  "status": "In build",
+  "subcategories": [
+   "educational"
+  ],
+  "version": "0.2.0",
+  "webStore": "apps/testra-accuracy.html",
+  "webVersion": false
+ },
+ "theme-studio": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-theme-studio.html"
+  },
+  "group": "theme-studio",
+  "langBuilds": [],
+  "name": "Theme Studio",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "theme-studio",
+  "status": "In build",
+  "subcategories": [
+   "design"
+  ],
+  "version": "0.4.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "time-clock": {
+  "category": "tool",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-time-clock.html"
+  },
+  "group": "time-clock",
+  "langBuilds": [],
+  "name": "Time Clock",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "time-clock",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": "0.1.1",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "train-ai-models-app": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-train-ai-models-app.html"
+  },
+  "group": "train-ai-models-app",
+  "langBuilds": [],
+  "name": "the training models interface app: a dashboard that touches base with the AI Training service",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "train-ai-models-app",
+  "status": "In build",
+  "subcategories": [
+   "dashboard"
+  ],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "train-ai-models-data": {
+  "category": "record",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "train-ai-models-data",
+  "langBuilds": [],
+  "name": "train-ai-models-data",
+  "platforms": [],
+  "slug": "train-ai-models-data",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "translator": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-translator.html"
+  },
+  "group": "app-translator",
+  "langBuilds": [],
+  "name": "App Translator",
+  "platforms": [
+   "Mac"
+  ],
+  "slug": "translator",
+  "status": "In build",
+  "subcategories": [
+   "utility"
+  ],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "travel-journal": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "page",
+   "url": "front-ends/travel-journal-web.html"
+  },
+  "group": "travel-journal",
+  "langBuilds": [],
+  "name": "Travel Journal",
+  "platforms": [
+   "Android",
+   "iOS",
+   "web"
+  ],
+  "slug": "travel-journal",
+  "status": "In build",
+  "subcategories": [
+   "travel"
+  ],
+  "version": "0.3.0",
+  "webStore": "apps/travel-journal.html",
+  "webVersion": true
+ },
+ "travel-journal-visa-info": {
+  "category": "record",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "travel-journal-visa-info",
+  "langBuilds": [],
+  "name": "Travel Journal Visa Info",
+  "platforms": [],
+  "slug": "travel-journal-visa-info",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "travel-journal-web": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "page",
+   "url": "front-ends/travel-journal-web.html"
+  },
+  "group": "travel-journal",
+  "langBuilds": [],
+  "name": "Travel Journal",
+  "platforms": [
+   "Android",
+   "iOS",
+   "web"
+  ],
+  "slug": "travel-journal-web",
+  "status": "In build",
+  "subcategories": [
+   "travel"
+  ],
+  "version": "0.3.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": true
+ },
+ "tts-widget": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-tts-widget.html"
+  },
+  "group": "ttswidget",
+  "langBuilds": [],
+  "name": "TTS Widget",
+  "platforms": [
+   "Android",
+   "iOS"
+  ],
+  "slug": "tts-widget",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.5.0",
+  "webStore": "apps/tts-widget.html",
+  "webVersion": false
+ },
+ "undisputed": {
+  "category": "game",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple",
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-undisputed.html"
+  },
+  "group": "undisputed",
+  "langBuilds": [],
+  "name": "UNDISPUTED",
+  "platforms": [
+   "Android",
+   "iOS"
+  ],
+  "slug": "undisputed",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.1.1",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "usb-file-transfer": {
+  "category": "tool",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple",
+   "Linux"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-usb-file-transfer.html"
+  },
+  "group": "usb-file-transfer",
+  "langBuilds": [],
+  "name": "USB File Transfer",
+  "platforms": [
+   "Mac",
+   "Linux"
+  ],
+  "slug": "usb-file-transfer",
+  "status": "In build",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "visually-impaired-ai": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-visually-impaired-ai.html"
+  },
+  "group": "visually-impaired-ai",
+  "langBuilds": [],
+  "name": "Visually Impaired AI: a home-screen assistant for a blind person",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "visually-impaired-ai",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.1.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "voice-model": {
+  "category": "model",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-voice-model.html"
+  },
+  "group": "your-voice-model",
+  "langBuilds": [],
+  "name": "Build your own voice",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "voice-model",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.1.0",
+  "webStore": "apps/voice-model.html",
+  "webVersion": false
+ },
+ "voice-recorder": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-voice-recorder.html"
+  },
+  "group": "voice-recorder",
+  "langBuilds": [],
+  "name": "Voice Recorder",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "voice-recorder",
+  "status": "In build",
+  "subcategories": [],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "we-got-tickets": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-we-got-tickets.html"
+  },
+  "group": "we-got-tickets",
+  "langBuilds": [],
+  "name": "WE GOT TICKETS: a community board for events",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "we-got-tickets",
+  "status": "In build",
+  "subcategories": [
+   "social"
+  ],
+  "version": "0.0.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "websites-and-dedicated-hosting": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-websites-and-dedicated-hosting.html"
+  },
+  "group": "websites-and-dedicated-hosting",
+  "langBuilds": [],
+  "name": "Websites and Dedicated Hosting",
+  "platforms": [
+   "web"
+  ],
+  "slug": "websites-and-dedicated-hosting",
+  "status": "In build",
+  "subcategories": [
+   "business"
+  ],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": true
+ },
+ "wifi-tether": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Android"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-wifi-tether.html"
+  },
+  "group": "wifi-tether-app",
+  "langBuilds": [],
+  "name": "Wifi Tether App",
+  "platforms": [
+   "Android"
+  ],
+  "slug": "wifi-tether",
+  "status": "Builds and stable",
+  "subcategories": [],
+  "version": "0.7.0",
+  "webStore": "apps/wifi-tether.html",
+  "webVersion": false
+ },
+ "work-log": {
+  "category": "record",
+  "companion": false,
+  "companionFor": null,
+  "families": [],
+  "frontEnd": {
+   "type": "none",
+   "url": null
+  },
+  "group": "work-log",
+  "langBuilds": [],
+  "name": "Work Log",
+  "platforms": [],
+  "slug": "work-log",
+  "status": "Standing record",
+  "subcategories": [],
+  "version": null,
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
+ },
+ "xnot-apk-signer": {
+  "category": "Development Only",
+  "companion": false,
+  "companionFor": null,
+  "families": [
+   "Apple"
+  ],
+  "frontEnd": {
+   "type": "preview",
+   "url": "front-ends/preview-xnot-apk-signer.html"
+  },
+  "group": "xnot-apk-signer",
+  "langBuilds": [],
+  "name": "Xnot Apk Signer",
+  "platforms": [
+   "Mac"
+  ],
+  "slug": "xnot-apk-signer",
+  "status": "In build",
   "subcategories": [
    "signing",
    "builder"
   ],
-  "families": [
-   "Apple"
-  ],
-  "webStore": "https://bigodom1984-github-io.pages.dev/store/app.html?app=xnot-apk-signer",
-  "companion": false,
-  "companionFor": null,
-  "webVersion": false,
-  "frontEnd": {
-   "type": "none",
-   "url": null
-  },
-  "langBuilds": []
+  "version": "0.7.0",
+  "webStore": "cashdublo-app-store.html",
+  "webVersion": false
  }
 };

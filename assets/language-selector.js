@@ -213,7 +213,9 @@
     wrap.appendChild(btn);
     wrap.appendChild(panel);
     var brand = header.querySelector(".cd-site-brand");
-    if (brand && brand.parentNode === header) brand.insertAdjacentElement("afterend", wrap);
+    var loginLink = header.querySelector(".cd-header-login");
+    var anchorEl = (loginLink && loginLink.parentNode === header) ? loginLink : brand;
+    if (anchorEl && anchorEl.parentNode === header) anchorEl.insertAdjacentElement("afterend", wrap);
     else header.appendChild(wrap);
 
     function reflect() {
