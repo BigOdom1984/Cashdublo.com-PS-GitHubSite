@@ -103,8 +103,8 @@ footer a{color:var(--lime)}
 (function(){
 "use strict";
 var SHELF = "https://cashdublo.vercel.app/api/store/catalog";
-var APPS = (window.CD_STORE_APPS || []).slice();
-var CAT_LABELS = {app:"Apps", game:"Games", tool:"Tools", course:"Courses", model:"AI models", server:"Servers", website:"Websites", store:"Store", module:"Modules", record:"Records"};
+var APPS = (window.CD_STORE_APPS || []).filter(function (a) { return ["model", "module", "record", "server", "store", "website"].indexOf(a.category) < 0; });
+var CAT_LABELS = {app:"Apps", game:"Games", tool:"Tools", course:"Courses"};
 var PLAT_LABELS = {android:"Android", ios:"iOS", web:"Web", desktop:"Desktop", windows:"Windows", linux:"Linux", macos:"Mac"};
 var state = { q:"", cat:"all", plat:"all" };
 function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
