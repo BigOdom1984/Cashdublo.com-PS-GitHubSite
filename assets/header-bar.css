@@ -1,6 +1,6 @@
 /* CashDublo green bar — Founder's arrangement (2026-12-07), identical on
  * every page: brand far left and larger · Log in · Language (LN) · menu
- * (three dots in a circle, icon only) · coin counter chip. Buttons are
+ * pill (the word Menu + three lines) · coin counter chip. Buttons are
  * small and a little less tall across the board. This file loads after
  * the older header styles and settles the bar; the acceptance target is
  * Chrome on an Android phone at 360–390px wide. */
@@ -13,24 +13,25 @@
 .cd-site-header .cd-ln{margin-left:0!important;flex:0 0 auto}
 .cd-site-header .cd-ln-btn{min-height:34px;padding:4px 11px;font-size:.86rem}
 .cd-header-hit{position:relative!important;inset:auto!important;width:auto!important;height:auto!important;flex:0 0 auto!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:0!important;background:transparent!important;text-align:center!important}
-.cd-header-hit .cd-menu-btn{display:inline-grid;place-items:center;width:34px;height:34px;border:1.5px solid #9db6a8;border-radius:50%;background:#28534d;color:#c9ed72}
+.cd-header-hit .cd-menu-btn{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:4px 13px;border:1.5px solid #9db6a8;border-radius:999px;background:#28534d;color:#fffdf8;font-weight:850;font-size:.86rem;line-height:1;white-space:nowrap}
 .cd-header-hit:hover .cd-menu-btn,.cd-header-hit:focus-visible .cd-menu-btn{background:#35645c}
 .cd-header-hit:focus-visible{outline:none}
 .cd-header-hit:focus-visible .cd-menu-btn{outline:3px solid #c9ed72;outline-offset:2px}
-.cd-header-hit .cd-menu-btn svg{width:18px;height:18px;display:block}
+.cd-header-hit .cd-menu-btn svg{width:17px;height:17px;display:block;flex:0 0 auto}
 .cd-site-header .cd-hunt-chip{margin-left:auto}
 .cd-site-tagline{display:none!important}
 @media (max-width:700px){
  .cd-site-header{gap:7px!important;min-height:54px!important;padding:7px 10px!important}
- .cd-site-brand{font-size:1.22rem!important}
+ .cd-site-brand{font-size:1.05rem!important}
  .cd-header-login{min-height:32px;padding:3px 10px;font-size:.8rem}
  .cd-site-header .cd-ln-btn{min-height:32px;padding:3px 9px;font-size:.8rem}
- .cd-header-hit .cd-menu-btn{width:32px;height:32px}
+ .cd-header-hit .cd-menu-btn{min-height:32px;padding:3px 11px;font-size:.8rem;gap:7px}
+ .cd-header-hit .cd-menu-btn svg{width:15px;height:15px}
  .cd-site-header .cd-hunt-chip{min-height:32px;padding:3px 9px}
  .cd-hunt-chip-n{font-size:.8rem}
 }
 @media (max-width:400px){
- .cd-site-brand{font-size:1.08rem!important}
+ .cd-site-brand{font-size:.98rem!important}
  .cd-site-header .cd-ln-code{display:none}
  .cd-site-header{gap:6px!important;padding:7px 8px!important}
 }
