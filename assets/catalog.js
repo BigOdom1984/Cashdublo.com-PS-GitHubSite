@@ -327,12 +327,58 @@
         first.reverse().forEach(function (c) { grid.insertBefore(c, heading.nextSibling); });
       }
     }
-    /* filter bar: platform buttons + registry category/status selects */
+    /* filter bar: platform buttons + registry category/status selects.
+     * On All Apps the platforms stand as their own row under the
+     * sub-menu bar: Android · iPhone/iOS · Mac · Windows · Linux on one
+     * line — no All Apps button, no Companion Apps button (tapping the
+     * active platform again shows everything). */
+    var onAppsPage = /\/apps\.html$/.test(location.pathname);
+    var platformRow = null;
+    if (onAppsPage && !document.querySelector(".cd-platform-row")) {
+      platformRow = document.createElement("div");
+      platformRow.className = "cd-platform-row";
+      platformRow.style.cssText = "display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;margin:10px 0 2px;align-items:center";
+      var rowLabels = [["android", "Android"], ["ios", "iPhone/iOS"], ["macos", "Mac"], ["windows", "Windows"], ["linux", "Linux"]];
+      var markRow = function () {
+        Array.prototype.forEach.call(platformRow.querySelectorAll(".cd-platform-btn"), function (btn) {
+          var on = FILTER_STATE.platform === btn.dataset.cdFilter;
+          btn.style.background = on ? "#28534d" : "transparent";
+          btn.style.color = on ? "#eaf3e4" : "#28534d";
+        });
+      };
+      rowLabels.forEach(function (pair) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "cd-platform-btn";
+        b.dataset.cdFilter = pair[0];
+        b.style.cssText = "border:1px solid #28534d;background:transparent;color:#28534d;border-radius:999px;padding:7px 13px;font-weight:800;cursor:pointer;white-space:nowrap;flex:0 0 auto";
+        b.textContent = pair[1];
+        b.addEventListener("click", function () {
+          FILTER_STATE.platform = FILTER_STATE.platform === pair[0] ? "all" : pair[0];
+          markRow();
+          applyAllFilters(cards);
+        });
+        platformRow.appendChild(b);
+      });
+      markRow();
+      var collHead = null;
+      Array.prototype.forEach.call(document.querySelectorAll("main h2, main h1"), function (h) {
+        if (!collHead && /collection/i.test(h.textContent)) collHead = h;
+      });
+      if (collHead && collHead.parentNode) collHead.parentNode.insertBefore(platformRow, collHead);
+      else grid.parentNode.insertBefore(platformRow, grid);
+      [300, 900].forEach(function (ms) {
+        setTimeout(function () {
+          var nav = document.querySelector("nav.cd-primary-nav");
+          if (nav && nav.parentNode && platformRow) nav.parentNode.insertBefore(platformRow, nav.nextSibling);
+        }, ms);
+      });
+    }
     if (!document.querySelector(".cd-filter-bar")) {
       var bar = document.createElement("div");
       bar.className = "cd-filter-bar";
       bar.style.cssText = "display:flex;gap:8px;flex-wrap:wrap;margin:14px 0;align-items:center";
-      var classes = [["all", null], ["android", "android"], ["ios", "iphoneIos"], ["macos", "mac"], ["windows", "windows"], ["linux", "linux"], ["companion", null]];
+      var classes = onAppsPage ? [] : [["all", null], ["android", "android"], ["ios", "iphoneIos"], ["macos", "mac"], ["windows", "windows"], ["linux", "linux"], ["companion", null]];
       classes.forEach(function (pair) {
         var b = document.createElement("button");
         b.type = "button";
