@@ -33,6 +33,7 @@ try{ saved=JSON.parse(localStorage.getItem(KEY)||"null"); }catch(e){}
 var fresh = saved && (Date.now()-saved.ts) < WEEK;
 if(fresh){ return; }
 var ov=document.getElementById("cd-age"); if(!ov){ return; }
+var cdT=function(k,f){try{var c=localStorage.getItem("cd-lang")||"ENG";var t=window.CD_STRINGS;return (t&&t[c]&&t[c][k])||(t&&t.ENG&&t.ENG[k])||f;}catch(e){return f;}};
 ov.hidden=false;
 function close(){ ov.hidden=true; }
 function save(answer){
@@ -44,7 +45,7 @@ document.getElementById("cd-age-yes").addEventListener("click", function(){ save
 document.getElementById("cd-age-no").addEventListener("click", function(){
   var n=document.getElementById("cd-age-note");
   n.hidden=false;
-  n.textContent="All good — this site and the store will show you the family-safe shelf: the apps and games made for everyone. Come back any time.";
+  n.textContent=cdT("site.ageSafeNote","All good — this site and the store will show you the family-safe shelf: the apps and games made for everyone. Come back any time.");
   save("minor");
 });
 document.getElementById("cd-age-skip").addEventListener("click", function(ev){ ev.preventDefault(); close(); });
@@ -57,6 +58,7 @@ if(/news\.html$/.test(location.pathname)){ return; }
 var KEY="cdNewsSeenVisit";
 try{ if(sessionStorage.getItem(KEY)){ return; } }catch(e){}
 var PHOTO="img/icon-podedpro.png";
+var cdT=function(k,f){try{var c=localStorage.getItem("cd-lang")||"ENG";var t=window.CD_STRINGS;return (t&&t[c]&&t[c][k])||(t&&t.ENG&&t.ENG[k])||f;}catch(e){return f;}};
 var STORIES=[
 ["Every app is getting a plain-words manual","The first two are done: Contracts and Wi-Fi Tether now have manuals anyone can read, no tech talk. The rest of the apps are in line."],
 ["Contracts became a paper vault too","Besides signing, the Contracts app now keeps your important papers: photograph them, seal them, and find them again fast."],
@@ -108,20 +110,20 @@ function build(){
 if(document.getElementById("cdnews")){ return true; }
 var st=document.createElement("style"); st.textContent=css; document.head.appendChild(st);
 var ov=document.createElement("div"); ov.className="cdnews-overlay"; ov.id="cdnews";
-var rows=STORIES.map(function(s){ return "<div class=\"cdnews-story\"><button type=\"button\"><span class=\"cdnews-car\">&#9662;</span>"+s[0]+"</button><p>"+s[1]+"</p></div>"; }).join("");
+var rows=STORIES.map(function(s,i){ return "<div class=\"cdnews-story\"><button type=\"button\"><span class=\"cdnews-car\">&#9662;</span>"+cdT("site.story"+(i+1)+"t",s[0])+"</button><p>"+cdT("site.story"+(i+1)+"b",s[1])+"</p></div>"; }).join("");
 var BDAY = Date.now() < new Date("2026-11-25T00:00:00+07:00").getTime();
 if(BDAY){
 ov.innerHTML="<div class=\"cdnews-card\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Happy Birthday, Dad\">"
 +"<button class=\"cdnews-x\" type=\"button\" aria-label=\"Close\">&times;</button>"
-+"<div class=\"cdnews-in\" style=\"padding-top:26px\"><div class=\"cdnews-kick\">The CashDublo Newsletter — a special one</div>"
-+"<h2>&#127874; Happy Birthday, Dad.</h2>"
-+"<p style=\"font-size:1.08rem;color:#172d2b\">Thanks for giving me my first computer at 13.</p>"
-+"<p style=\"font-size:1.25rem;font-weight:900;letter-spacing:-.02em\">Look at me now.</p>"
++"<div class=\"cdnews-in\" style=\"padding-top:26px\"><div class=\"cdnews-kick\">"+cdT("site.bdayKicker","The CashDublo Newsletter — a special one")+"</div>"
++"<h2>"+cdT("site.bdayTitle","🎂 Happy Birthday, Dad.")+"</h2>"
++"<p style=\"font-size:1.08rem;color:#172d2b\">"+cdT("site.bdayThanks","Thanks for giving me my first computer at 13.")+"</p>"
++"<p style=\"font-size:1.25rem;font-weight:900;letter-spacing:-.02em\">"+cdT("site.bdayLook","Look at me now.")+"</p>"
 +"<p class=\"cdnews-sub\">— Greg</p>"
-+"<p style=\"margin:14px 0 6px;font-weight:800\">&#127925; Just the Two of Us — the original, for you, Dad.</p>"
++"<p style=\"margin:14px 0 6px;font-weight:800\">"+cdT("site.bdaySong","🎵 Just the Two of Us — the original, for you, Dad.")+"</p>"
 +"<div id=\"bday-song\" style=\"border-radius:12px;overflow:hidden;min-height:80px\"></div>"
-+"<p class=\"cdnews-sub\" style=\"margin-top:8px\">It starts on its own — and closing this card stops the song.</p>"
-+"<div class=\"cdnews-row\"><a class=\"cdnews-btn\" href=\"news.html\">Read the newsletter</a><button class=\"cdnews-btn alt\" type=\"button\" id=\"cdnews-close\">Close</button></div>"
++"<p class=\"cdnews-sub\" style=\"margin-top:8px\">"+cdT("site.bdayAuto","It starts on its own — and closing this card stops the song.")+"</p>"
++"<div class=\"cdnews-row\"><a class=\"cdnews-btn\" href=\"news.html\">"+cdT("site.newsRead","Read the newsletter")+"</a><button class=\"cdnews-btn alt\" type=\"button\" id=\"cdnews-close\">"+cdT("close","Close")+"</button></div>"
 +"</div></div>";
 document.body.appendChild(ov);
 ov.querySelector(".cdnews-x").addEventListener("click", close);
@@ -130,14 +132,14 @@ ov.addEventListener("click", function(ev){ if(ev.target===ov){ close(); } });
 cdAutoSound("bday-song","1ko2lVN0vKGUl9zrU0qSlT");
 return true;
 }
-ov.innerHTML="<div class=\"cdnews-card\" role=\"dialog\" aria-modal=\"true\" aria-label=\"The CashDublo Newsletter\">"
+ov.innerHTML="<div class=\"cdnews-card\" role=\"dialog\" aria-modal=\"true\" aria-label=\""+cdT("site.newsAria","The CashDublo Newsletter")+"\">"
 +"<button class=\"cdnews-x\" type=\"button\" aria-label=\"Close\">&times;</button>"
-+"<img src=\""+PHOTO+"\" alt=\"PodEdPro app icon\" onerror=\"this.style.display='none'\">"
-+"<div class=\"cdnews-in\"><div class=\"cdnews-kick\">The CashDublo Newsletter</div>"
-+"<h2>What's going on, in plain words.</h2>"
-+"<p class=\"cdnews-sub\">November 17, 2026 — the short version, for everybody. Tap a story to open it.</p>"
++"<img src=\""+PHOTO+"\" alt=\""+cdT("site.newsImgAlt","PodEdPro app icon")+"\" onerror=\"this.style.display='none'\">"
++"<div class=\"cdnews-in\"><div class=\"cdnews-kick\">"+cdT("site.newsKicker","The CashDublo Newsletter")+"</div>"
++"<h2>"+cdT("site.newsTitle","What's going on, in plain words.")+"</h2>"
++"<p class=\"cdnews-sub\">"+cdT("site.newsSub","November 17, 2026 — the short version, for everybody. Tap a story to open it.")+"</p>"
 +rows
-+"<div class=\"cdnews-row\"><a class=\"cdnews-btn\" href=\"news.html\">Read the newsletter</a><button class=\"cdnews-btn alt\" type=\"button\" id=\"cdnews-close\">Not now</button></div>"
++"<div class=\"cdnews-row\"><a class=\"cdnews-btn\" href=\"news.html\">"+cdT("site.newsRead","Read the newsletter")+"</a><button class=\"cdnews-btn alt\" type=\"button\" id=\"cdnews-close\">"+cdT("site.newsNotNow","Not now")+"</button></div>"
 +"</div></div>";
 document.body.appendChild(ov);
 function close(){ ov.remove(); try{ sessionStorage.setItem(KEY,"1"); }catch(e){} }

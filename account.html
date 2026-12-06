@@ -3,8 +3,8 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Your account — CashDublo App Store</title>
-<meta name="description" content="Your CashDublo account: account settings, your password, membership access, and settings for your apps — standing ready, and lighting up when CashDublo accounts switch on.">
+<title data-cd-i18n="head.account.title">Your account — CashDublo App Store</title>
+<meta name="description" content="Your CashDublo account: account settings, your password, membership access, and settings for your apps — standing ready, and lighting up when CashDublo accounts switch on." data-cd-i18n-content="account.k001">
 <link rel="stylesheet" href="assets/site-navigation.css">
 <style>
 :root{--ink:#172d2b;--muted:#596d68;--paper:#f5f0e6;--white:#fffdf8;--line:#d8d4c9;--deep:#193d39;--lime:#c9ed72;--coral:#f0785e}
@@ -28,52 +28,52 @@ h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.05;letter-spacing:-.06em;mar
 .form button:disabled{opacity:.48;cursor:not-allowed}
 footer{text-align:center;background:var(--deep);color:#d5e2d9;padding:26px}
 footer a{color:var(--lime)}
-</style></head>
+</style><link rel="stylesheet" href="assets/language-selector.css"></head>
 <body>
-<section class="hero"><div class="kicker">The CashDublo store</div><h1>Your account</h1>
-<p>One account for the whole store: your settings, your password, your memberships, and the settings of your apps — the same account the CashDublo App Store app signs into.</p>
-<p><span class="tag">Accounts light up when sign-in switches on — this page stands ready, and says so plainly until then</span></p>
-<p class="account" id="account-line"><a href="login.html">Sign in to your CashDublo account</a></p></section>
+<section class="hero"><div class="kicker" data-cd-i18n="store.k002">The CashDublo store</div><h1 data-cd-i18n="account.k002">Your account</h1>
+<p data-cd-i18n="account.k003">One account for the whole store: your settings, your password, your memberships, and the settings of your apps — the same account the CashDublo App Store app signs into.</p>
+<p><span class="tag" data-cd-i18n="account.k004">Accounts light up when sign-in switches on — this page stands ready, and says so plainly until then</span></p>
+<p class="account" id="account-line"><a href="login.html" data-cd-i18n="store.k005">Sign in to your CashDublo account</a></p></section>
 <main class="wrap">
-<a class="back" href="cashdublo-app-store.html">← Back to the store</a>
-<p class="notice" id="dormant-note">CashDublo accounts are not switched on yet. When they are — one sitting at the server, nothing on this page to rebuild — every surface below wakes up with your own account: the settings save, the password form works, your memberships show, and your apps' settings stand here. Until that day the forms stand disabled rather than pretend to save anything.</p>
+<a class="back" href="cashdublo-app-store.html" data-cd-i18n="account.k005">← Back to the store</a>
+<p class="notice" id="dormant-note" data-cd-i18n="account.k006">CashDublo accounts are not switched on yet. When they are — one sitting at the server, nothing on this page to rebuild — every surface below wakes up with your own account: the settings save, the password form works, your memberships show, and your apps' settings stand here. Until that day the forms stand disabled rather than pretend to save anything.</p>
 
-<section class="panel"><h2>Account settings</h2>
-<p class="muted">The name and address your account answers to, shown the same way on every CashDublo surface.</p>
+<section class="panel"><h2 data-cd-i18n="account.k007">Account settings</h2>
+<p class="muted" data-cd-i18n="account.k008">The name and address your account answers to, shown the same way on every CashDublo surface.</p>
 <form class="form" id="account-settings">
-<label>Display name<input type="text" id="as-name" autocomplete="name" disabled placeholder="Your name, as the store shows it"></label>
-<label>Email address<input type="email" id="as-email" autocomplete="email" disabled placeholder="you@example.com"></label>
-<button type="submit" disabled>Save settings</button>
+<label><span data-cd-i18n="account.k009">Display name</span><input type="text" id="as-name" autocomplete="name" disabled placeholder="Your name, as the store shows it" data-cd-i18n-ph="account.k010"></label>
+<label><span data-cd-i18n="account.k011">Email address</span><input type="email" id="as-email" autocomplete="email" disabled placeholder="you@example.com" data-cd-i18n-ph="account.k012"></label>
+<button type="submit" disabled data-cd-i18n="account.k013">Save settings</button>
 </form>
 </section>
 
-<section class="panel"><h2>Change your password</h2>
-<p class="muted">Just like every other website: sign in, set a new password here, and it changes for the whole account — the store, the App Store app, and every surface that signs in with it. The change runs through the account provider itself; this page never holds your old password, and no password is ever typed into a page that is not the provider's own door.</p>
+<section class="panel"><h2 data-cd-i18n="account.k014">Change your password</h2>
+<p class="muted" data-cd-i18n="account.k015">Just like every other website: sign in, set a new password here, and it changes for the whole account — the store, the App Store app, and every surface that signs in with it. The change runs through the account provider itself; this page never holds your old password, and no password is ever typed into a page that is not the provider's own door.</p>
 <form class="form" id="password-form">
-<label>New password<input type="password" id="pw-new" autocomplete="new-password" disabled placeholder="A new password for your CashDublo account"></label>
-<label>New password again<input type="password" id="pw-again" autocomplete="new-password" disabled placeholder="The same new password, once more"></label>
-<button type="submit" disabled>Change password</button>
+<label><span data-cd-i18n="account.k016">New password</span><input type="password" id="pw-new" autocomplete="new-password" disabled placeholder="A new password for your CashDublo account" data-cd-i18n-ph="account.k017"></label>
+<label><span data-cd-i18n="account.k018">New password again</span><input type="password" id="pw-again" autocomplete="new-password" disabled placeholder="The same new password, once more" data-cd-i18n-ph="account.k019"></label>
+<button type="submit" disabled data-cd-i18n="account.k020">Change password</button>
 </form>
-<p class="muted">Accounts that sign in with Google or Apple keep their password with that provider — there is no CashDublo password to change, and this panel will say so for those accounts instead of offering a form that does nothing.</p>
+<p class="muted" data-cd-i18n="account.k021">Accounts that sign in with Google or Apple keep their password with that provider — there is no CashDublo password to change, and this panel will say so for those accounts instead of offering a form that does nothing.</p>
 </section>
 
-<section class="panel"><h2>Membership access</h2>
-<p>Memberships belong to apps, and this account is where yours will stand. When an app offers a membership and you hold it, it shows here — what it opens, when it renews, and its standing — beside the app's own price terms, which are set per app and stated on its store page and in the <a href="memberships.html">pricing and memberships guide</a>.</p>
-<p>What a membership opens is the premium side of its app. Where an app offers it, a membership paid for through the app itself counts here too: sign into this account, and the same membership opens that app's premium side on the other surfaces — so a membership bought on the phone is honored on the web, and the other way around. Premium access is an entitlement the server checks, never a switch a page flips on its own word.</p>
-<p class="muted">No memberships stand on any account today, because accounts are not switched on yet. Nothing here invents a price: each app's membership terms are its own, set in the App Catalog and shown before anyone pays.</p>
+<section class="panel"><h2 data-cd-i18n="account.k022">Membership access</h2>
+<p><span data-cd-i18n="account.k023">Memberships belong to apps, and this account is where yours will stand. When an app offers a membership and you hold it, it shows here — what it opens, when it renews, and its standing — beside the app's own price terms, which are set per app and stated on its store page and in the </span><a href="memberships.html" data-cd-i18n="account.k024">pricing and memberships guide</a>.</p>
+<p data-cd-i18n="account.k025">What a membership opens is the premium side of its app. Where an app offers it, a membership paid for through the app itself counts here too: sign into this account, and the same membership opens that app's premium side on the other surfaces — so a membership bought on the phone is honored on the web, and the other way around. Premium access is an entitlement the server checks, never a switch a page flips on its own word.</p>
+<p class="muted" data-cd-i18n="account.k026">No memberships stand on any account today, because accounts are not switched on yet. Nothing here invents a price: each app's membership terms are its own, set in the App Catalog and shown before anyone pays.</p>
 </section>
 
-<section class="panel"><h2>Settings for your apps</h2>
-<p>Some apps carry settings that belong to you, not to one device — the way the app greets you, the units it counts in, the look it wears. Those settings will stand here, one app at a time, changeable from the website: pick the app, change the setting, and the app reads the change through the CashDublo server the next time it checks in — the same value on the phone, the tablet, and the web.</p>
+<section class="panel"><h2 data-cd-i18n="account.k027">Settings for your apps</h2>
+<p data-cd-i18n="account.k028">Some apps carry settings that belong to you, not to one device — the way the app greets you, the units it counts in, the look it wears. Those settings will stand here, one app at a time, changeable from the website: pick the app, change the setting, and the app reads the change through the CashDublo server the next time it checks in — the same value on the phone, the tablet, and the web.</p>
 <form class="form" id="app-settings-picker">
-<label>Choose an app<select id="as-app" disabled><option>Loading the catalogue…</option></select></label>
+<label><span data-cd-i18n="account.k029">Choose an app</span><select id="as-app" disabled><option data-cd-i18n="account.k030">Loading the catalogue…</option></select></label>
 </form>
-<p class="muted" id="as-note">The picker fills from the same App Catalog the store shelves read. An app's settings appear here only when that app declares them for the account — each app names its own account settings in its own record, and the website offers exactly those, never a setting the app has not declared. This surface wakes with the same switch-on as the rest of the page; the contract it will speak — the shape of an app's settings, how the app reads them, and how a change made here reaches the app — stands written in the store's record (store/account-contract.md).</p>
+<p class="muted" id="as-note" data-cd-i18n="account.k031">The picker fills from the same App Catalog the store shelves read. An app's settings appear here only when that app declares them for the account — each app names its own account settings in its own record, and the website offers exactly those, never a setting the app has not declared. This surface wakes with the same switch-on as the rest of the page; the contract it will speak — the shape of an app's settings, how the app reads them, and how a change made here reaches the app — stands written in the store's record (store/account-contract.md).</p>
 </section>
 
-<p><a href="cashdublo-app-store.html">The store shelves</a> · <a href="memberships.html">App pricing and memberships</a> · <a href="login.html">Sign in</a></p>
+<p><a href="cashdublo-app-store.html" data-cd-i18n="account.k032">The store shelves</a> · <a href="memberships.html" data-cd-i18n="store.k041">App pricing and memberships</a> · <a href="login.html" data-cd-i18n="account.k033">Sign in</a></p>
 </main>
-<footer>CashDublo — built by Cash.<div class="cd-footer-legal"><a href="privacy.html">Privacy Policy</a><a href="mailto:cash.dublo@gmail.com">Contact Us</a></div></footer>
+<footer><span data-cd-i18n="course.k199">CashDublo — built by Cash.</span><div class="cd-footer-legal"><a href="privacy.html" data-cd-i18n="design.k072">Privacy Policy</a><a href="mailto:cash.dublo@gmail.com" data-cd-i18n="design.k073">Contact Us</a></div></footer>
 <script src="store/apps-data.js"></script>
 <script>
 (function(){
@@ -152,4 +152,4 @@ body{background:linear-gradient(135deg,#fffdf8 0%,var(--paper) 55%,#f1ead6 100%)
 footer{background:linear-gradient(135deg,#225a4b 0%,var(--deep) 52%,#102723 100%)}
 .panel{background:linear-gradient(135deg,var(--white) 0%,#f9f3e2 100%)}
 </style>
-</body></html>
+<script src="assets/languages.js"></script><script src="assets/language-selector.js"></script></body></html>

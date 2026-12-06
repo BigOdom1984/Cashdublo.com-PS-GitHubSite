@@ -183,3 +183,33 @@
 .grid>.card>.links a{white-space:nowrap}
 .grid>.card>.plats{margin:0;font-size:.7rem;letter-spacing:.06em;white-space:normal}
 .card-pricing:has(+ .card-pricing){display:none}
+
+/* Header arrangement (language pass): the logo sits at the left of the
+   bar, the slim language button rides right beside it, and the Menu pill
+   keeps the right edge. One row, no wrap, at phone widths too. */
+.cd-site-header {
+  display: flex !important;
+  grid-template-columns: none !important;
+  justify-content: flex-start !important;
+  flex-wrap: nowrap !important;
+}
+
+.cd-site-brand {
+  grid-column: auto !important;
+  justify-self: start !important;
+}
+
+.cd-site-header .cd-ln {
+  position: relative !important;
+  z-index: 6 !important;
+}
+
+.cd-site-tagline {
+  margin-left: 12px;
+}
+
+@media (max-width: 700px) {
+  .cd-site-tagline {
+    display: none !important;
+  }
+}

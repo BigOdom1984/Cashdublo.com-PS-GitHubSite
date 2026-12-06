@@ -1,13 +1,14 @@
 (function(){
  "use strict";
+ const T=(k,fb)=>{try{const code=localStorage.getItem("cd-lang")||"ENG";const t=window.CD_STRINGS;return (t&&t[code]&&t[code][k])||(t&&t.ENG&&t.ENG[k])||fb;}catch(e){return fb;}};
  function init(root=document){
   const header=root.querySelector("[data-cd-header]"),toggle=header&&header.querySelector("[data-cd-toggle]"),drawerId=toggle?.getAttribute("aria-controls")||"cd-site-drawer",drawer=root.getElementById?root.getElementById(drawerId):document.getElementById(drawerId);
   if(!header||!toggle||!drawer||toggle.dataset.cdBound==="1")return;
   // A consistent customer account entry sits at the far left of the site header.
   if(!header.querySelector(".cd-login-link")){
    const login=document.createElement("a");
-   login.className="cd-login-link";login.href="./login.html";login.textContent="Log in";
-   login.setAttribute("aria-label","Log in to your CashDublo account");
+   login.className="cd-login-link";login.href="./login.html";login.textContent=T("logIn","Log in");login.setAttribute("data-cd-i18n","logIn");
+   login.setAttribute("aria-label",T("logInAria","Log in to your CashDublo account"));login.setAttribute("data-cd-i18n-label","logInAria");
    const brand=header.querySelector(".cd-site-brand");
    if(brand)header.insertBefore(login,brand);else header.insertBefore(login,header.firstChild);
   }
@@ -15,7 +16,7 @@
   if(!document.querySelector("[data-cd-quick-nav]")){
    const quick=document.createElement("nav");
    quick.className="cd-quick-nav";quick.dataset.cdQuickNav="1";
-   quick.setAttribute("aria-label","Customizable shortcuts");
+   quick.setAttribute("aria-label",T("quickNavAria","Customizable shortcuts"));quick.setAttribute("data-cd-i18n-label","quickNavAria");
    header.insertAdjacentElement("afterend",quick);
   }
   // Long-press quick links to swap destinations from the complete site menu.
@@ -24,8 +25,8 @@
    quickNav.dataset.cdEditable="1";
    const picker=document.createElement("section");
    picker.className="cd-quick-picker";picker.hidden=true;
-   picker.setAttribute("role","dialog");picker.setAttribute("aria-modal","true");picker.setAttribute("aria-label","Customize quick navigation");
-   picker.innerHTML='<div class="cd-quick-picker-head"><strong>Customize quick links</strong><button type="button" data-cd-picker-close aria-label="Close">×</button></div><p>Choose a destination for this slot, or remove it. Changes are temporary until you decide to make them permanent.</p><div class="cd-quick-picker-list" data-cd-picker-list></div>';
+   picker.setAttribute("role","dialog");picker.setAttribute("aria-modal","true");picker.setAttribute("aria-label",T("quickPickerAria","Customize quick navigation"));picker.setAttribute("data-cd-i18n-label","quickPickerAria");
+   picker.innerHTML='<div class="cd-quick-picker-head"><strong>'+T("quickTitle","Customize quick links")+'</strong><button type="button" data-cd-picker-close aria-label="Close">×</button></div><p>'+T("quickIntro","Choose a destination for this slot, or remove it. Changes are temporary until you decide to make them permanent.")+'</p><div class="cd-quick-picker-list" data-cd-picker-list></div>';
    document.body.append(picker);
    let targetSlot=null,pressTimer=0,pressPointer=null,quickDrag=null,quickStart=null;
    const pickerList=picker.querySelector("[data-cd-picker-list]");
@@ -50,10 +51,10 @@
     if(quickNav.querySelector("[data-cd-quick-manage]"))return;
     const manage=document.createElement("button");
     manage.type="button";manage.className="cd-quick-manage";manage.dataset.cdQuickManage="1";
-    manage.textContent="＋ Customize shortcuts";
+    manage.textContent=T("quickCustomize","＋ Customize shortcuts");
     manage.setAttribute("aria-expanded","false");
     const panel=document.createElement("div");panel.className="cd-quick-manage-panel";panel.hidden=true;
-    panel.innerHTML='<div class="cd-quick-manage-head"><strong>Customize the top bar</strong><span>Choose the menu headers you want here. The full menu stays available from the green header.</span></div><div class="cd-quick-manage-options" data-cd-quick-options></div>';
+    panel.innerHTML='<div class="cd-quick-manage-head"><strong>'+T("quickBarTitle","Customize the top bar")+'</strong><span>'+T("quickBarIntro","Choose the menu headers you want here. The full menu stays available from the green header.")+'</span></div><div class="cd-quick-manage-options" data-cd-quick-options></div>';
     quickNav.append(manage);quickNav.insertAdjacentElement("afterend",panel);
     const options=panel.querySelector("[data-cd-quick-options]");
     function renderOptions(){
@@ -77,7 +78,7 @@
     }
     manage.addEventListener("click",()=>{
      const opening=panel.hidden;panel.hidden=!opening;manage.setAttribute("aria-expanded",String(opening));
-     manage.textContent=opening?"Done customizing":"＋ Customize shortcuts";
+     manage.textContent=opening?T("quickDone","Done customizing"):T("quickCustomize","＋ Customize shortcuts");
      if(opening)renderOptions();
     });
    }
@@ -90,7 +91,7 @@
      b.addEventListener("click",()=>{setSlot(slot,choice.label,choice.href,choice.groupId);closePicker();});
      pickerList.append(b);
     });
-    const remove=document.createElement("button");remove.type="button";remove.className="cd-quick-remove";remove.textContent="Remove this shortcut";
+    const remove=document.createElement("button");remove.type="button";remove.className="cd-quick-remove";remove.textContent=T("quickRemove","Remove this shortcut");
     remove.addEventListener("click",()=>{slot.remove();closePicker();});
     pickerList.append(remove);
     picker.hidden=false;document.body.classList.add("cd-picker-open");
@@ -195,7 +196,7 @@
    backEnds.dataset.cdCategory="back-ends";
    const ordered=[home,comments,featured,applications,frontEnds,backEnds,memberships,websiteDesign,appStore,products,platformGroup,courses,code,newsletter,privacy,about].filter(Boolean);
    ordered.forEach(el=>menuInner.append(el));
-   if(!featured){const a=document.createElement("a");a.href="./index.html#featured";a.textContent="Featured Apps";a.dataset.cdFeaturedLink="1";applications.insertAdjacentElement("beforebegin",a);}
+   if(!featured){const a=document.createElement("a");a.href="./index.html#featured";a.textContent=T("featuredApps","Featured Apps");a.dataset.cdFeaturedLink="1";applications.insertAdjacentElement("beforebegin",a);}
    menuInner.dataset.cdEnterpriseNav="1";
   }
   toggle.dataset.cdBound="1";

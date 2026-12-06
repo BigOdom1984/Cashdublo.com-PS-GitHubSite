@@ -3,8 +3,8 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>CashDublo App Store — every CashDublo app in one store</title>
-<meta name="description" content="The CashDublo App Store on the web: browse every CashDublo app, game and tool, see its price terms, and get it through the CashDublo server shelf.">
+<title data-cd-i18n="head.store.title">CashDublo App Store — every CashDublo app in one store</title>
+<meta name="description" content="The CashDublo App Store on the web: browse every CashDublo app, game and tool, see its price terms, and get it through the CashDublo server shelf." data-cd-i18n-content="store.k001">
 <link rel="stylesheet" href="assets/site-navigation.css">
 <style>
 :root{--ink:#172d2b;--muted:#596d68;--paper:#f5f0e6;--white:#fffdf8;--line:#d8d4c9;--deep:#193d39;--lime:#c9ed72;--coral:#f0785e}
@@ -54,48 +54,48 @@ h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.05;letter-spacing:-.06em;mar
 footer{text-align:center;background:var(--deep);color:#d5e2d9;padding:26px}
 footer a{color:var(--lime)}
 @media(max-width:800px){.grid,.info-grid{grid-template-columns:1fr}}
-</style></head>
+</style><link rel="stylesheet" href="assets/language-selector.css"></head>
 <body>
-<section class="hero"><div class="kicker">The CashDublo store</div><h1>CashDublo App Store</h1>
-<p>Every CashDublo app, game and tool on one shelf — the same store the CashDublo App Store app carries, here on the web. Browse the shelves, check each app's price terms, and get the ones that are ready through the CashDublo server.</p>
-<p><span class="tag">One catalogue · every platform · purchases complete through the server shelf</span></p>
-<p class="account" id="store-account"><a href="login.html">Sign in to your CashDublo account</a> · <a href="account.html">Your account &amp; membership</a></p></section>
+<section class="hero"><div class="kicker" data-cd-i18n="store.k002">The CashDublo store</div><h1 data-cd-i18n="design.k066">CashDublo App Store</h1>
+<p data-cd-i18n="store.k003">Every CashDublo app, game and tool on one shelf — the same store the CashDublo App Store app carries, here on the web. Browse the shelves, check each app's price terms, and get the ones that are ready through the CashDublo server.</p>
+<p><span class="tag" data-cd-i18n="store.k004">One catalogue · every platform · purchases complete through the server shelf</span></p>
+<p class="account" id="store-account"><a href="login.html" data-cd-i18n="store.k005">Sign in to your CashDublo account</a> · <a href="account.html" data-cd-i18n="store.k006">Your account &amp; membership</a></p></section>
 <main class="wrap">
-<p class="shelf" id="shelf-status">Purchases and downloads complete through the store shelf on the CashDublo server — the same shelf the App Store app reads. A download started is a download finished: packages move in pieces that resume when a connection drops, and every package is checked against its recorded fingerprint before it is installed.</p>
+<p class="shelf" id="shelf-status" data-cd-i18n="store.k007">Purchases and downloads complete through the store shelf on the CashDublo server — the same shelf the App Store app reads. A download started is a download finished: packages move in pieces that resume when a connection drops, and every package is checked against its recorded fingerprint before it is installed.</p>
 <div class="toolbar">
-<input type="search" id="store-search" placeholder="Search the shelves — try &quot;music&quot;, &quot;travel&quot;, &quot;flags&quot;…" aria-label="Search the store">
-<div class="chips" id="cat-chips" role="group" aria-label="Browse by kind"></div>
-<div class="chips" id="plat-chips" role="group" aria-label="Browse by platform"></div>
+<input type="search" id="store-search" placeholder="Search the shelves — try &quot;music&quot;, &quot;travel&quot;, &quot;flags&quot;…" aria-label="Search the store" data-cd-i18n-ph="store.k008" data-cd-i18n-label="store.k009">
+<div class="chips" id="cat-chips" role="group" aria-label="Browse by kind" data-cd-i18n-label="store.k010"></div>
+<div class="chips" id="plat-chips" role="group" aria-label="Browse by platform" data-cd-i18n-label="store.k011"></div>
 </div>
 <p class="count" id="store-count"></p>
-<p class="stack-link"><a href="store/cards.html">Browse all as cards — one over the other →</a></p>
+<p class="stack-link"><a href="store/cards.html" data-cd-i18n="store.k012">Browse all as cards — one over the other →</a></p>
 <div class="grid" id="store-grid"></div>
 <noscript><p class="notice">The shelves need JavaScript to load. The full catalogue also stands on the <a href="apps.html">All apps page</a>.</p></noscript>
 
-<section id="talk-to-the-developer"><h2>Talk to the developer</h2>
-<p>Every CashDublo app is built by one developer — and this store is the standing door to him. A question about an app, a problem with a download, an idea for what an app should do next: write it here. The form opens your own mail app with the letter addressed and started; nothing is sent from this page, and nothing is collected by it.</p>
+<section id="talk-to-the-developer"><h2 data-cd-i18n="store.k013">Talk to the developer</h2>
+<p data-cd-i18n="store.k014">Every CashDublo app is built by one developer — and this store is the standing door to him. A question about an app, a problem with a download, an idea for what an app should do next: write it here. The form opens your own mail app with the letter addressed and started; nothing is sent from this page, and nothing is collected by it.</p>
 <form class="contact-form" id="dev-contact">
-<label>About which app?<input type="text" id="dc-app" autocomplete="off" placeholder="The app's name — or leave blank for the store itself"></label>
-<label>Your message<textarea id="dc-message" rows="5" placeholder="What happened, or what you would like to see…"></textarea></label>
-<button type="submit">Write to the developer →</button>
-<p class="muted">Addressed to cash.dublo@gmail.com, the public CashDublo address — the same address the footer carries.</p>
+<label><span data-cd-i18n="store.k015">About which app?</span><input type="text" id="dc-app" autocomplete="off" placeholder="The app's name — or leave blank for the store itself" data-cd-i18n-ph="store.k016"></label>
+<label><span data-cd-i18n="store.k017">Your message</span><textarea id="dc-message" rows="5" placeholder="What happened, or what you would like to see…" data-cd-i18n-ph="store.k018"></textarea></label>
+<button type="submit" data-cd-i18n="store.k019">Write to the developer →</button>
+<p class="muted" data-cd-i18n="store.k020">Addressed to cash.dublo@gmail.com, the public CashDublo address — the same address the footer carries.</p>
 </form>
 </section>
-<section id="about-this-store"><h2>About this store — the platform behind the shelves</h2>
-<p>A platform for developers to present their apps, distribute approved builds, manage customer purchases and subscriptions, handle licensing, and deliver updates through one coordinated service. The shelves above are that platform's catalogue, live on the web.</p>
+<section id="about-this-store"><h2 data-cd-i18n="store.k021">About this store — the platform behind the shelves</h2>
+<p data-cd-i18n="store.k022">A platform for developers to present their apps, distribute approved builds, manage customer purchases and subscriptions, handle licensing, and deliver updates through one coordinated service. The shelves above are that platform's catalogue, live on the web.</p>
 <div class="info-grid">
-<article class="info-card"><h3>App catalogue</h3><p>Product pages, app metadata, platform compatibility, release channels and approved downloads.</p></article>
-<article class="info-card"><h3>Commerce and licensing</h3><p>One-time purchases, subscriptions, receipts, refunds, entitlements and license status.</p></article>
-<article class="info-card"><h3>Distribution and updates</h3><p>Version manifests, package integrity checks, staged releases, device enrollment and update delivery.</p></article>
+<article class="info-card"><h3 data-cd-i18n="store.k023">App catalogue</h3><p data-cd-i18n="store.k024">Product pages, app metadata, platform compatibility, release channels and approved downloads.</p></article>
+<article class="info-card"><h3 data-cd-i18n="store.k025">Commerce and licensing</h3><p data-cd-i18n="store.k026">One-time purchases, subscriptions, receipts, refunds, entitlements and license status.</p></article>
+<article class="info-card"><h3 data-cd-i18n="store.k027">Distribution and updates</h3><p data-cd-i18n="store.k028">Version manifests, package integrity checks, staged releases, device enrollment and update delivery.</p></article>
 </div>
-<p><span class="tag">Development and availability status: to be confirmed</span></p>
+<p><span class="tag" data-cd-i18n="store.k029">Development and availability status: to be confirmed</span></p>
 </section>
-<section><h2>Product-specific pricing</h2><p>The App Store is the catalogue, checkout, licensing and delivery layer. It does not impose a separate platform membership just to browse or purchase an app. Each product owns its own price and customer entitlement: app memberships belong to apps; engine and studio licences belong to their development platforms; published games and web apps own their own purchase or access terms.</p><p class="muted">See the <a href="memberships.html#platform-pricing">CashDublo commercial architecture and pricing guide</a> for product ownership, proposed prices and items whose prices have not yet been set.</p></section>
-<section><h2>Security and customer protections</h2><p>Signing operations are handled only through the designated protected service. This public page intentionally contains no private signing material or operational key details. Customer access is controlled by documented entitlements, notices, grace periods and appeal procedures. Local customer data must not be destroyed or held hostage when a hosted entitlement is suspended.</p><p>Lawful criticism, negative reviews and complaints are not grounds for suspension or fees. Enforcement is limited to genuine material breaches such as fraud, security abuse or unlawful use, under clear published terms.</p></section>
-<section><h2>Availability</h2><p>This page is the storefront; purchases complete through the CashDublo server shelf. Do not treat a listing as purchasable until the platform, payment processing, licensing, support terms and release status have been verified for it.</p>
-<p><a href="website-design.html">Website design services</a> · <a href="memberships.html">App pricing and memberships</a> · <a href="account.html">Your account &amp; membership</a> · <a href="apps.html">Browse all apps</a></p></section>
+<section><h2 data-cd-i18n="store.k030">Product-specific pricing</h2><p data-cd-i18n="store.k031">The App Store is the catalogue, checkout, licensing and delivery layer. It does not impose a separate platform membership just to browse or purchase an app. Each product owns its own price and customer entitlement: app memberships belong to apps; engine and studio licences belong to their development platforms; published games and web apps own their own purchase or access terms.</p><p class="muted"><span data-cd-i18n="store.k032">See the </span><a href="memberships.html#platform-pricing" data-cd-i18n="store.k033">CashDublo commercial architecture and pricing guide</a><span data-cd-i18n="store.k034"> for product ownership, proposed prices and items whose prices have not yet been set.</span></p></section>
+<section><h2 data-cd-i18n="store.k035">Security and customer protections</h2><p data-cd-i18n="store.k036">Signing operations are handled only through the designated protected service. This public page intentionally contains no private signing material or operational key details. Customer access is controlled by documented entitlements, notices, grace periods and appeal procedures. Local customer data must not be destroyed or held hostage when a hosted entitlement is suspended.</p><p data-cd-i18n="store.k037">Lawful criticism, negative reviews and complaints are not grounds for suspension or fees. Enforcement is limited to genuine material breaches such as fraud, security abuse or unlawful use, under clear published terms.</p></section>
+<section><h2 data-cd-i18n="store.k038">Availability</h2><p data-cd-i18n="store.k039">This page is the storefront; purchases complete through the CashDublo server shelf. Do not treat a listing as purchasable until the platform, payment processing, licensing, support terms and release status have been verified for it.</p>
+<p><a href="website-design.html" data-cd-i18n="store.k040">Website design services</a> · <a href="memberships.html" data-cd-i18n="store.k041">App pricing and memberships</a> · <a href="account.html" data-cd-i18n="store.k006">Your account &amp; membership</a> · <a href="apps.html" data-cd-i18n="store.k042">Browse all apps</a></p></section>
 </main>
-<footer>CashDublo — built by Cash.<div class="cd-footer-legal"><a href="privacy.html">Privacy Policy</a><a href="mailto:cash.dublo@gmail.com">Contact Us</a></div></footer>
+<footer><span data-cd-i18n="course.k199">CashDublo — built by Cash.</span><div class="cd-footer-legal"><a href="privacy.html" data-cd-i18n="design.k072">Privacy Policy</a><a href="mailto:cash.dublo@gmail.com" data-cd-i18n="design.k073">Contact Us</a></div></footer>
 <script src="store/apps-data.js"></script>
 <script>
 (function(){
@@ -271,4 +271,4 @@ footer{background:linear-gradient(135deg,#225a4b 0%,var(--deep) 52%,#102723 100%
 .info-card{background:linear-gradient(135deg,var(--white) 0%,#f9f3e2 100%)}
 .get{background:linear-gradient(135deg,#e6faa9 0%,var(--lime) 55%,#aed657 100%)}
 </style>
-</body></html>
+<script src="assets/languages.js"></script><script src="assets/language-selector.js"></script><script src="assets/apps-data.js"></script><script src="assets/catalog.js"></script></body></html>

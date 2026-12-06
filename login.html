@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#193d39">
-<title>Log in — CashDublo</title>
-<meta name="description" content="Sign in or create a CashDublo account.">
+<title data-cd-i18n="head.login.title">Log in — CashDublo</title>
+<meta name="description" content="Sign in or create a CashDublo account." data-cd-i18n-content="login.k001">
 <link rel="stylesheet" href="assets/cashdublo-nav.css">
 <script src="assets/cashdublo-nav.js" defer></script>
 <style>
@@ -29,51 +29,51 @@ input{display:block;width:100%;padding:12px 13px;border:1px solid #aebbb1;border
 a{color:#245d50;font-weight:750}.small{font-size:.8rem;color:var(--muted)}
 @media(max-width:420px){.providers{grid-template-columns:1fr}.panel{padding:17px}}
 </style>
-</head>
+<link rel="stylesheet" href="assets/language-selector.css"></head>
 <body>
 <header class="cd-site-header" data-cd-header>
-  <button class="cd-header-hit" type="button" data-cd-toggle aria-controls="cd-site-drawer" aria-expanded="false" aria-label="Open navigation. Tap anywhere on the green header to open or close the menu."><span>Menu <b aria-hidden="true">☰</b></span></button>
+  <button class="cd-header-hit" type="button" data-cd-toggle aria-controls="cd-site-drawer" aria-expanded="false" aria-label="Open navigation. Tap anywhere on the green header to open or close the menu." data-cd-i18n-label="home.k002"><span><span data-cd-i18n="menu">Menu </span><b aria-hidden="true">☰</b></span></button>
   <a class="cd-site-brand" href="./index.html">CASH<span>DUBLO</span></a>
 </header>
-<nav id="cd-site-drawer" class="cd-site-drawer" aria-label="Site navigation" aria-hidden="true" hidden inert>
+<nav id="cd-site-drawer" class="cd-site-drawer" aria-label="Site navigation" aria-hidden="true" hidden inert data-cd-i18n-label="home.k003">
   <div class="cd-drawer-inner">
-    <a href="./index.html">Home</a><a href="./apps.html">All Apps</a><a href="./memberships.html">Memberships</a>
-    <a href="./front-ends.html">Front Ends</a><a href="./back-ends.html">Back Ends</a><a href="./privacy.html">Privacy</a>
+    <a href="./index.html" data-cd-i18n="home">Home</a><a href="./apps.html" data-cd-i18n="allApps">All Apps</a><a href="./memberships.html" data-cd-i18n="memberships">Memberships</a>
+    <a href="./front-ends.html" data-cd-i18n="frontEnds">Front Ends</a><a href="./back-ends.html" data-cd-i18n="login.k002">Back Ends</a><a href="./privacy.html" data-cd-i18n="privacy">Privacy</a>
   </div>
 </nav>
 <main>
-  <p class="small">CASHDUBLO ACCOUNT</p>
-  <h1>Welcome back.</h1>
-  <p class="lead">Sign in to your CashDublo account, or create one. Your account identity is separate from app installation keys and the private owner dashboard.</p>
+  <p class="small" data-cd-i18n="login.k003">CASHDUBLO ACCOUNT</p>
+  <h1 data-cd-i18n="login.k004">Welcome back.</h1>
+  <p class="lead" data-cd-i18n="login.k005">Sign in to your CashDublo account, or create one. Your account identity is separate from app installation keys and the private owner dashboard.</p>
   <section class="panel">
-    <h2>Choose a provider</h2>
+    <h2 data-cd-i18n="login.k006">Choose a provider</h2>
     <div class="providers">
-      <button type="button" class="brand brand-google" data-provider="google" disabled><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.9 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span>Continue with Google</span></button>
-      <button type="button" class="brand brand-apple" data-provider="apple" disabled><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.03 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.702"/></svg><span>Continue with Apple</span></button>
-      <button type="button" data-provider="github" disabled>GitHub</button>
-      <button type="button" data-provider="azure" disabled>Microsoft</button>
+      <button type="button" class="brand brand-google" data-provider="google" disabled><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.9 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"></svg><span data-cd-i18n="login.k007">Continue with Google</span></button>
+      <button type="button" class="brand brand-apple" data-provider="apple" disabled><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.03 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.702"></svg><span data-cd-i18n="login.k008">Continue with Apple</span></button>
+      <button type="button" data-provider="github" disabled data-cd-i18n="home.k098">GitHub</button>
+      <button type="button" data-provider="azure" disabled data-cd-i18n="login.k009">Microsoft</button>
     </div>
-    <p class="note">Social sign-in requires each provider to be enabled in the CashDublo authentication project. If a provider is not configured, its error will be shown here.</p>
+    <p class="note" data-cd-i18n="login.k010">Social sign-in requires each provider to be enabled in the CashDublo authentication project. If a provider is not configured, its error will be shown here.</p>
   </section>
   <section class="panel">
-    <h2 id="email-heading">Or use your email</h2>
+    <h2 id="email-heading" data-cd-i18n="login.k011">Or use your email</h2>
     <form id="email-form">
-      <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required>
-      <label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" minlength="8" required>
+      <label for="email" data-cd-i18n="account.k011">Email address</label><input id="email" name="email" type="email" autocomplete="email" required>
+      <label for="password" data-cd-i18n="login.k012">Password</label><input id="password" name="password" type="password" autocomplete="current-password" minlength="8" required>
       <div class="row">
-        <button class="primary" type="submit" id="email-submit" disabled>Log in</button>
-        <button type="button" id="create-account" disabled>Create account</button>
+        <button class="primary" type="submit" id="email-submit" disabled data-cd-i18n="login.k013">Log in</button>
+        <button type="button" id="create-account" disabled data-cd-i18n="login.k014">Create account</button>
       </div>
     </form>
-    <p><button type="button" id="forgot-password" disabled>Send password reset link</button></p>
-    <p class="small">Email confirmation may be required when creating an account, depending on the authentication settings.</p>
+    <p><button type="button" id="forgot-password" disabled data-cd-i18n="login.k015">Send password reset link</button></p>
+    <p class="small" data-cd-i18n="login.k016">Email confirmation may be required when creating an account, depending on the authentication settings.</p>
   </section>
   <section class="panel">
-    <h2>Your account status</h2>
-    <p id="status" role="status" aria-live="polite">Checking CashDublo sign-in configuration…</p>
-    <div id="signed-in" hidden><p id="account-email"></p><button type="button" id="sign-out">Sign out</button></div>
+    <h2 data-cd-i18n="login.k017">Your account status</h2>
+    <p id="status" role="status" aria-live="polite" data-cd-i18n="login.k018">Checking CashDublo sign-in configuration…</p>
+    <div id="signed-in" hidden><p id="account-email"></p><button type="button" id="sign-out" data-cd-i18n="login.k019">Sign out</button></div>
   </section>
-  <p class="small">Security boundary: signing in here identifies a customer account. It does not grant access to the private owner dashboard or administrator controls. Apps continue to authenticate to their APIs using their own app credentials.</p>
+  <p class="small" data-cd-i18n="login.k020">Security boundary: signing in here identifies a customer account. It does not grant access to the private owner dashboard or administrator controls. Apps continue to authenticate to their APIs using their own app credentials.</p>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
@@ -144,5 +144,5 @@ a{color:#245d50;font-weight:750}.small{font-size:.8rem;color:var(--muted)}
 /*SUNLIGHT — the website takes the theme (W19, 2026-11-25): the sunlight gradient from the themes module (GRADIENTS.md), carried by the site's own generator — one house sun angle (135deg, light from the upper left, never moving), stops derived from this page's own palette (highlight where the light catches, the base color, the falloff into shade), AA held across every stop for the text each surface carries.*/
 body{background:linear-gradient(135deg,#fffdf8 0%,var(--paper) 55%,#f1ead6 100%)}
 </style>
-</body>
+<script src="assets/languages.js"></script><script src="assets/language-selector.js"></script></body>
 </html>

@@ -1,11 +1,15 @@
 /* CashDublo website — the LN language selector.
  *
- * Standalone plumbing for the home page header. It reads the language
- * list and chrome strings from assets/languages.js (window.CD_LANGUAGES
- * and window.CD_STRINGS), places an "LN" control in the top right of the
- * site header beside the Menu / Settings cluster, and applies the chosen
- * language to the home page chrome marked with data-cd-i18n (text) and
- * data-cd-i18n-ph (placeholder) attributes.
+ * It reads the language list and string packs from
+ * assets/languages.js (window.CD_LANGUAGES and window.CD_STRINGS),
+ * places a slim "LN" control in the site header right beside the logo,
+ * and applies the chosen language to every element marked with
+ * data-cd-i18n (text), data-cd-i18n-ph (placeholder), data-cd-i18n-alt
+ * (image alt text), data-cd-i18n-title (title), data-cd-i18n-label
+ * (aria-label) or data-cd-i18n-content (meta content) — the full page,
+ * not just the header. Each apply also records window.CD_LANG_AUDIT:
+ * how many marked strings were checked and which keys fell back to
+ * English, so gaps are counted, never silent.
  *
  * The choice persists in localStorage under "cd-lang". Any string a
  * language does not carry falls back to the English string; if the data
@@ -65,6 +69,41 @@
       var value = stringFor(code, key);
       if (typeof value === "string") el.setAttribute("placeholder", value);
     });
+    document.querySelectorAll("[data-cd-i18n-alt]").forEach(function (el) {
+      var key = el.getAttribute("data-cd-i18n-alt");
+      var value = stringFor(code, key);
+      if (typeof value === "string") el.setAttribute("alt", value);
+    });
+    document.querySelectorAll("[data-cd-i18n-title]").forEach(function (el) {
+      var key = el.getAttribute("data-cd-i18n-title");
+      var value = stringFor(code, key);
+      if (typeof value === "string") el.setAttribute("title", value);
+    });
+    document.querySelectorAll("[data-cd-i18n-label]").forEach(function (el) {
+      var key = el.getAttribute("data-cd-i18n-label");
+      var value = stringFor(code, key);
+      if (typeof value === "string") el.setAttribute("aria-label", value);
+    });
+    document.querySelectorAll("[data-cd-i18n-content]").forEach(function (el) {
+      var key = el.getAttribute("data-cd-i18n-content");
+      var value = stringFor(code, key);
+      if (typeof value === "string") el.setAttribute("content", value);
+    });
+
+    /* Counted fallback audit: which keys this language does not carry. */
+    var pack = STRINGS[code] || {};
+    var missing = [];
+    var checked = 0;
+    document.querySelectorAll("[data-cd-i18n],[data-cd-i18n-ph],[data-cd-i18n-alt],[data-cd-i18n-title],[data-cd-i18n-label],[data-cd-i18n-content]").forEach(function (el) {
+      ["data-cd-i18n", "data-cd-i18n-ph", "data-cd-i18n-alt", "data-cd-i18n-title", "data-cd-i18n-label", "data-cd-i18n-content"].forEach(function (attr) {
+        var key = el.getAttribute(attr);
+        if (key) {
+          checked += 1;
+          if (code !== DEFAULT_CODE && typeof pack[key] !== "string") missing.push(key);
+        }
+      });
+    });
+    window.CD_LANG_AUDIT = { code: code, checked: checked, missingCount: missing.length, missing: missing };
 
     /* The header Menu label lives in a span beside the ☰ glyph. */
     var menuSpan = document.querySelector(".cd-header-hit span");
@@ -88,9 +127,23 @@
     applying = false;
   }
 
+  var headerWaited = false;
   function build() {
     var header = document.querySelector("[data-cd-header]");
-    if (!header || header.querySelector(".cd-ln")) return;
+    if (!header) {
+      /* Pages whose header is injected by the shared navigation script:
+         wait for it (bounded) instead of giving up. */
+      if (!headerWaited && window.MutationObserver && document.documentElement) {
+        headerWaited = true;
+        var watcher = new MutationObserver(function () {
+          if (document.querySelector("[data-cd-header]")) { watcher.disconnect(); build(); }
+        });
+        watcher.observe(document.documentElement, { childList: true, subtree: true });
+        setTimeout(function () { watcher.disconnect(); }, 10000);
+      }
+      return;
+    }
+    if (header.querySelector(".cd-ln")) return;
 
     var wrap = document.createElement("div");
     wrap.className = "cd-ln";
@@ -159,7 +212,9 @@
 
     wrap.appendChild(btn);
     wrap.appendChild(panel);
-    header.appendChild(wrap);
+    var brand = header.querySelector(".cd-site-brand");
+    if (brand && brand.parentNode === header) brand.insertAdjacentElement("afterend", wrap);
+    else header.appendChild(wrap);
 
     function reflect() {
       chip.textContent = current;

@@ -1,12 +1,14 @@
 /* CashDublo website — LN language selector styles.
- * Standalone: styled to sit inside the shared green header, top right,
- * beside the Menu pill. Colors match the header's own palette. */
-.cd-ln{position:absolute;top:50%;right:calc(clamp(14px,3vw,42px) + 128px);transform:translateY(-50%);z-index:4;font:inherit}
-.cd-ln-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:8px 14px;border:1px solid #78958a;border-radius:999px;background:#28534d;color:#fffdf8;font:inherit;font-weight:850;cursor:pointer;touch-action:manipulation;white-space:nowrap}
+ * The button sits in the header flow, right beside the logo: slim pill,
+ * compact padding. The panel drops down from the button, left-aligned,
+ * and never runs past the screen edge. Colors match the header palette. */
+.cd-ln{position:relative;z-index:6;flex:0 0 auto;margin-left:10px;font:inherit}
+.cd-ln-btn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 11px;border:1px solid #78958a;border-radius:999px;background:#28534d;color:#fffdf8;font:inherit;font-weight:850;cursor:pointer;touch-action:manipulation;white-space:nowrap}
 .cd-ln-btn:hover,.cd-ln-btn:focus-visible{background:#35645c}
 .cd-ln-btn:focus-visible{outline:3px solid #c9ed72;outline-offset:2px}
 .cd-ln-code{font-size:.72rem;font-weight:900;letter-spacing:.08em;border:1px solid #9db6a8;border-radius:999px;padding:2px 7px;color:#c9ed72}
-.cd-ln-panel{position:absolute;top:calc(100% + 20px);right:0;width:min(320px,86vw);max-height:min(70vh,560px);overflow:auto;background:#fffdf8;color:#20302a;border:1.5px solid #b39b5e;border-radius:18px;box-shadow:0 18px 38px #0005;padding:10px}
+.cd-ln-panel{position:absolute;top:calc(100% + 10px);left:0;right:auto;width:min(320px,86vw);max-height:min(70vh,560px);overflow:auto;background:#fffdf8;color:#20302a;border:1.5px solid #b39b5e;border-radius:18px;box-shadow:0 18px 38px #0005;padding:10px}
+.cd-ln-panel[hidden]{display:none}
 .cd-ln-heading{margin:6px 10px 8px;font-size:.76rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:#7c5d36}
 .cd-ln-list{display:flex;flex-direction:column;gap:2px}
 .cd-ln-item{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px;border:0;border-radius:12px;background:transparent;color:inherit;font:inherit;cursor:pointer}
@@ -18,7 +20,7 @@
 .cd-ln-item-native{font-weight:850}
 .cd-ln-item-name{font-size:.82rem;color:#5c6a63}
 @media(max-width:700px){
-  .cd-ln{right:calc(10px + 112px)}
-  .cd-ln-btn{min-height:46px;padding:7px 12px}
-  .cd-ln-panel{top:calc(100% + 16px)}
+  .cd-ln{margin-left:8px}
+  .cd-ln-btn{min-height:38px;padding:5px 9px}
+  .cd-ln-panel{top:calc(100% + 8px)}
 }
