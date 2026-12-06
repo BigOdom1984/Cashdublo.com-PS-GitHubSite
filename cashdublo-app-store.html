@@ -65,7 +65,7 @@ footer a{color:var(--lime)}
 <main class="wrap">
 <p class="shelf" id="shelf-status" data-cd-i18n="store.k007">Purchases and downloads complete through the store shelf on the CashDublo server — the same shelf the App Store app reads. A download started is a download finished: packages move in pieces that resume when a connection drops, and every package is checked against its recorded fingerprint before it is installed.</p>
 <div class="toolbar">
-<input type="search" id="store-search" placeholder="Search the shelves — try &quot;music&quot;, &quot;travel&quot;, &quot;flags&quot;…" aria-label="Search the store" data-cd-i18n-ph="store.k008" data-cd-i18n-label="store.k009">
+<input type="search" id="store-search" placeholder="Search by what you want to do — try &quot;math&quot;, &quot;music&quot;, &quot;travel&quot;, &quot;flags&quot;…" aria-label="Search the store" data-cd-i18n-ph="store.k008" data-cd-i18n-label="store.k009">
 <div class="chips" id="cat-chips" role="group" aria-label="Browse by kind" data-cd-i18n-label="store.k010"></div>
 <div class="chips" id="plat-chips" role="group" aria-label="Browse by platform" data-cd-i18n-label="store.k011"></div>
 </div>
@@ -161,14 +161,91 @@ function card(a){
 function matches(a){
   if (state.cat !== "all" && a.category !== state.cat) return false;
   if (state.plat !== "all" && (a.platforms || []).indexOf(state.plat) === -1) return false;
-  if (state.q) {
-    var hay = (a.display_name + " " + (a.description || "") + " " + (CAT_LABELS[a.category] || "")).toLowerCase();
-    if (hay.indexOf(state.q) === -1) return false;
-  }
   return true;
+}
+/* Function search: the box searches what apps DO, not just their
+ * names. Plain words carry their meanings with them (math finds
+ * calculators, counters, money and measure tools), a starter set of
+ * everyday words from other languages is understood, and near-miss
+ * spellings still land. Higher score = closer to what was asked. */
+function normText(x){ return String(x || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+var MEANINGS = {
+  "math": ["calculator", "calculate", "arithmetic", "numbers", "count", "counter", "money", "finance", "budget", "tax", "percent", "grade", "score", "measure", "accuracy", "convert", "time", "clock"],
+  "music": ["song", "songs", "audio", "dj", "mix", "record", "recording", "player", "listen", "sound", "tune"],
+  "travel": ["trip", "journey", "journal", "hotel", "flight", "map", "visa", "guide", "tour"],
+  "money": ["finance", "portfolio", "budget", "cash", "credit", "invest", "stocks", "trading", "bank", "pay"],
+  "photo": ["picture", "camera", "image", "gallery", "globe"],
+  "video": ["film", "movie", "record", "recording", "watch", "player"],
+  "game": ["play", "chess", "puzzle", "wars", "island", "runner", "boss"],
+  "learn": ["course", "courses", "lesson", "lessons", "teacher", "language", "languages", "translate", "translation", "phrases", "study", "training"],
+  "language": ["translate", "translation", "phrases", "say", "speech", "voice", "keyboard", "words"],
+  "health": ["calorie", "fitness", "workout", "weight", "food", "diet"],
+  "food": ["recipe", "recipes", "cooking", "calorie", "restaurant", "eat", "mixology", "drink"],
+  "work": ["reports", "log", "tasks", "notes", "manual", "manuals", "documents", "files"],
+  "talk": ["chat", "message", "messages", "call", "companion", "assistant"],
+  "safe": ["security", "password", "permissions", "privacy", "protect", "backup"],
+  "files": ["documents", "folder", "drive", "storage", "backup", "installer"]
+};
+var OTHER_WORDS = {
+  "maths": "math", "mathematics": "math", "matematica": "math", "mathematiques": "math",
+  "musica": "music", "musique": "music", "viaje": "travel", "voyage": "travel", "viagem": "travel",
+  "dinero": "money", "argent": "money", "dinheiro": "money", "foto": "photo", "photo": "photo",
+  "juego": "game", "jeu": "game", "jogo": "game", "aprender": "learn", "apprendre": "learn",
+  "salud": "health", "sante": "health", "comida": "food", "trabajo": "work", "travail": "work",
+  "เพลง": "music", "เงิน": "money", "รูป": "photo", "เกม": "game", "คณิต": "math", "เรียน": "learn",
+  "លុយ": "money", "តន្ត្រី": "music", "រូប": "photo", "ហ្គេម": "game", "គណិត": "math",
+  "nhac": "music", "tien": "money", "anh": "photo", "toan": "math", "hoc": "learn"
+};
+function editDistance(a, b){
+  if (Math.abs(a.length - b.length) > 2) return 99;
+  var row = [], i, j;
+  for (j = 0; j <= b.length; j++) row[j] = j;
+  for (i = 1; i <= a.length; i++) {
+    var prev = row[0]; row[0] = i;
+    for (j = 1; j <= b.length; j++) {
+      var cur = row[j];
+      row[j] = Math.min(row[j] + 1, row[j - 1] + 1, prev + (a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1));
+      prev = cur;
+    }
+  }
+  return row[b.length];
+}
+function appText(a){
+  return {
+    name: normText(a.display_name),
+    words: normText((a.slug || "").replace(/-/g, " ") + " " + (a.display_name || "") + " " + (a.description || "") + " " + (CAT_LABELS[a.category] || "")),
+    desc: normText(a.description || "")
+  };
+}
+function scoreApp(a, tokens){
+  var t = appText(a), total = 0;
+  tokens.forEach(function (tok) {
+    var best = 0;
+    if (tok.length >= 2 && t.name.indexOf(tok) !== -1) best = Math.max(best, 5);
+    if (tok.length >= 2 && t.desc.indexOf(tok) !== -1) best = Math.max(best, 3);
+    if (tok.length >= 2 && t.words.indexOf(tok) !== -1) best = Math.max(best, 2);
+    var concept = OTHER_WORDS[tok] || (MEANINGS[tok] ? tok : null);
+    var rel = concept ? (MEANINGS[concept] || []).concat([concept]) : [];
+    rel.forEach(function (w) { if (t.words.indexOf(w) !== -1) best = Math.max(best, 2); });
+    if (best === 0 && tok.length >= 4) {
+      var allow = tok.length >= 7 ? 2 : 1;
+      t.words.split(/[^a-z0-9]+/).forEach(function (w) {
+        if (w.length >= 3 && Math.abs(w.length - tok.length) <= allow && editDistance(tok, w) <= allow) best = Math.max(best, 1);
+      });
+    }
+    total += best;
+  });
+  return total;
 }
 function render(){
   var shown = APPS.filter(matches);
+  if (state.q) {
+    var tokens = normText(state.q).split(/\s+/).filter(Boolean);
+    shown = shown.map(function (a) { return { a: a, sc: scoreApp(a, tokens) }; })
+      .filter(function (x) { return x.sc > 0; })
+      .sort(function (x, y) { return y.sc - x.sc; })
+      .map(function (x) { return x.a; });
+  }
   document.getElementById("store-grid").innerHTML = shown.map(card).join("");
   document.getElementById("store-count").textContent = "Showing " + shown.length + " of " + APPS.length + " listings.";
 }
