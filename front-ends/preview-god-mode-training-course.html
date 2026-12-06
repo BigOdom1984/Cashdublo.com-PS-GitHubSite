@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>God Mode Training Course — front end preview · CashDublo</title>
+<link rel="stylesheet" href="../assets/site-navigation.css">
+<link rel="stylesheet" href="../assets/language-selector.css">
+<link rel="stylesheet" href="../assets/header-bar.css">
+<link rel="stylesheet" href="../assets/coin-hunt.css">
+<style>
+.pv-wrap{max-width:880px;margin:0 auto;padding:24px clamp(14px,4vw,40px) 56px}
+.pv-banner{border:1.5px dashed #b39b5e;background:#fdf6e0;color:#5c4a1f;border-radius:16px;padding:14px 18px;margin:18px 0}
+.pv-banner strong{text-transform:uppercase;letter-spacing:.08em}
+.pv-face{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.pv-icon{width:84px;height:84px;border-radius:20px;display:grid;place-items:center;background:#31534d;color:#c9ed72;font-weight:950;font-size:1.6rem;overflow:hidden}
+.pv-icon img{width:100%;height:100%;object-fit:cover}
+.pv-panel{border:1px solid #d8d4c9;border-radius:18px;padding:18px;margin:18px 0;background:#fffdf8}
+.pv-panel label{display:block;font-weight:700;margin:10px 0 4px}
+.pv-panel input{width:100%;padding:10px;border:1px solid #b9b2a2;border-radius:10px;background:#f3efe4}
+.pv-btn{margin-top:14px;padding:11px 18px;border-radius:999px;border:1px solid #172d2b;background:#c9ed72;color:#172d2b;font-weight:850;opacity:.55;cursor:not-allowed}
+.pv-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:20px}
+.mk-row{display:flex;gap:10px;align-items:center;padding:9px 2px;border-bottom:1px solid #eee7d4;line-height:1.4}
+.mk-row:last-child{border-bottom:0}
+.mk-dot{width:10px;height:10px;border-radius:50%;background:#7fb069;flex:0 0 auto}
+.mk-play{width:0;height:0;border-left:11px solid #28534d;border-top:7px solid transparent;border-bottom:7px solid transparent;flex:0 0 auto}
+.mk-prog{margin-left:auto;width:90px;height:8px;border-radius:99px;background:#eee7d4;overflow:hidden;flex:0 0 auto}
+.mk-prog i{display:block;height:100%;background:#7fb069}
+.mk-bar{display:block;height:12px;border-radius:99px;background:#eee7d4;overflow:hidden;margin:8px 0}
+.mk-bar i{display:block;height:100%;background:#28534d}
+.mk-lab{font-weight:850;color:#28534d}
+.mk-player{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+.mk-playbtn{width:42px;height:42px;border-radius:50%;background:#28534d;position:relative;flex:0 0 auto}
+.mk-playbtn:after{content:"";position:absolute;left:16px;top:12px;border-left:13px solid #c9ed72;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.mk-track{flex:1;height:10px;border-radius:99px;background:#eee7d4;overflow:hidden}
+.mk-track i{display:block;height:100%;background:#b39b5e}
+.mk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}
+.mk-tile{aspect-ratio:1;border-radius:12px;background:#e7efdd;display:grid;place-items:center;font-weight:950;color:#28534d;font-size:1.3rem}
+.mk-gal{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}
+.mk-gal span{aspect-ratio:1;border-radius:12px;background:linear-gradient(135deg,#cfe3c0,#7fb069)}
+</style>
+</head>
+<body>
+<main class="pv-wrap">
+  <div class="pv-banner"><strong data-cd-i18n="pv.banner">Preview</strong> — <span data-cd-i18n="pv.bannerText">This front end is not built yet. This page shows how it will look once it is made — nothing here is live.</span></div>
+  <section class="pv-face">
+    <span class="pv-icon" aria-hidden="true">GO</span>
+    <div>
+      <h1>God Mode Training Course</h1>
+      <p data-cd-i18n="app.god-mode-training-course.versionline">Version:  · In build</p>
+      <p>AND</p>
+    </div>
+  </section>
+  <section class="pv-panel pv-mock"><h2>God Mode Training Course — as it will look</h2><div class="mk-row"><span class="mk-play"></span><span>A university-level course on god mode, taught properly and practiced safely.</span><span class="mk-prog"><i style="width:30%"></i></span></div><div class="mk-row"><span class="mk-play"></span><span>The God Mode Training Course covers god mode in video games, in AI, in operating systems, in the root file system, and on new-generation consoles, with an emulator shelf and a modding record.</span><span class="mk-prog"><i style="width:48%"></i></span></div><div class="mk-row"><span class="mk-play"></span><span>Lesson zero governs everything: all work happens inside your own lab, on machines and consoles you own or are authorized to test.</span><span class="mk-prog"><i style="width:66%"></i></span></div></section>
+  <section class="pv-panel">
+    <h2 data-cd-i18n="pv.aboutApp">About this app</h2>
+    <p data-cd-i18n="app.god-mode-training-course.desc">A university-level course on god mode, taught properly and practiced safely. The God Mode Training Course covers god mode in video games, in AI, in operating systems, in the root file system, and on new-generation consoles, with an emulator shelf and a modding record. Lesson zero governs everything: all work happens inside your own lab, on machines and consoles you own or are authorized to test.</p>
+  </section>
+  <section class="pv-panel">
+    <h2 data-cd-i18n="logIn">Log in</h2>
+    <label>Email<input type="email" disabled placeholder="you@example.com"></label>
+    <label>Password<input type="password" disabled placeholder="••••••••"></label>
+    <button class="pv-btn" type="button" disabled data-cd-i18n="logIn">Log in</button>
+  </section>
+  <div class="pv-links"><a href="../apps.html" data-cd-i18n="allApps">All Apps</a><a href="../cashdublo-app-store.html" data-cd-i18n="appStore">App Store</a></div>
+</main>
+<script src="../assets/languages.js"></script>
+<script src="../assets/language-selector.js"></script>
+<script src="../assets/site-navigation.js" defer></script>
+<script src="../assets/coin-hunt.js"></script>
+</body>
+</html>
