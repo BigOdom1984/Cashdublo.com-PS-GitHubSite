@@ -19,16 +19,18 @@ h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.05;margin:.5rem 0 1rem}p{color
 .note{margin-top:28px;padding:18px 20px;border-left:3px solid #789d85;background:#15221a;border-radius:8px;color:#d3e0d8}
 a{color:#b8dfc6}footer{margin-top:70px}
 </style>
-<link rel="stylesheet" href="assets/language-selector.css"></head>
+<link rel="stylesheet" href="assets/language-selector.css">
+<link rel="stylesheet" href="assets/header-bar.css">
+<link rel="stylesheet" href="assets/coin-hunt.css"></head>
 <body>
 <main>
 <div class="eyebrow" data-cd-i18n="products.k002">CashDublo · Product catalogue</div>
-<h1 data-cd-i18n="products">Products</h1>
+<h1 data-cd-i18n="products" data-cd-anchor="s0" data-cd-anchor-mode="after">Products</h1>
 <p class="intro" data-cd-i18n="products.k003">Software and tools from Cash Flow's creative and developer ecosystem. This page distinguishes products being prepared from products that are actually available to buy. A product will only show a purchase destination once its seller, delivery method, price and terms have been verified.</p>
 <section class="grid" aria-label="Products" data-cd-i18n-label="products">
 <article class="product">
 <span class="tag" data-cd-i18n="products.k004">Planned commercial product</span>
-<h2 data-cd-i18n="products.k005">APK Signing Software</h2>
+<h2 data-cd-i18n="products.k005" data-cd-anchor="s1" data-cd-anchor-mode="after">APK Signing Software</h2>
 <p data-cd-i18n="products.k006">A signing utility intended to help developers prepare Android application packages for distribution. Final feature set, supported workflows, platform availability and security controls are still being defined.</p>
 <p data-cd-i18n="products.k007">Private signing keys, certificates, secret values, internal key paths and confidential signing operations are never published on this product page.</p>
 <div class="status" data-cd-i18n="products.k008">Pricing and delivery: under review. A subscription may suit hosted signing, continuing updates and support; a one-time licence may suit a fully local utility. No checkout is active.</div>
@@ -54,5 +56,6 @@ a{color:#b8dfc6}footer{margin-top:70px}
 /*SUNLIGHT — the website takes the theme (W19, 2026-11-25): the sunlight gradient from the themes module (GRADIENTS.md), carried by the site's own generator — one house sun angle (135deg, light from the upper left, never moving), stops derived from this page's own palette (highlight where the light catches, the base color, the falloff into shade), AA held across every stop for the text each surface carries.*/
 body{background:linear-gradient(135deg,#182820 0%,#0d1512 55%,#060a08 100%)}
 </style>
-<script src="assets/languages.js"></script><script src="assets/language-selector.js"></script></body>
+<script src="assets/languages.js"></script><script src="assets/language-selector.js"></script><script src="./assets/coin-hunt.js"></script>
+</body>
 </html>

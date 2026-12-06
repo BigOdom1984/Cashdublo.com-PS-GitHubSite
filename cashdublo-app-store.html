@@ -54,7 +54,9 @@ h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.05;letter-spacing:-.06em;mar
 footer{text-align:center;background:var(--deep);color:#d5e2d9;padding:26px}
 footer a{color:var(--lime)}
 @media(max-width:800px){.grid,.info-grid{grid-template-columns:1fr}}
-</style><link rel="stylesheet" href="assets/language-selector.css"></head>
+</style><link rel="stylesheet" href="assets/language-selector.css">
+<link rel="stylesheet" href="assets/header-bar.css">
+<link rel="stylesheet" href="assets/coin-hunt.css"></head>
 <body>
 <section class="hero"><div class="kicker" data-cd-i18n="store.k002">The CashDublo store</div><h1 data-cd-i18n="design.k066">CashDublo App Store</h1>
 <p data-cd-i18n="store.k003">Every CashDublo app, game and tool on one shelf — the same store the CashDublo App Store app carries, here on the web. Browse the shelves, check each app's price terms, and get the ones that are ready through the CashDublo server.</p>
@@ -72,7 +74,7 @@ footer a{color:var(--lime)}
 <div class="grid" id="store-grid"></div>
 <noscript><p class="notice">The shelves need JavaScript to load. The full catalogue also stands on the <a href="apps.html">All apps page</a>.</p></noscript>
 
-<section id="talk-to-the-developer"><h2 data-cd-i18n="store.k013">Talk to the developer</h2>
+<section id="talk-to-the-developer"><h2 data-cd-i18n="store.k013" data-cd-anchor="s0" data-cd-anchor-mode="after">Talk to the developer</h2>
 <p data-cd-i18n="store.k014">Every CashDublo app is built by one developer — and this store is the standing door to him. A question about an app, a problem with a download, an idea for what an app should do next: write it here. The form opens your own mail app with the letter addressed and started; nothing is sent from this page, and nothing is collected by it.</p>
 <form class="contact-form" id="dev-contact">
 <label><span data-cd-i18n="store.k015">About which app?</span><input type="text" id="dc-app" autocomplete="off" placeholder="The app's name — or leave blank for the store itself" data-cd-i18n-ph="store.k016"></label>
@@ -81,7 +83,7 @@ footer a{color:var(--lime)}
 <p class="muted" data-cd-i18n="store.k020">Addressed to cash.dublo@gmail.com, the public CashDublo address — the same address the footer carries.</p>
 </form>
 </section>
-<section id="about-this-store"><h2 data-cd-i18n="store.k021">About this store — the platform behind the shelves</h2>
+<section id="about-this-store"><h2 data-cd-i18n="store.k021" data-cd-anchor="s1" data-cd-anchor-mode="after">About this store — the platform behind the shelves</h2>
 <p data-cd-i18n="store.k022">A platform for developers to present their apps, distribute approved builds, manage customer purchases and subscriptions, handle licensing, and deliver updates through one coordinated service. The shelves above are that platform's catalogue, live on the web.</p>
 <div class="info-grid">
 <article class="info-card"><h3 data-cd-i18n="store.k023">App catalogue</h3><p data-cd-i18n="store.k024">Product pages, app metadata, platform compatibility, release channels and approved downloads.</p></article>
@@ -95,7 +97,7 @@ footer a{color:var(--lime)}
 <section><h2 data-cd-i18n="store.k038">Availability</h2><p data-cd-i18n="store.k039">This page is the storefront; purchases complete through the CashDublo server shelf. Do not treat a listing as purchasable until the platform, payment processing, licensing, support terms and release status have been verified for it.</p>
 <p><a href="website-design.html" data-cd-i18n="store.k040">Website design services</a> · <a href="memberships.html" data-cd-i18n="store.k041">App pricing and memberships</a> · <a href="account.html" data-cd-i18n="store.k006">Your account &amp; membership</a> · <a href="apps.html" data-cd-i18n="store.k042">Browse all apps</a></p></section>
 </main>
-<footer><span data-cd-i18n="course.k199">CashDublo — built by Cash.</span><div class="cd-footer-legal"><a href="privacy.html" data-cd-i18n="design.k072">Privacy Policy</a><a href="mailto:cash.dublo@gmail.com" data-cd-i18n="design.k073">Contact Us</a></div></footer>
+<footer data-cd-anchor="s2" data-cd-anchor-mode="append"><span data-cd-i18n="course.k199">CashDublo — built by Cash.</span><div class="cd-footer-legal"><a href="privacy.html" data-cd-i18n="design.k072">Privacy Policy</a><a href="mailto:cash.dublo@gmail.com" data-cd-i18n="design.k073">Contact Us</a></div></footer>
 <script src="store/apps-data.js"></script>
 <script>
 (function(){
@@ -151,7 +153,7 @@ function card(a){
     ratingHtml(a) +
     '<p class="desc">' + esc(a.description || "") + '</p>' +
     '<div class="price-line">' + esc(p.main) + (p.sub ? '<small>' + p.sub + '</small>' : '') + '</div>' +
-    '<div class="actions">' + action + '<a class="view" href="store/app.html?app=' + encodeURIComponent(a.slug) + '">View in store →</a></div>' +
+    '<div class="actions" data-cd-anchor="s3" data-cd-anchor-mode="after">' + action + '<a class="view" href="store/app.html?app=' + encodeURIComponent(a.slug) + '">View in store →</a></div>' +
     updatedHtml(a) +
     '<div class="plats">' + esc(plats || "PLATFORM TBA") + '</div>' +
     '</article>';
@@ -271,4 +273,6 @@ footer{background:linear-gradient(135deg,#225a4b 0%,var(--deep) 52%,#102723 100%
 .info-card{background:linear-gradient(135deg,var(--white) 0%,#f9f3e2 100%)}
 .get{background:linear-gradient(135deg,#e6faa9 0%,var(--lime) 55%,#aed657 100%)}
 </style>
-<script src="assets/languages.js"></script><script src="assets/language-selector.js"></script><script src="assets/apps-data.js"></script><script src="assets/catalog.js"></script></body></html>
+<script src="assets/languages.js"></script><script src="assets/language-selector.js"></script><script src="assets/apps-data.js"></script><script src="./assets/art-data.js"></script>
+<script src="assets/catalog.js"></script><script src="./assets/coin-hunt.js"></script>
+</body></html>

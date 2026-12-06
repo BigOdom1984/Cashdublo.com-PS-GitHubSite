@@ -29,16 +29,20 @@ input{display:block;width:100%;padding:12px 13px;border:1px solid #aebbb1;border
 a{color:#245d50;font-weight:750}.small{font-size:.8rem;color:var(--muted)}
 @media(max-width:420px){.providers{grid-template-columns:1fr}.panel{padding:17px}}
 </style>
-<link rel="stylesheet" href="assets/language-selector.css"></head>
+<link rel="stylesheet" href="assets/language-selector.css">
+<link rel="stylesheet" href="assets/header-bar.css">
+<link rel="stylesheet" href="assets/coin-hunt.css"></head>
 <body>
 <header class="cd-site-header" data-cd-header>
-  <button class="cd-header-hit" type="button" data-cd-toggle aria-controls="cd-site-drawer" aria-expanded="false" aria-label="Open navigation. Tap anywhere on the green header to open or close the menu." data-cd-i18n-label="home.k002"><span><span data-cd-i18n="menu">Menu </span><b aria-hidden="true">☰</b></span></button>
-  <a class="cd-site-brand" href="./index.html">CASH<span>DUBLO</span></a>
+  <a class="cd-site-brand" href="./index.html">Cash<span>Dublo</span> <span class="cd-brand-llc">LLC</span></a>
+  <a class="cd-header-login" href="./login.html" data-cd-i18n="nav.login">Log in</a>
+  <button class="cd-header-hit" type="button" data-cd-toggle aria-controls="cd-site-drawer" aria-expanded="false" aria-label="Open navigation menu" data-cd-i18n-label="home.k002"><span class="cd-menu-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="8.1" y="8.7" width="7.8" height="1.7" rx="0.85" fill="currentColor"/><rect x="8.1" y="11.15" width="7.8" height="1.7" rx="0.85" fill="currentColor"/><rect x="8.1" y="13.6" width="7.8" height="1.7" rx="0.85" fill="currentColor"/></svg></span></button>
+  <button type="button" class="cd-hunt-chip" aria-label="Coin Hunt — 0 of 100 coins"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="17" fill="#e9c766" stroke="#b39b5e" stroke-width="2.5"/><circle cx="20" cy="20" r="12.5" fill="none" stroke="#b39b5e" stroke-width="1.6"/></svg><span class="cd-hunt-chip-n">0/100</span></button>
 </header>
 <nav id="cd-site-drawer" class="cd-site-drawer" aria-label="Site navigation" aria-hidden="true" hidden inert data-cd-i18n-label="home.k003">
   <div class="cd-drawer-inner">
     <a href="./index.html" data-cd-i18n="home">Home</a><a href="./apps.html" data-cd-i18n="allApps">All Apps</a><a href="./memberships.html" data-cd-i18n="memberships">Memberships</a>
-    <a href="./front-ends.html" data-cd-i18n="frontEnds">Front Ends</a><a href="./back-ends.html" data-cd-i18n="login.k002">Back Ends</a><a href="./privacy.html" data-cd-i18n="privacy">Privacy</a>
+    <a href="./back-ends.html" data-cd-i18n="login.k002">Back Ends</a><a href="./privacy.html" data-cd-i18n="privacy">Privacy</a>
   </div>
 </nav>
 <main>
@@ -144,5 +148,6 @@ a{color:#245d50;font-weight:750}.small{font-size:.8rem;color:var(--muted)}
 /*SUNLIGHT — the website takes the theme (W19, 2026-11-25): the sunlight gradient from the themes module (GRADIENTS.md), carried by the site's own generator — one house sun angle (135deg, light from the upper left, never moving), stops derived from this page's own palette (highlight where the light catches, the base color, the falloff into shade), AA held across every stop for the text each surface carries.*/
 body{background:linear-gradient(135deg,#fffdf8 0%,var(--paper) 55%,#f1ead6 100%)}
 </style>
-<script src="assets/languages.js"></script><script src="assets/language-selector.js"></script></body>
+<script src="assets/languages.js"></script><script src="assets/language-selector.js"></script><script src="./assets/coin-hunt.js"></script>
+</body>
 </html>
