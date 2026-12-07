@@ -34,7 +34,7 @@ h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.05;letter-spacing:-.06em;mar
 .rcard .rtop{display:flex;gap:10px;align-items:center}
 .rtile{width:48px;height:48px;flex:0 0 auto;border-radius:13px;background:var(--deep);color:var(--lime);display:grid;place-items:center;font-size:1rem;font-weight:950}
 .rcard img{width:48px;height:48px;object-fit:cover;border-radius:13px;flex:0 0 auto}
-.rcard h3{margin:10px 0 4px;font-size:1.02rem;line-height:1.25;letter-spacing:-.02em}
+.rcard h3{margin:10px 0 4px;font-size:.92rem;line-height:1.25;letter-spacing:-.01em}
 .rcard .rcat{font-size:.72rem;font-weight:850;letter-spacing:.08em;color:#8a7a52;text-transform:uppercase}
 .rcard .rrate{font-size:.85rem;font-weight:800;color:#7c5d36;margin-top:auto;padding-top:8px}
 .rcard .rrate .none{color:var(--muted);font-weight:700}
@@ -135,7 +135,7 @@ document.getElementById("app-name").textContent = a.display_name;
 document.getElementById("app-tagline").textContent = a.tagline ? a.tagline : (CAT_LABELS[a.category] || "Listing") + " · " + (a.status || "Status TBA");
 var plats = (a.platforms || []).map(function(x){ return PLAT_LABELS[x] || x; });
 var ffs = (a.form_factors || []).map(function(x){ return FF_LABELS[String(x).toLowerCase()] || x; });
-var available = a.status === "Builds and stable" || a.status === "Live";
+var available = a.status === "Production";
 var priceMain = "Price TBA", priceSub = "";
 if (a.price !== null && a.price !== undefined && a.price !== "") { priceMain = "$" + a.price; priceSub = a.price_model || ""; }
 else if (a.price_model === "trial") { priceMain = "Free trial"; priceSub = a.trial_length || ""; }
@@ -191,7 +191,7 @@ if (a.whats_new) {
 var bySlug = {};
 apps.forEach(function(x){ bySlug[x.slug] = x; });
 var rail = "";
-var sims = (a.similar || []).map(function(s){ return bySlug[s]; }).filter(Boolean);
+var sims = (a.similar || []).map(function(s){ return bySlug[s]; }).filter(Boolean).slice(0, 3);
 if (sims.length) {
   rail = '<section class="shots" aria-label="You might also like"><div class="shots-head"><h2>You might also like</h2></div>' +
     '<div class="rail">' + sims.map(function(b){
@@ -227,10 +227,9 @@ body.innerHTML =
   shotsHtml +
   whatsNew +
   '<section class="panel"><h2>Get this app</h2>' + panel + doors + '</section>' +
-  rail +
-  contact +
   iosNote +
-  '<p class="muted">Every listing in this store reads from the one App Catalog, so the name, version and status here match the catalogue exactly. See also <a href="../apps.html">the full catalogue on the All apps page</a>.</p>';
+  rail +
+  contact;
 var dcForm = document.getElementById("dev-contact");
 if (dcForm) dcForm.addEventListener("submit", function(e){
   e.preventDefault();
