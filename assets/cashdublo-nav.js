@@ -232,9 +232,7 @@
     arranging=value;arrange.setAttribute("aria-pressed",String(value));
     arrange.textContent=value?"✓ Done arranging":"⚙ Settings · Arrange menu";
     inner.classList.toggle("cd-arranging",value);
-    const primary=document.querySelector("[data-cd-primary-nav]");
-    primary?.classList.toggle("cd-arranging",value);
-    const menuItems=[...inner.querySelectorAll(".cd-drawer-inner > a,.cd-drawer-inner > .cd-drawer-group,.cd-drawer-links > a"),...(primary?[...primary.querySelectorAll(":scope > a")]:[])];
+    const menuItems=[...inner.querySelectorAll(".cd-drawer-inner > a,.cd-drawer-inner > .cd-drawer-group,.cd-drawer-links > a")];
     menuItems.forEach(addArrowControls);
    }
    function wire(container,selector){
@@ -255,7 +253,6 @@
    }
    wire(inner,".cd-drawer-inner > a, .cd-drawer-inner > .cd-drawer-group");
    inner.querySelectorAll(".cd-drawer-links").forEach(list=>wire(list,".cd-drawer-links > a"));
-   const primaryNav=document.querySelector("[data-cd-primary-nav]");if(primaryNav)wire(primaryNav,".cd-primary-nav > a");
    let activeMenuItem=null,activeMenuPointer=null;
    inner.addEventListener("pointerdown",e=>{
     if(!arranging||!e.target.closest(".cd-drag-handle"))return;
@@ -263,20 +260,6 @@
     e.preventDefault();activeMenuItem=item;activeMenuPointer=e.pointerId;item.classList.add("cd-dragging");
     try{e.target.setPointerCapture(e.pointerId);}catch(_){}
    },{passive:false});
-   const primaryForPointer=document.querySelector("[data-cd-primary-nav]");
-   primaryForPointer?.addEventListener("pointerdown",e=>{
-    if(!arranging||!e.target.closest(".cd-drag-handle"))return;
-    const item=e.target.closest("a");if(!item||item.parentElement!==primaryForPointer)return;
-    e.preventDefault();activeMenuItem=item;activeMenuPointer=e.pointerId;item.classList.add("cd-dragging");
-    try{e.target.setPointerCapture(e.pointerId);}catch(_){}
-   },{passive:false});
-   document.addEventListener("pointermove",e=>{
-    if(!activeMenuItem||e.pointerId!==activeMenuPointer)return;
-    const target=document.elementFromPoint(e.clientX,e.clientY)?.closest("a,.cd-drawer-group");
-    if(!target||target===activeMenuItem||target.parentElement!==activeMenuItem.parentElement)return;
-    const rect=target.getBoundingClientRect();const after=e.clientY-rect.top>rect.height/2;
-    target.parentElement.insertBefore(activeMenuItem,after?target.nextSibling:target);
-   });
    function finishMenuDrag(e){if(!activeMenuItem||e.pointerId!==activeMenuPointer)return;activeMenuItem.classList.remove("cd-dragging");activeMenuItem=null;activeMenuPointer=null;}
    document.addEventListener("pointerup",finishMenuDrag);document.addEventListener("pointercancel",finishMenuDrag);
    inner.addEventListener("keydown",e=>{
