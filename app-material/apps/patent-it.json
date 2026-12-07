@@ -1,0 +1,34 @@
+{
+ "slug": "patent-it",
+ "name": "Patent It!",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-patent-it.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-patent-it.html"
+ },
+ "card": {
+  "description": "Patent and copyright offices were not built for a phone — this app rebuilds the process for your hand. Patent It! teaches each step first in plain words, then asks the office's own questions in the office's own order, with every requirement traced to an official source. Your place is saved sealed on your device, and one tap builds your application pack with a steps sheet for submitting it yourself.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/patent-it.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-patent-it.png"
+ ],
+ "storePage": "store/app.html?app=patent-it"
+}

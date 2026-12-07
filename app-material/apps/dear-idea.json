@@ -1,0 +1,35 @@
+{
+ "slug": "dear-idea",
+ "name": "Dear Idea",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.3.0",
+ "platforms": [
+  "Android",
+  "iOS"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-dear-idea.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-dear-idea.html"
+ },
+ "card": {
+  "description": "Never lose a favorite idea again. Dear Idea is an app for saving and organizing the ideas you love, coded for phone on both major platforms. Capture an idea when it strikes, keep it organized in your own library, and find it again when you are ready to act on it, instead of trusting your memory or a scattered notes pile.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/dear-idea.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-dear-idea.png"
+ ],
+ "storePage": "store/app.html?app=dear-idea"
+}

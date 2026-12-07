@@ -1,0 +1,24 @@
+{
+ "slug": "cashdublo-com-ps-githubsite",
+ "name": null,
+ "category": "website",
+ "status": "Production",
+ "version": null,
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Every CashDublo app in one place — that is the whole idea. The showcase site presents each app with its icon and a short line about what it does, and its buttons find published demo releases on their own, so a new demo appears without anyone editing the page. The page uses no trackers and no outside fonts or code, keeping the visit clean and fast.",
+  "categoryLabel": "website",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-com-ps-githubsite"
+}

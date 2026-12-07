@@ -1,0 +1,27 @@
+{
+ "slug": "application-cli-files-doc",
+ "name": "Command Line Instructions",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-application-cli-files-doc.html"
+ },
+ "card": {
+  "description": "Every CashDublo app's command line, collected in one place. Command Line Instructions holds one folder per app, with a per-platform instruction file — Windows, Mac and Linux, plus iOS and Android where an app carries a command line. Built on the Single-Build Standard: one instruction set, no overlaps, and every platform covered by its own file.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=application-cli-files-doc"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "cashdublo-app-course",
+ "name": "The CashDublo Online Course",
+ "category": "course",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-cashdublo-app-course.html"
+ },
+ "card": {
+  "description": null,
+  "categoryLabel": null,
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-app-course"
+}

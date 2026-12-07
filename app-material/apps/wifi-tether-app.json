@@ -1,0 +1,24 @@
+{
+ "slug": "wifi-tether-app",
+ "name": null,
+ "category": "app",
+ "status": "Production",
+ "version": null,
+ "platforms": [
+  "android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Setting up Wi-Fi tethering should not be guesswork. This phone app knows your phone — maker, model, country, and carrier, or auto mode that reads the device itself — and its Hotspot Setup asks in plain words what you want to build, a Wi-Fi connection or a USB one, then saves your network name, password, security, band and channel so your setup is there every time you open it. It shows the exact steps, opens the settings doors that exist, and checks the connection for real, with a one-tap home-screen widget to confirm.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=wifi-tether-app"
+}

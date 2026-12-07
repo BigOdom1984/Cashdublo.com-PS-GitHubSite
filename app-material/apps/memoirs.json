@@ -1,0 +1,25 @@
+{
+ "slug": "memoirs",
+ "name": "Memoirs",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-memoirs.html"
+ },
+ "card": {
+  "description": "Your life story deserves more than fading memory. Memoirs is built on a simple, beautiful idea: you talk, and the app remembers — speak your memories aloud and the app records them as stories. Instead of facing a blank page, you just tell it like you would tell a friend, and your spoken recollections are kept as stories worth passing on.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=memoirs"
+}

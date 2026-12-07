@@ -1,0 +1,24 @@
+{
+ "slug": "ttswidget-ios",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "ios"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "TTS Widget's iPhone companion keeps the app ready to grow and update cleanly. It holds the update files for the iPhone copy: a settings vault that keeps a safety copy of your settings and carries them into a new build, and an update check that asks with a popup and opens the store page when a newer build stands on the updates shelf.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=ttswidget-ios"
+}

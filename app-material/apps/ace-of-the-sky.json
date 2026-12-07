@@ -1,0 +1,27 @@
+{
+ "slug": "ace-of-the-sky",
+ "name": "Ace of the Sky",
+ "category": "game",
+ "status": "In Build",
+ "version": "0.7.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-ace-of-the-sky.html"
+ },
+ "card": {
+  "description": "Your wings, your company, your call. Start with one small aircraft, pass flight and maintenance school, and fly every delivery yourself — pitch, roll, yaw and throttle under your thumbs, never simulated. Land the run, earn the pay, and run the whole company from the hangar: service, refuel and upgrade every plane you own, fit each one for its work — cargo racks, a medical bay, long-range tanks — fly each kind of mission in its own default plane and loadout, and keep a real pilot's logbook of it all.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=ace-of-the-sky"
+}

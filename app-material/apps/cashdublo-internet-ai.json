@@ -1,0 +1,24 @@
+{
+ "slug": "cashdublo-internet-ai",
+ "name": "CashDublo Internet AI",
+ "category": "model",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "One secure door between CashDublo apps and the cloud's AI. CashDublo Internet AI routes authorized requests to hosted AI model providers and answers through a stable, shared API, with provider-independent adapters, configurable model routing and fallback for supported outages. Authentication, rate limits, usage accounting and privacy-aware logging come built into the design.",
+  "categoryLabel": "model",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-internet-ai"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "ip-protection",
+ "name": "IP Protection",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "You created it — learn how to keep it yours. IP Protection is CashDublo's plain-words playbook for protecting apps, music, and media: copyright basics, software protection, the two music copyrights, licensing without giving work away, and trademarks for the names people buy under. It turns registration, dated evidence, and smart licenses into habits any creator can actually use, not just file away.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=ip-protection"
+}

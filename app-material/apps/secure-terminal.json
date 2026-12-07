@@ -1,0 +1,32 @@
+{
+ "slug": "secure-terminal",
+ "name": "Secure Terminal",
+ "category": "tool",
+ "status": "In Build",
+ "version": "1.20.0",
+ "platforms": [
+  "Android",
+  "Mac"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-secure-terminal.html"
+ },
+ "card": {
+  "description": "Reach your Mac's server with a terminal that takes security seriously. This native SSH terminal gives you a real full-screen terminal, SFTP, and local port forwarding, while unknown host keys are rejected until you compare the fingerprint independently and choose to trust it. Password logins are disabled, remembered endpoints store no secrets, and a changed key is refused.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/secure-terminal.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Privacy and support"
+ ],
+ "screens": [],
+ "storePage": "store/app.html?app=secure-terminal"
+}

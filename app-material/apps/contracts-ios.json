@@ -1,0 +1,24 @@
+{
+ "slug": "contracts-ios",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "ios"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "The iPhone twin of Contracts: sign contracts with your voice, understanding every page first. The contract is paraphrased in plain words, the full reading must be listened to in its entirety, and your spoken yes or no at the comfort question is the voice signature. The sealed record — the entire listening, interruptions, presence, and background notes — is what gets mailed.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=contracts-ios"
+}

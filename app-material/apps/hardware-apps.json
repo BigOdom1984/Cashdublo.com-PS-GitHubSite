@@ -1,0 +1,25 @@
+{
+ "slug": "hardware-apps",
+ "name": "Hardware Apps",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-hardware-apps.html"
+ },
+ "card": {
+  "description": "This is the design home for CashDublo hardware that does not exist yet — and says so plainly. Inside stand the Tri-Screen Laptop, whose three screens flip out into one flat row, its USB-C compute-shell variant, and a USB-C dongle that emulates NTAG215 tags with its companion app. Each device keeps its own folder, design, and growing record from prototype toward real units.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=hardware-apps"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "player-ios",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "ios"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Player for iPhone is the iPhone version of Player, the CashDublo music player. It carries the family's music playing to Apple's phones as its own companion home, while the cross-platform source and its current build live with the main Player app. iPhone listeners get the CashDublo player shaped for their device, growing from the same record as the Android side of the family.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=player-ios"
+}

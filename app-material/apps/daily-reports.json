@@ -1,0 +1,22 @@
+{
+ "slug": "daily-reports",
+ "name": "Daily Reports",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "What every seat actually accomplished, in writing and in audio. Daily Reports is the home of each AI seat's daily report — a short written record of what was finished, with a receipt on every line — plus the same reports read aloud as an audio log. Accomplishments lead, unfinished work is listed as waiting, and the Auditor marks each report verified, partly, or unverified.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=daily-reports"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "time-clock",
+ "name": "Time Clock",
+ "category": "tool",
+ "status": "In Build",
+ "version": "0.1.1",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-time-clock.html"
+ },
+ "card": {
+  "description": "See what work really took — and what it saved. Time Clock logs each job with who did it, what it was, and its real clock-in and clock-out minutes, beside the person-hours the same job would have taken by hand. Slide the skill notch from Beginner to Expert and the person side, the time saved, and the daily totals re-read instantly, while the real time never moves.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=time-clock"
+}

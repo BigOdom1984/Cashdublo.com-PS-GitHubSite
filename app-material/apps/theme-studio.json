@@ -1,0 +1,27 @@
+{
+ "slug": "theme-studio",
+ "name": "Theme Studio",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.4.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-theme-studio.html"
+ },
+ "card": {
+  "description": "One photo can dress an entire app. Theme Studio reads the colors across a photo, a screenshot, or a whole collection and builds the complete palette CashDublo apps dress their screens from. Deconstruct every color's origin, modify or lock the ones you love, preview on a sample section, and export the finished theme as one small file ready to share or reuse.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=theme-studio"
+}

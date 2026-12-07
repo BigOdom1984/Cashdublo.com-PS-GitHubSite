@@ -1,0 +1,22 @@
+{
+ "slug": "social-media",
+ "name": "CashDublo app ads",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "One ad kit, every platform, no cropped or squeezed pictures. This collection holds picture and video ads for CashDublo apps, sized correctly for Instagram, Facebook, Threads, YouTube, X, Pinterest, Snapchat, TikTok, and desktop, with a gallery to flip through them all. Every file's real size is machine-checked, and store links live in one place for an honest swap.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=social-media"
+}

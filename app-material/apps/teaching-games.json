@@ -1,0 +1,27 @@
+{
+ "slug": "teaching-games",
+ "name": "Teaching Games",
+ "category": "game",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-teaching-games.html"
+ },
+ "card": {
+  "description": "The teaching index keeps the right games in front of learners. It singles out games for the Storyline Engine and the Storyline Player and holds them in one place for teaching, recorded in SQL and in plain words. The CashDublo App Store reads this index, so a game shows as a game for the console only when it truly stands here — starting with HACKED! and the CIRCUIT versions.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=teaching-games"
+}

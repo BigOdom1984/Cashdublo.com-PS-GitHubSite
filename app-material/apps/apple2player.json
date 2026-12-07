@@ -1,0 +1,35 @@
+{
+ "slug": "apple2player",
+ "name": "Apple2Player for Mac",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Mac",
+  "Windows"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-apple2player.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-apple2player.html"
+ },
+ "card": {
+  "description": null,
+  "categoryLabel": null,
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/apple2player.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-apple2player.png"
+ ],
+ "storePage": "store/app.html?app=apple2player"
+}

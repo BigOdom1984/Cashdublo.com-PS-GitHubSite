@@ -1,0 +1,27 @@
+{
+ "slug": "voice-recorder",
+ "name": "Voice Recorder",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-voice-recorder.html"
+ },
+ "card": {
+  "description": "A voice recorder app for Android, founded as the home for its staged design work. Its record stands in testing mode, with the full design held in its spec, so nothing is claimed built until the record says so. What stands today is the named, dedicated place for this recorder — a simple, honest foundation for capturing voice on the phone.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=voice-recorder"
+}

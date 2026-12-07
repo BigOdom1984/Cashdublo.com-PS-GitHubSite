@@ -1,0 +1,27 @@
+{
+ "slug": "cashdublo-com-ps-backups",
+ "name": "CashDublo.com-PS-Backups",
+ "category": "app",
+ "status": null,
+ "version": null,
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-cashdublo-com-ps-backups.html"
+ },
+ "card": {
+  "description": "The safety copies, kept apart on purpose. CashDublo Website Backups holds the backup copies of the CashDublo website, stored separately from the live site so the working site is never the only copy in existence. If the live site is ever lost or damaged, this standing record is where a clean copy of it survives, ready to restore from.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-com-ps-backups"
+}

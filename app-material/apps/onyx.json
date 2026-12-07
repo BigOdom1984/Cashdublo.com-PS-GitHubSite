@@ -1,0 +1,22 @@
+{
+ "slug": "onyx",
+ "name": "Onyx",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "This is the home repo for Onyx, the CashDublo assistant — the place where its identity lives on record. Inside are Onyx's avatar looks, identity notes, and working files, kept together so the assistant's presentation and records stay consistent and easy to find. It is a standing record for the house: small, personal, and purposeful, holding who Onyx is and how Onyx shows up across the CashDublo family.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=onyx"
+}

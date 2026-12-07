@@ -1,0 +1,24 @@
+{
+ "slug": "ai-dj-model",
+ "name": "AI DJ Model",
+ "category": "model",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "A DJ that learns the way a person teaches it. The AI DJ Model is taught by its owner himself — beatbox from his own recordings and patterns until it can perform, song recognition that names a track or honestly says it does not know it, and mood rating graded against his own ratings. It serves Hit Record first, and never rewrites a person's words.",
+  "categoryLabel": "model",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=ai-dj-model"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "websites-and-dedicated-hosting",
+ "name": "Websites and Dedicated Hosting",
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-websites-and-dedicated-hosting.html"
+ },
+ "card": {
+  "description": "CashDublo builds and hosts your website, and you do not share your home with strangers. Every customer gets their own app and their own name, leased from CashDublo — a dedicated presence instead of a corner of someone else's. The service's first platform slice already stands proven locally in testing, with one demo customer showing how it works.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=websites-and-dedicated-hosting"
+}

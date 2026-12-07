@@ -1,0 +1,24 @@
+{
+ "slug": "hit-record-web",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Hit Record on the web is the collaboration ledger creators share and check from their computers. It carries the browser face of the songwriting world where takes, versions, and lyric sheets are kept organized, so the work behind a song stays visible and checkable away from the phone. The cross-platform source lives with the main Hit Record app, and this web home grows from that same record.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=hit-record-web"
+}

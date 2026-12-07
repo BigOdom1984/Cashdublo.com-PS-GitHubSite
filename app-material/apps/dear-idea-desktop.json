@@ -1,0 +1,35 @@
+{
+ "slug": "dear-idea-desktop",
+ "name": "Dear Idea for Mac and Windows",
+ "category": "app",
+ "status": "Production",
+ "version": "0.0.0",
+ "platforms": [
+  "Mac",
+  "Windows"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-dear-idea-desktop.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-dear-idea-desktop.html"
+ },
+ "card": {
+  "description": "Your ideas, at home on your computer. Dear Idea for Mac and Windows keeps the same library as the phone app — ideas holding words, photos, sketches, voice notes, video clips, 3D print files, and blueprint plans. Search, read, edit, and share from a searchable list filtered by kind, and move the whole library between phone and computer through one shared backup file.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/dear-idea-desktop.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-dear-idea-desktop.png"
+ ],
+ "storePage": "store/app.html?app=dear-idea-desktop"
+}

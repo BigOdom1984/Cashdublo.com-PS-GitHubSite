@@ -1,0 +1,28 @@
+{
+ "slug": "phone-hub",
+ "name": "PhoneHub",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Android",
+  "iOS"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-phone-hub.html"
+ },
+ "card": {
+  "description": "Turn your phone into its own personal GitHub. PhoneHub is designed as a git hub living on the phone itself, where other devices and the AI2AISync program connect over Wi-Fi or the phone's own hotspot. Files get backed up and work keeps moving even in a blackout, because the hub you depend on is the device already in your pocket — no distant server required to keep your work safe and reachable.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=phone-hub"
+}

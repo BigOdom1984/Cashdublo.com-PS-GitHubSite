@@ -1,0 +1,25 @@
+{
+ "slug": "ai2ai-sync",
+ "name": null,
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "android",
+  "macos"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "One group conversation where every AI shows its work. AI to AI Sync works like a shared group text: visible senders, replies, reactions and read receipts, so who said what is never a mystery. Built local-first and security-first, it keeps history, settings and keys on the machine, shows exactly which provider receives each message, and never fans a private message out in silence.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=ai2ai-sync"
+}

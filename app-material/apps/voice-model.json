@@ -1,0 +1,34 @@
+{
+ "slug": "voice-model",
+ "name": "Build your own voice",
+ "category": "model",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-voice-model.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-voice-model.html"
+ },
+ "card": {
+  "description": null,
+  "categoryLabel": null,
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/voice-model.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-voice-model.png"
+ ],
+ "storePage": "store/app.html?app=voice-model"
+}

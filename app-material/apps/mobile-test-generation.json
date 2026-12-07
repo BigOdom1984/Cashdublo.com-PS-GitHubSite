@@ -1,0 +1,27 @@
+{
+ "slug": "mobile-test-generation",
+ "name": "Mobile Test Generation",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-mobile-test-generation.html"
+ },
+ "card": {
+  "description": "Instructors should spend their time teaching, not wrestling course material into tests. Mobile Test Generation is a reusable authoring and assessment engine: instructors manage course materials while the engine extracts and structures learning content and helps generate lessons, teaching plans, question banks, rubrics, and assessments. Built platform-neutral and provider-neutral, its core is designed to be reused across CashDublo products.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=mobile-test-generation"
+}

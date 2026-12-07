@@ -1,0 +1,29 @@
+{
+ "slug": "travel-journal-web",
+ "name": "Travel Journal",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.3.0",
+ "platforms": [
+  "Android",
+  "iOS",
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/travel-journal-web.html"
+ },
+ "card": {
+  "description": "Travel Journal on the web gives your stories room to breathe. Sign in with your own account, build a story from a trip's photos and videos, confirm each piece with a swipe, and tell the story by voice. Your stories live on a globe, photos and media stay in private storage, and sharing is invite-only — a story link opens only with that story's own token.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=travel-journal-web"
+}

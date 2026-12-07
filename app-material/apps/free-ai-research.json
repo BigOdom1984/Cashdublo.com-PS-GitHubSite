@@ -1,0 +1,22 @@
+{
+ "slug": "free-ai-research",
+ "name": "Free AI research — what fits the CashDublo business",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Which free AI can you actually use inside paid apps — answered with receipts. This research grades every free AI service and open-weight model against one business test: a real standing free allowance, commercial use allowed, a connection the production server can call, and data rules recorded. Each candidate is graded compatible, compatible with limits, or not compatible, with sources and check dates.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=free-ai-research"
+}

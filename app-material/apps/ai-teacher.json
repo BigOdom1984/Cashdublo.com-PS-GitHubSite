@@ -1,0 +1,34 @@
+{
+ "slug": "ai-teacher",
+ "name": "AI Teacher",
+ "category": "app",
+ "status": "Production",
+ "version": "0.1.1",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-ai-teacher.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-ai-teacher.html"
+ },
+ "card": {
+  "description": "Class is in session, wherever you are. Set the minutes, set the topics, and AI Teacher runs the class — teaching the lesson, asking the student questions, and answering theirs in return through the class chat. It answers from the lesson's own material and says plainly when a question falls outside today's lesson, never inventing an answer.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/ai-teacher.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-ai-teacher.png"
+ ],
+ "storePage": "store/app.html?app=ai-teacher"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "god-mode-training-course",
+ "name": "God Mode Training Course",
+ "category": "course",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-god-mode-training-course.html"
+ },
+ "card": {
+  "description": "A university-level course on god mode, taught properly and practiced safely. The God Mode Training Course covers god mode in video games, in AI, in operating systems, in the root file system, and on new-generation consoles, with an emulator shelf and a modding record. Lesson zero governs everything: all work happens inside your own lab, on machines and consoles you own or are authorized to test.",
+  "categoryLabel": "course",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=god-mode-training-course"
+}

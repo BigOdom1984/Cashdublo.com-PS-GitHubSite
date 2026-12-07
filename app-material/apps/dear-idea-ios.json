@@ -1,0 +1,24 @@
+{
+ "slug": "dear-idea-ios",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "ios"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Your favorite ideas, saved and organized on iPhone. Dear Idea for iPhone is the iOS version of the idea app: capture the ideas you love, keep them in one organized library, and find them again when inspiration needs to become action. It gives your ideas a dedicated home on your phone, instead of leaving them scattered across notes and messages.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=dear-idea-ios"
+}

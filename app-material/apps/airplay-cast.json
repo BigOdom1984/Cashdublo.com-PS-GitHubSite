@@ -1,0 +1,29 @@
+{
+ "slug": "airplay-cast",
+ "name": "AirPlay Cast",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Mac",
+  "Windows",
+  "Linux"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-airplay-cast.html"
+ },
+ "card": {
+  "description": "Your computer finally gets a way to reach the television. AirPlay Cast is a desktop app for Windows, Linux and Mac that puts what is on your screen onto the big one — media files, photos, and content handed to it by other CashDublo desktop apps. It casts to Samsung televisions and to any television that works with AirPlay or Google Cast.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=airplay-cast"
+}

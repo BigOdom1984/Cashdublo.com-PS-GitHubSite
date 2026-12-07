@@ -1,0 +1,22 @@
+{
+ "slug": "icon-save",
+ "name": "Icon Save",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Great icons should never have to be made twice. Icon Save is the stored collection of usable icons and artwork for CashDublo apps, kept in named collection folders with their sizes ready to use. Its collection index, three-variation icon standard, and rollout inventory mean apps and modules can pull proven artwork later instead of starting from a blank canvas every time.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=icon-save"
+}

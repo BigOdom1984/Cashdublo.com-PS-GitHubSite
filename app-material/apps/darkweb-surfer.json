@@ -1,0 +1,27 @@
+{
+ "slug": "darkweb-surfer",
+ "name": "Darkweb Surfer",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-darkweb-surfer.html"
+ },
+ "card": {
+  "description": "Browse .onion sites with a guide at your side. Darkweb Surfer is an AI-assisted Tor browser that opens hidden sites in its own browser, keeps a local directory of hidden sites on the device, and forwards the latest bookmarks and directory list from the CashDublo server. Its AI helper can see the screen only while switched on and runs searches in the open, on screen.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=darkweb-surfer"
+}

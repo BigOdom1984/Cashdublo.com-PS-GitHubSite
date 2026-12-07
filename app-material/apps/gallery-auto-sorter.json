@@ -1,0 +1,28 @@
+{
+ "slug": "gallery-auto-sorter",
+ "name": "Gallery Auto Sorter",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.1.1",
+ "platforms": [
+  "Android",
+  "iOS"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-gallery-auto-sorter.html"
+ },
+ "card": {
+  "description": "Open your gallery and find it already sorted. Gallery Auto Sorter reads the photos on your phone and files them by where and when they were taken — place folders named honestly from the photo itself, month folders for time, each wearing a mosaic of its own pictures. The folders are virtual views: your originals are never moved, copied, or deleted.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=gallery-auto-sorter"
+}

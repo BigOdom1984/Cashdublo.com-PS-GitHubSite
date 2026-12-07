@@ -1,0 +1,35 @@
+{
+ "slug": "go",
+ "name": "GO",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.3.0",
+ "platforms": [
+  "Android",
+  "iOS"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-go.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-go.html"
+ },
+ "card": {
+  "description": "See where you have been, drawn as a journey. GO builds a snake of where you have been in the world, turning your travels into one winding trail you can follow back. Coded for phone on both major platforms, it gives your movement a shape — a living line through the places your life has actually taken you.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/go.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-go.png"
+ ],
+ "storePage": "store/app.html?app=go"
+}

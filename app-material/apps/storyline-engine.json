@@ -1,0 +1,24 @@
+{
+ "slug": "storyline-engine",
+ "name": "Storyline Engine",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.3.1",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "This is the runtime that brings Storyline Studio games to life. It loads a story package, checks it thoroughly — a package that fails is refused with every problem named in plain words — then walks the nodes, offers the choices whose checks pass, and applies their consequences. Saves restore with an integrity check, and content-mode limits are enforced at load and at play.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=storyline-engine"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "kali-linux-training-course-web",
+ "name": null,
+ "category": "course",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "The Kali Linux Training Course, played through your browser. This web app is the course player for the Kali course, bringing its lab-first, jobs-first training — gather, scan, assess, verify, report — to lessons you can read and work through on a computer. It carries the same discipline as the course itself: everything practiced inside your own lab, on machines you own or hold written authorization to test.",
+  "categoryLabel": "course",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=kali-linux-training-course-web"
+}

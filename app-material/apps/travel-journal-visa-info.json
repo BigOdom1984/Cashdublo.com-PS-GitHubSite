@@ -1,0 +1,22 @@
+{
+ "slug": "travel-journal-visa-info",
+ "name": "Travel Journal Visa Info",
+ "category": "record",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Know the entry rules before you land. This database for Travel Journal covers Cambodia, Vietnam, Thailand, Laos, and the Philippines: entry ways, first-stay days, costs in local money and US dollars, extensions, overstay penalties, and passport rules for a United States passport holder. Every fact names its source and check date — and a blank honestly means not verified, never a guess.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=travel-journal-visa-info"
+}

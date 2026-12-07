@@ -1,0 +1,27 @@
+{
+ "slug": "indy-travel",
+ "name": "Indy Travel",
+ "category": "app",
+ "status": "Production",
+ "version": "0.1.1",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-indy-travel.html"
+ },
+ "card": {
+  "description": "Plan the trip together and travel like a respectful guest, not a lost tourist. Indy Travel builds your planning party, carries each destination's cultural heritage and respect guidance country by country, and adds the under-the-radar craft of traveling without drawing attention. Plans export as a coded file the app verifies, and a country the library does not carry says so plainly — nothing is ever invented.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=indy-travel"
+}

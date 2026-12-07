@@ -1,0 +1,27 @@
+{
+ "slug": "hacked-web-app",
+ "name": "The Hack",
+ "category": "game",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-hacked-web-app.html"
+ },
+ "card": {
+  "description": "Step into the browser version of HACKED!, the educational hacker game, and learn how hacking really works by playing it. As a client of the shared room, The Hack puts the game itself right in your browser, so the lessons land through missions and play instead of dry theory. It is a smarter, safer way to understand the hacker world from the inside.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=hacked-web-app"
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "everyday-extraordinary",
+ "name": "Everyday Extraordinary",
+ "category": "game",
+ "status": "In Build",
+ "version": "0.1.1",
+ "platforms": [
+  "Android",
+  "iOS",
+  "Mac",
+  "Windows",
+  "Linux"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-everyday-extraordinary.html"
+ },
+ "card": {
+  "description": "A 3D open-world life and civilization simulation: ordinary people, a living society, and a world that keeps moving whether you are watching or not. Begin as one life inside the society simulation already running in prototype, where extraordinary abilities are common and used in family life, work, transport, and everyday problem-solving. Built around the CashDublo Game Engine.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=everyday-extraordinary"
+}

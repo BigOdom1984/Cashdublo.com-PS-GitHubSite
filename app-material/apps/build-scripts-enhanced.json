@@ -1,0 +1,32 @@
+{
+ "slug": "build-scripts-enhanced",
+ "name": "build-scripts-enhanced",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-build-scripts-enhanced.html"
+ },
+ "card": {
+  "description": "One script per job, and the whole job gets done. Build Scripts — Enhanced holds the complete CashDublo build family in the exact set needed, no duplicates: pull every repo, build one app or all of them, install finished apps on the phone, test, release, and package language packs. Plain command line throughout — the scripts that build the house.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/build-scripts-enhanced.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [],
+ "storePage": "store/app.html?app=build-scripts-enhanced"
+}

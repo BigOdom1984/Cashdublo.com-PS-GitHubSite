@@ -1,0 +1,27 @@
+{
+ "slug": "cashdublo-updates",
+ "name": "cashdublo-updates",
+ "category": "app",
+ "status": "Production",
+ "version": null,
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-cashdublo-updates.html"
+ },
+ "card": {
+  "description": "The public updates shelf for finished CashDublo app builds. This repo holds finished app files and small version files only — no source code — so apps have a clean, dedicated place to check in for their in-app updates. One shelf, one job: the finished builds live here, kept apart from the work that made them.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-updates"
+}

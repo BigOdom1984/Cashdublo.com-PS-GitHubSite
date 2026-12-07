@@ -1,0 +1,25 @@
+{
+ "slug": "my-modules",
+ "name": "CashDublo Reusable Development Foundation",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-my-modules.html"
+ },
+ "card": {
+  "description": "Why build the same thing forty times? This is the shared foundation of reusable CashDublo modules, APIs, application patterns, and design standards that lets every new app start standing on proven work — themes, setup, storage, and more, each registered, versioned, and checked before reuse. Its registries and acceptance standards keep shared code honest, so apps get built faster and more consistently without duplicating effort.",
+  "categoryLabel": "module",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=my-modules"
+}

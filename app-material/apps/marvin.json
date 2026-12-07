@@ -1,0 +1,35 @@
+{
+ "slug": "marvin",
+ "name": "Marvin",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.3.0",
+ "platforms": [
+  "Android",
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-marvin.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/marvin-web.html"
+ },
+ "card": {
+  "description": "Meet Marvin, Misty, and King — three distinct companion personalities sharing one conversation in one playful home. Marvin, the bouncing globe with a lot of feelings, tells jokes from his deck, shows all 40 named expressions he can make, and comments on your photos using only their real facts, never made-up ones. Tune his bounce, blinking, and chattiness in the Workshop, and the tune travels to every app that carries him.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/marvin.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-marvin.png"
+ ],
+ "storePage": "store/app.html?app=marvin"
+}

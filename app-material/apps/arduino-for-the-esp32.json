@@ -1,0 +1,25 @@
+{
+ "slug": "arduino-for-the-esp32",
+ "name": "Arduino for the ESP32",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-arduino-for-the-esp32.html"
+ },
+ "card": {
+  "description": "Small board, serious job. Arduino for the ESP32 holds the ESP32 programs in Arduino code, starting with the gun-camera logger: a device that attaches to a gun, sleeps to save power, wakes on a signal to record the gun's motion and camera view, and sends recordings over Wi-Fi to a website on the owner's own local server — no cloud involved.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=arduino-for-the-esp32"
+}

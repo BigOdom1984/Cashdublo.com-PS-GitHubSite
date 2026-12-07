@@ -1,0 +1,35 @@
+{
+ "slug": "hit-record",
+ "name": "Hit Record",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.3.0",
+ "platforms": [
+  "Android",
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-hit-record.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-hit-record.html"
+ },
+ "card": {
+  "description": "Your words, exactly as you wrote them — never rewritten. Hit Record is an AI DJ that records your bars take by take over a starter beat loop, keeps every version organized by session, and builds your shareable lyric sheet from confirmed takes. Ask it to count your bars or find your rhymes, and it answers from your own sheet only, so your song grows sitting by sitting without losing a line.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/hit-record.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-hit-record.png"
+ ],
+ "storePage": "store/app.html?app=hit-record"
+}

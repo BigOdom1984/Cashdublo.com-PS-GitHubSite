@@ -1,0 +1,24 @@
+{
+ "slug": "gallery-auto-sorter-ios",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "ios"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "A gallery that sorts itself, on iPhone and iPad. Gallery Auto Sorter reads the dates and places your photos already carry and gathers them into folders by place and by time, each wearing a mosaic of its own pictures. Your photos stay exactly where they are — never moved, renamed, deleted, or uploaded — and a photo with no place goes to an honest No location folder.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=gallery-auto-sorter-ios"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "current-production-server",
+ "name": null,
+ "category": "server",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "The one address the CashDublo apps talk to. This standing record holds the production server that takes in app update check-ins, enrollments, download reports, and trust-kit error reports, and serves as the front door for the CashDublo AI, where apps name a tier and the door asks the engine behind it. No engine connected, no made-up answer — it says so plainly.",
+  "categoryLabel": "server",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=current-production-server"
+}

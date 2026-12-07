@@ -1,0 +1,27 @@
+{
+ "slug": "we-got-tickets",
+ "name": "WE GOT TICKETS: a community board for events",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-we-got-tickets.html"
+ },
+ "card": {
+  "description": "A community board that puts good gatherings on the map. WE GOT TICKETS brings together state events, national holidays, charity events, and volunteering, along with the money raised for each cause. Instead of events scattering across posts and pages, the community gets one board where occasions, causes, and their results stand together in plain view.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=we-got-tickets"
+}

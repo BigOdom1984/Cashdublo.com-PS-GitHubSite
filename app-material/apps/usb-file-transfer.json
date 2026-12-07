@@ -1,0 +1,28 @@
+{
+ "slug": "usb-file-transfer",
+ "name": "USB File Transfer",
+ "category": "tool",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "Mac",
+  "Linux"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-usb-file-transfer.html"
+ },
+ "card": {
+  "description": "Move files between computers the direct way — over a cable. USB File Transfer works in a small, quiet window with the familiar comfort of copy and paste and drag and drop, so shifting files feels simple instead of technical. Mac comes first and Linux second in its design, giving two computers a straightforward bridge for the files you need to carry across.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=usb-file-transfer"
+}

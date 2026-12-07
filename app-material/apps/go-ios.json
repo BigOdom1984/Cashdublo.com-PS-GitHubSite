@@ -1,0 +1,24 @@
+{
+ "slug": "go-ios",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "ios"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Where you have been, drawn as a journey — on iPhone. GO for iPhone is the iOS version of the app that builds a snake of where you have been in the world, turning your travels into one winding trail you can follow back. It gives your movement a shape: a living line through the places your life has actually taken you, kept on your iPhone.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=go-ios"
+}

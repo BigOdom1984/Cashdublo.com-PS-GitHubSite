@@ -1,0 +1,27 @@
+{
+ "slug": "storyline-engine-web-studio",
+ "name": "Storyline Engine Studio — web interface",
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-storyline-engine-web-studio.html"
+ },
+ "card": {
+  "description": "The Storyline family's web face puts the engine and studio work in a browser. This is the place where the Storyline Engine and Studio are worked on through the web, keeping that work reachable without opening the desktop tools. It stands as the family's online workbench, founded as a founding record while its build work follows the orders on its record.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=storyline-engine-web-studio"
+}

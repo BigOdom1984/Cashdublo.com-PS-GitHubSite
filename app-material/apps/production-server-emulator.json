@@ -1,0 +1,30 @@
+{
+ "slug": "production-server-emulator",
+ "name": "Production Server Emulator",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.3.0",
+ "platforms": [
+  "Android",
+  "Mac",
+  "Windows",
+  "Linux"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-production-server-emulator.html"
+ },
+ "card": {
+  "description": "Test CashDublo apps against the real production setup without touching the internet at all. This emulator stands the whole production server and website up on your own Wi-Fi, so a phone connects with its normal settings and every call is answered locally. A status board and per-app connect checklist show exactly what is running and how to reach it.",
+  "categoryLabel": "server",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=production-server-emulator"
+}

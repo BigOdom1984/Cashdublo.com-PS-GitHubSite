@@ -1,0 +1,22 @@
+{
+ "slug": "business-model",
+ "name": "Business Model",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "The whole company, written down clearly enough to hand to a professional. The Business Model of CashDublo LLC sets out what the company builds, how it operates, how it earns and what it costs — prepared for presentation to a lawyer, a bank, a registration office or a business partner. It is the standing record the company explains itself from.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=business-model"
+}

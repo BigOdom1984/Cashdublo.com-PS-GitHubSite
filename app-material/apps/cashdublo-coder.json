@@ -1,0 +1,35 @@
+{
+ "slug": "cashdublo-coder",
+ "name": "CashDublo Coder",
+ "category": "tool",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Mac",
+  "Windows"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-cashdublo-coder.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-cashdublo-coder.html"
+ },
+ "card": {
+  "description": "Learn and build with help that lives on your own computer. CashDublo Coder is a window program for Mac and Windows with a small local coding helper that runs offline, a browser for your GitHub repos and files, and one-click knowledge links to the docs and forums builders actually use. Your token stays on this computer only, and nothing is sent anywhere by the helper tab.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/cashdublo-coder.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-cashdublo-coder.png"
+ ],
+ "storePage": "store/app.html?app=cashdublo-coder"
+}

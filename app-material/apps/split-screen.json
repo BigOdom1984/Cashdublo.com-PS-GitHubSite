@@ -1,0 +1,32 @@
+{
+ "slug": "split-screen",
+ "name": "Split Screen",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-split-screen.html"
+ },
+ "card": {
+  "description": "Two apps side by side should not mean two competing search bars. Split Screen steps their own bars aside in sideways split view and combines them into one joint bar that highlights the side you aim at. The bar rises to take more of the screen while you type, and on Enter your input is delivered to the intended side — one search, aimed exactly where you meant it.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/split-screen.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [],
+ "storePage": "store/app.html?app=split-screen"
+}

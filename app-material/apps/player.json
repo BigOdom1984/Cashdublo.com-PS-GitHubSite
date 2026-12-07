@@ -1,0 +1,35 @@
+{
+ "slug": "player",
+ "name": "Player",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.4.4",
+ "platforms": [
+  "Android",
+  "iOS"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-player.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-player.html"
+ },
+ "card": {
+  "description": "Player is the CashDublo music player, built for Android and iPhone as one cross-platform app. It keeps your music in a dedicated player made by the same house behind the rest of the CashDublo family, with its record, notes, and build kept in its own home. When you want your music in a player that belongs to this family — not another generic service — Player is the family's own answer.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/player.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-player.png"
+ ],
+ "storePage": "store/app.html?app=player"
+}

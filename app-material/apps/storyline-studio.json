@@ -1,0 +1,26 @@
+{
+ "slug": "storyline-studio",
+ "name": null,
+ "category": "game",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "macos",
+  "windows",
+  "linux"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Build stories that branch, bend, and come alive. This desktop studio for Mac, Windows, and Linux lets you create stories, characters, families, timelines, worlds, dialogue, and branching cases on one stable story-data design. Validate your work, then export it as a versioned story package that games can import and play — a general engine room, never hardwired to one game.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=storyline-studio"
+}

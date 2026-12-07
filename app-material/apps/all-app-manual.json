@@ -1,0 +1,27 @@
+{
+ "slug": "all-app-manual",
+ "name": "Cash Flow Manuals",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-all-app-manual.html"
+ },
+ "card": {
+  "description": "Every CashDublo app, explained in one place. App Manuals gives each app a plain-words guide: what it is, how to use it screen by screen, its platforms, and its full error list with the fix for every known error. Each manual opens with a flow diagram so you see how the app moves before the detail starts — no guessing, no hunting.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=all-app-manual"
+}

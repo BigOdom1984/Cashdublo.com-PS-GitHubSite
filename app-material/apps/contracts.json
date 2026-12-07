@@ -1,0 +1,35 @@
+{
+ "slug": "contracts",
+ "name": "Contracts",
+ "category": "app",
+ "status": "Production",
+ "version": "0.4.1",
+ "platforms": [
+  "Android",
+  "iOS"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-contracts.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-contracts.html"
+ },
+ "card": {
+  "description": "Sign contracts with your voice, understanding every page first. Contracts paraphrases the contract in plain words, reads it to you page by page in full, and only then asks if you are comfortable signing — your spoken yes or no is the voice signature. Interruptions, presence, and background notes are all kept in a sealed, uneditable record: the paper vault.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/contracts.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-contracts.png"
+ ],
+ "storePage": "store/app.html?app=contracts"
+}

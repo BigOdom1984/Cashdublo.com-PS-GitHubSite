@@ -1,0 +1,27 @@
+{
+ "slug": "xnot-apk-signer",
+ "name": "Xnot Apk Signer",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.7.0",
+ "platforms": [
+  "Mac"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-xnot-apk-signer.html"
+ },
+ "card": {
+  "description": "Build, sign, and install without leaving the command line. Xnot builds an Expo project on the owner's Mac, signs the package — Android with the locally held CashDublo key — and can wait for a USB-connected phone to install it. Every build reports its outcome in plain words, finished builds are saved into the project's own archive, and failures leave a clear diagnostic log.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=xnot-apk-signer"
+}

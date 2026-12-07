@@ -1,0 +1,9 @@
+{
+ "apps": 175,
+ "layouts": [
+  "carolina-blue",
+  "paper",
+  "sunlight"
+ ],
+ "note": "Prepared options only. Nothing on the live site reads these files yet; switching is the Founder's decision."
+}

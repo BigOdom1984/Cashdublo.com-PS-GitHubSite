@@ -1,0 +1,22 @@
+{
+ "slug": "patent-research",
+ "name": "Patent Research",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Before you file, license, or sell an idea, get the record clean. Patent Research is the single source of truth for CashDublo patenting, licensing, and monetization: intake for every asset, prior-art research across official databases, a protection route for each asset, and proof of ownership before any deal. Its disclosure gate stops public reveals that could cost foreign patent rights before they happen.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=patent-research"
+}

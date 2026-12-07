@@ -1,0 +1,27 @@
+{
+ "slug": "how-to-harvest",
+ "name": "How to Harvest",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-how-to-harvest.html"
+ },
+ "card": {
+  "description": "Stop losing the seed inside the food you grow. How to Harvest explains how to make seed from every known fruit, vegetable, and flower, and how to harvest all things that grow from the ground, including tinctures and potency. Every plant carries pictures, particularities, origins, and links to people actually growing it, backed by an Encyclopedia Botanica with a strong sorting system and Asia as a special strength.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=how-to-harvest"
+}

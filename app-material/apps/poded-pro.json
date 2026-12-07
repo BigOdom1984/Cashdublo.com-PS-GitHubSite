@@ -1,0 +1,24 @@
+{
+ "slug": "poded-pro",
+ "name": null,
+ "category": "app",
+ "status": "Production",
+ "version": null,
+ "platforms": [
+  "android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Android gives AirPods no home — PodEdPro builds them one, honestly. It listens for the public Bluetooth signal and shows earbud and case battery, charging, in-ear, and lid state with no setup, and on phones that allow it opens the deep channel for exact battery and noise-control switching. It now works with other makers' earbuds too, and every number carries the tier of how it was known.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=poded-pro"
+}

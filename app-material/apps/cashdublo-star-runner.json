@@ -1,0 +1,27 @@
+{
+ "slug": "cashdublo-star-runner",
+ "name": "CashDublo Star Runner",
+ "category": "game",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [
+  "desktop"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-cashdublo-star-runner.html"
+ },
+ "card": {
+  "description": "A small 2D star-collection game for desktop, phone and tablet — quick to pick up, easy to love. Dart through each course, gather every star, and chase the clean run with keyboard, mouse, or big touch controls made for real thumbs. Star Runner is the reference game of the CashDublo Game Engine: the little game that proves the big engine, one star at a time.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-star-runner"
+}

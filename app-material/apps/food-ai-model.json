@@ -1,0 +1,24 @@
+{
+ "slug": "food-ai-model",
+ "name": "Food AI Model",
+ "category": "model",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Calorie answers you can check, not just trust. The Food AI Model recognizes food and judges portion size from photos, answering in a strict order: published numbers first, a cross-reference second, a web-search estimate third — and every number is labeled with which one it is. It serves the AI Calorie Tracker and learns from that app's central log of analyzed meals.",
+  "categoryLabel": "model",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=food-ai-model"
+}

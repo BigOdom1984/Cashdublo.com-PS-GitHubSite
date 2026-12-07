@@ -1,0 +1,24 @@
+{
+ "slug": "github-hq-dashboard",
+ "name": null,
+ "category": "tool",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "macos"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Your repos are the home page. GitHub HQ is a Mac desktop app that opens on every repo in the BigOdom1984 account, showing each repo's description, privacy, last push, version, local state, build scripts, and newest finished build — or plainly saying no builds yet when there is none. Pull and clone keep local copies in step under nothing-lost rules, and builds run in a live log pane.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=github-hq-dashboard"
+}

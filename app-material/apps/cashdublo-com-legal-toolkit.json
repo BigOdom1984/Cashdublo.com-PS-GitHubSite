@@ -1,0 +1,22 @@
+{
+ "slug": "cashdublo-com-legal-toolkit",
+ "name": "CashDublo Legal Toolkit",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "One legal home for every app and the company itself. The CashDublo Legal Toolkit is the central source for legal documents, software licensing, user disclosures and acceptance requirements across CashDublo applications — built around one common Master User Agreement with app-specific schedules. These drafts are not legal advice and require qualified counsel review.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-com-legal-toolkit"
+}

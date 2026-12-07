@@ -1,0 +1,24 @@
+{
+ "slug": "ttswidget",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Paste it, hear it. TTS Widget reads your text aloud with the phone's built-in speech engine — fast, offline, and with no key to set up. Its tiny home-screen widget opens a confirmation showing your clipboard's start; confirm and it speaks right away without opening the app. In the app, paste from the clipboard and shape the voice with speed and pitch sliders.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=ttswidget"
+}

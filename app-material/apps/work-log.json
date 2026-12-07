@@ -1,0 +1,22 @@
+{
+ "slug": "work-log",
+ "name": "Work Log",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "One entry a day is enough to remember the work. Work Log records the apps worked on each day, the time, any errors, and the origin — country, city, and GPS — in one plain file per day. Nothing is written that did not happen, and when the origin changes, the new country is stamped from that entry on, keeping the history of where the work was done honest.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=work-log"
+}

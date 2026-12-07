@@ -1,0 +1,27 @@
+{
+ "slug": "ig-watch",
+ "name": "IG Watch",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.1.1",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-ig-watch.html"
+ },
+ "card": {
+  "description": "Find out who does not follow you back — without risking your account. IG Watch reads only the followers and following file Instagram itself gives you, right on your phone, and shows who left, who is new, and who never followed back. Work the purge list one name at a time, protect friends and family on the Keep list, and relax: it never asks for your password and never connects to Instagram.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=ig-watch"
+}

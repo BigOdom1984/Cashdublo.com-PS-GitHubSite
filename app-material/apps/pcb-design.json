@@ -1,0 +1,25 @@
+{
+ "slug": "pcb-design",
+ "name": "Pcb Design",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-pcb-design.html"
+ },
+ "card": {
+  "description": "Big capability, custom board, two sizes. PCB Design holds the KiCad schematic and board design for the gun-camera logger's custom ESP32 board — everything an ESP32 does, on CashDublo's own board. A rail-compact version keeps it tight, while an oversized max-battery version and case structures built to maximize battery give the logger the endurance each job demands. Every electrical target lives in the design record.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=pcb-design"
+}

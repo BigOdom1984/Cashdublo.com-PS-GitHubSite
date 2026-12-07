@@ -1,0 +1,24 @@
+{
+ "slug": "cashdublo-offline-ai",
+ "name": "CashDublo Offline AI",
+ "category": "model",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Your AI, working even when the internet does not. CashDublo Offline AI runs supported models right on your device for local text help, conversation, speech-to-text, and journal organizing that preserves your own meaning. Models are installed, verified, updated, or removed on the device, and your recordings, journals, and prompts are never silently uploaded.",
+  "categoryLabel": "model",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-offline-ai"
+}

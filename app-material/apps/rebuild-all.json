@@ -1,0 +1,34 @@
+{
+ "slug": "rebuild-all",
+ "name": "Rebuild-All",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Mac"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-rebuild-all.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-rebuild-all.html"
+ },
+ "card": {
+  "description": "Lose a computer, lose the account — lose nothing. Rebuild-All checks every CashDublo repo, clones the ones missing from your AI Coding folder, and squeezes the whole fleet into one small backup zip of git bundles. Rebuild from that zip alone, with no GitHub, no sign-in, and no internet, then watch each repo pass its health check as it lands back home.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/rebuild-all.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-rebuild-all.png"
+ ],
+ "storePage": "store/app.html?app=rebuild-all"
+}

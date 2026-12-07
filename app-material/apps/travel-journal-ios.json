@@ -1,0 +1,24 @@
+{
+ "slug": "travel-journal-ios",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "ios"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Travel Journal designed for iPhone, standing beside its Android sibling with the same heart. Keep a journal of each trip, build photo stories — the heart of the app — save the places that mattered and see them on the map, and keep finished trips as sealed archives you can hold onto and carry. The same app and design, developed side by side across both platforms.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=travel-journal-ios"
+}

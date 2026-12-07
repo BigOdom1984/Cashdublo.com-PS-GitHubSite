@@ -1,0 +1,28 @@
+{
+ "slug": "ai-credit-dashboard",
+ "name": "AI Credit Dashboard",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [
+  "Android",
+  "iOS"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-ai-credit-dashboard.html"
+ },
+ "card": {
+  "description": "Never let paid-for credits quietly expire again. One dashboard tracks the AI credits and tokens spread across every provider you use, does the window math for you, and shows what is left, when it resets, and what is about to be wasted — worst first. Gentle reminders land before long windows close, and everything stays on your device.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=ai-credit-dashboard"
+}

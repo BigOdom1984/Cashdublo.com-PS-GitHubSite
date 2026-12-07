@@ -1,0 +1,25 @@
+{
+ "slug": "repo-registry",
+ "name": "Repo registry",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-repo-registry.html"
+ },
+ "card": {
+  "description": "Stop guessing who made what. This registry keeps every CashDublo repo in one SQL store — what it is, which creator built it, and every update, rename, and change since, each tied to its commit. Creators are never guessed; an unproven one honestly reads unrecorded. One home, readable by the whole team, answering the fleet's history without digging.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=repo-registry"
+}

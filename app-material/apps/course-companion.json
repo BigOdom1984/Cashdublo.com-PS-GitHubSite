@@ -1,0 +1,27 @@
+{
+ "slug": "course-companion",
+ "name": "The companion app for the CashDublo course",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.4.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": true,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-course-companion.html"
+ },
+ "card": {
+  "description": "Your CashDublo course, carried in your pocket. Course Companion holds the modules and lessons in app form with your own progress marks, student, teacher, and auditing views over one shared record, and module states for seen, passed, and failed. Setup captures your founding selections, grading and improvement notes stay visible, and the pass mark reads from the one place it lives.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=course-companion"
+}

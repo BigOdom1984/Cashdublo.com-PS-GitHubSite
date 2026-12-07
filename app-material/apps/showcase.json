@@ -1,0 +1,27 @@
+{
+ "slug": "showcase",
+ "name": "CashDublo app showcase",
+ "category": "website",
+ "status": "Production",
+ "version": "0.0.0",
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/showcase.html"
+ },
+ "card": {
+  "description": null,
+  "categoryLabel": null,
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=showcase"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "app-news-laws-rules-archives",
+ "name": "App news, laws, and rules — the archive",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "The rules change — this archive makes sure you hear about it. Every law, rule and news item that affects a CashDublo app is kept in one place, traced to official sources and dated when checked. Country files state the current verdict for each app in plain words: what the developer must do, and what it means for the customer.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=app-news-laws-rules-archives"
+}

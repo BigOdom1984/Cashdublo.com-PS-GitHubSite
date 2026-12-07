@@ -1,0 +1,25 @@
+{
+ "slug": "hacked",
+ "name": "HACKED!",
+ "category": "game",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [
+  "Android",
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "A real hacker game where the lessons are real. HACKED is an educational game where players learn coding and cybersecurity concepts by completing fictional missions in isolated simulated systems, across twelve cases dealt by a data-driven variable storyline. Learning happens through play — a fixed story through-line, character dialogue, and tutorial scripts carry the teaching while you play the cases.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=hacked"
+}

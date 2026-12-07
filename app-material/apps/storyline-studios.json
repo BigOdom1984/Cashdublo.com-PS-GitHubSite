@@ -1,0 +1,26 @@
+{
+ "slug": "storyline-studios",
+ "name": "Storyline Studio",
+ "category": "game",
+ "status": "In Build",
+ "version": "0.2.0",
+ "platforms": [
+  "Mac",
+  "Windows",
+  "Linux"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": null,
+  "categoryLabel": null,
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=storyline-studios"
+}

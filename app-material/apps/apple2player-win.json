@@ -1,0 +1,24 @@
+{
+ "slug": "apple2player-win",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "windows"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Move your iTunes playlists to Android without the headache. Apple2Player for Windows reads your iTunes library and pushes songs plus the playlist to your phone in exact order, over USB or Wi-Fi in five connection ways. It stamps your star ratings into the files, offers mood picks for the Player app's DJ, and guides first runs step by step.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=apple2player-win"
+}

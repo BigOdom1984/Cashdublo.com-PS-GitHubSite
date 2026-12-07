@@ -1,0 +1,25 @@
+{
+ "slug": "repo-undo-backup-log",
+ "name": "Repo Undo Backup Log",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-repo-undo-backup-log.html"
+ },
+ "card": {
+  "description": "Every change can be taken back. Once a day at midnight, this log captures only that day's pushed changes, storing each changed file twice — its before state and its after state in copy-paste-ready blocks. Paste the before block to undo, the after block to redo, and check the manifest to see each repo, file, and commit behind the day's work.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=repo-undo-backup-log"
+}

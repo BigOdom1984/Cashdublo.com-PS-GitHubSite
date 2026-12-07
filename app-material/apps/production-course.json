@@ -1,0 +1,27 @@
+{
+ "slug": "production-course",
+ "name": "production-course",
+ "category": "course",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-production-course.html"
+ },
+ "card": {
+  "description": "This is the clean, finished face of the CashDublo course online — the pages a student, a teacher, or an auditor actually opens. Only the verified built site lands here, never works in progress, so what you see is the course as it is meant to be seen. Student records, progress, grades, and billing stay safely behind back-end doors, never in these pages.",
+  "categoryLabel": "course",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=production-course"
+}

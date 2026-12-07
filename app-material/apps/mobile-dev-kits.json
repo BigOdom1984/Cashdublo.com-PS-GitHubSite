@@ -1,0 +1,27 @@
+{
+ "slug": "mobile-dev-kits",
+ "name": "Mobile dev kits",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-mobile-dev-kits.html"
+ },
+ "card": {
+  "description": "Building for both phone worlds takes two complete maps. Mobile Dev Kits gathers the Apple and Google development catalogs — professional down to amateur — in one reference, with Android and Apple guides, a comparison of where the systems agree and part, and a quizzable question bank. The catalogs feed the Apple and Google track of the CashDublo training course and stand as the reference that makes the applications better.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=mobile-dev-kits"
+}

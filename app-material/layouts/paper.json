@@ -1,0 +1,13 @@
+{
+ "name": "Paper (the current page palette)",
+ "tokens": {
+  "--ink": "#172d2b",
+  "--paper": "#f5f0e6",
+  "--white": "#fffdf8",
+  "--lime": "#c9ed72",
+  "--coral": "#f0785e",
+  "--blue": "#b8dce8",
+  "--line": "#d8d4c9",
+  "--deep": "#193d39"
+ }
+}

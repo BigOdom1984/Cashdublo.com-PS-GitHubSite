@@ -1,0 +1,25 @@
+{
+ "slug": "cashdublo-game-engine",
+ "name": "CashDublo Game Engine",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.2.0",
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-cashdublo-game-engine.html"
+ },
+ "card": {
+  "description": "The one engine every CashDublo game is built around — a standalone part, never shaped to fit a single game. Games declare the engine as their dependency and pin to it, so each new game starts on shared, proven ground instead of starting over. Baller Wars, UNDISPUTED, Everyday Extraordinary, Block Boss '96 and Star Runner are all built around it.",
+  "categoryLabel": "module",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-game-engine"
+}

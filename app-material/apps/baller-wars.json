@@ -1,0 +1,25 @@
+{
+ "slug": "baller-wars",
+ "name": "Baller Wars",
+ "category": "game",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-baller-wars.html"
+ },
+ "card": {
+  "description": "Basketball, launched. Baller Wars is a fully 3D trampoline basketball game played on a court of five trampolines, where every run at the hoop starts with a bounce. Time your launch off the pads, own the air above the rim, and drop the ball through while the other side is still coming down. Built around the CashDublo Game Engine.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=baller-wars"
+}

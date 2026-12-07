@@ -1,0 +1,27 @@
+{
+ "slug": "connection-fixer",
+ "name": "Connection Fixer",
+ "category": "tool",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-connection-fixer.html"
+ },
+ "card": {
+  "description": "Connected, but nothing loads? One big button fixes that. Connection Fixer checks your connection the real way — a real request, really answered — names the broken layer in plain words, and fixes what is fixable, from flushing the name-lookup cache to setting known-good name servers with the old ones saved first. It verifies the fix the same real way, and one-click Undo puts everything back.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=connection-fixer"
+}

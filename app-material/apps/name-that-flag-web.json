@@ -1,0 +1,24 @@
+{
+ "slug": "name-that-flag-web",
+ "name": null,
+ "category": "game",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Name That Flag in your browser brings the flag wall to a bigger screen as a client of the shared room. This local offline prototype already plays with a five-country sample set, Kids tap mode, Aficionado type mode, avoidance-growth scoring, and progress saved in the browser. Pick the flag you want to be tested on, name its country, and bank points that grow the longer a flag is avoided.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=name-that-flag-web"
+}

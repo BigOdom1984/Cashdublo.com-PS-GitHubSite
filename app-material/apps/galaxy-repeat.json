@@ -1,0 +1,34 @@
+{
+ "slug": "galaxy-repeat",
+ "name": "Galaxy Repeat",
+ "category": "app",
+ "status": "Production",
+ "version": "0.9.1",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-galaxy-repeat.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-galaxy-repeat.html"
+ },
+ "card": {
+  "description": "Turn any video into a speed montage without destroying the original. Galaxy Repeat lets you pick the finished length first, suggests three versions with speed ramps, slow motion, and replays, and lets you record your own markers on a zoomable timeline. Playback rides one sliding scale from −10× to +10×, black out private moments, preview at the true length, and choose video, audio, or both when you export a clip.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/galaxy-repeat.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-galaxy-repeat.png"
+ ],
+ "storePage": "store/app.html?app=galaxy-repeat"
+}

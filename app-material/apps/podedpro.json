@@ -1,0 +1,34 @@
+{
+ "slug": "podedpro",
+ "name": "Podedpro Ios",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.2.0",
+ "platforms": [
+  "iOS"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-podedpro.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-podedpro.html"
+ },
+ "card": {
+  "description": null,
+  "categoryLabel": null,
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/podedpro.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-podedpro.png"
+ ],
+ "storePage": "store/app.html?app=podedpro"
+}

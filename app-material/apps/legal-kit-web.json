@@ -1,0 +1,24 @@
+{
+ "slug": "legal-kit-web",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Legal Kit on the web puts law research and disclaimers where desk work happens: on a computer. This browser workspace carries a bundled snapshot of the Legal Kit source, with full-text search and document reading, so the family's rule book — laws by place, disclaimers, and licensing standards — is easy to check while you work. All material stays clearly marked as draft pending licensed-lawyer review.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=legal-kit-web"
+}

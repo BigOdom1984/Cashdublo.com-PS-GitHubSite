@@ -1,0 +1,24 @@
+{
+ "slug": "ai-cash-portfolio-web",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Your portfolio, open on the big screen. AI Cash Portfolio on the web is the app itself running in a browser — your holdings, data and logic checked comfortably on a computer instead of a small phone display. Same portfolio, same desk, just room to breathe while you review where your money stands and where it is heading.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=ai-cash-portfolio-web"
+}

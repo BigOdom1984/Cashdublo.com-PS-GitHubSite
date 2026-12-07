@@ -1,0 +1,34 @@
+{
+ "slug": "mixology",
+ "name": "Mixology",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.4.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-mixology.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-mixology.html"
+ },
+ "card": {
+  "description": "What can you make with what you already have? Mixology is your drink book: your own mixes saved exactly as you type them, classic international recipes, and a shelf of 1,171 drinks from 65 countries that works fully offline. Browse it all as a Global Menu by country, tap everything on hand and let the Finder show what you can pour right now — then plan the party: the shopping planner adds up what to buy, pack by pack, and maps the route home.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/mixology.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-mixology.png"
+ ],
+ "storePage": "store/app.html?app=mixology"
+}

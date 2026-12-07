@@ -1,0 +1,24 @@
+{
+ "slug": "cash-portfolio-ios",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "ios"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Your Cash Portfolio, carried on your iPhone. This companion holds the update files for the iPhone copy of the app: a settings vault that keeps a safety copy of your settings and carries them into a new build after an update, plus an update check that looks to the public CashDublo updates shelf and opens the store page when a newer build waits.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cash-portfolio-ios"
+}

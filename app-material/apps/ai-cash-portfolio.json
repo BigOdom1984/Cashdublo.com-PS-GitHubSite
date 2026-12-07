@@ -1,0 +1,36 @@
+{
+ "slug": "ai-cash-portfolio",
+ "name": "AI Cash Portfolio",
+ "category": "app",
+ "status": "Beta",
+ "version": "0.4.5",
+ "platforms": [
+  "Android",
+  "iOS",
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-ai-cash-portfolio.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-ai-cash-portfolio.html"
+ },
+ "card": {
+  "description": "Your portfolio, with a desk that does the watching. AI Cash Portfolio brings stock prices, dividends and finance news together in one app for Android and iOS, with its AI assistant alongside your holdings. Everything runs through the CashDublo API on the app's own scoped token, so the app itself holds no API keys at all.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/ai-cash-portfolio.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-ai-cash-portfolio.png"
+ ],
+ "storePage": "store/app.html?app=ai-cash-portfolio"
+}

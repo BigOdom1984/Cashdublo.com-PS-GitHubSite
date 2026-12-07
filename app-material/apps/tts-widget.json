@@ -1,0 +1,35 @@
+{
+ "slug": "tts-widget",
+ "name": "TTS Widget",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.5.0",
+ "platforms": [
+  "Android",
+  "iOS"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-ttswidget.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-tts-widget.html"
+ },
+ "card": {
+  "description": null,
+  "categoryLabel": null,
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/tts-widget.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-ttswidget.png"
+ ],
+ "storePage": "store/app.html?app=tts-widget"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "kali-linux-training-course",
+ "name": null,
+ "category": "course",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Learn Kali Linux the way professionals actually work: legally, methodically, and hands-on from the first lesson. This complete training course runs entirely inside your own lab, teaching jobs before tools — gather, scan, assess, verify, report — plus the defensive mirror and the paperwork that makes the work legal. Every lesson ends with you having done the thing on your own machine and able to explain it in plain words.",
+  "categoryLabel": "course",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=kali-linux-training-course"
+}

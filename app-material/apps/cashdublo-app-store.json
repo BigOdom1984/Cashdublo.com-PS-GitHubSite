@@ -1,0 +1,25 @@
+{
+ "slug": "cashdublo-app-store",
+ "name": "CashDublo App Store (working name)",
+ "category": "store",
+ "status": "Production",
+ "version": "0.2.0",
+ "platforms": [
+  "Android",
+  "iOS"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Every CashDublo app, in one store of its own. The CashDublo App Store is the marketplace app for Android and iPhone where a person finds the house's apps, sees each one's terms, buys it and receives it. The full catalog rides inside the app, a cart and checkout lead the way, and bought apps land in your library with careful, resumable delivery.",
+  "categoryLabel": "store",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-app-store"
+}

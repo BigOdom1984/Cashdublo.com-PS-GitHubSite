@@ -1,0 +1,24 @@
+{
+ "slug": "ai-cash-portfolio-ios",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "ios"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Your portfolio, right there on your iPhone. AI Cash Portfolio for iPhone is the iPhone version of the portfolio app with its AI desk — the place to follow your holdings with stock prices, dividends and finance news close at hand. It carries the same idea that powers the wider app: your money, watched carefully, in your pocket.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=ai-cash-portfolio-ios"
+}

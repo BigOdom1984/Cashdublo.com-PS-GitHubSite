@@ -1,0 +1,32 @@
+{
+ "slug": "data-rebellion",
+ "name": "data_rebellion",
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-data-rebellion.html"
+ },
+ "card": {
+  "description": "Your data, your history, your rules. Data Rebellion is a local-first app that imports the data exports companies give you, starting with Google Takeout, and turns them into a portable store you own. You review each record — accept, correct, or leave out — sources are preserved, and only accepted or corrected records export, as JSON, CSV, or SQL.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/data-rebellion.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [],
+ "storePage": "store/app.html?app=data-rebellion"
+}

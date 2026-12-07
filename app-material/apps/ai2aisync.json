@@ -1,0 +1,35 @@
+{
+ "slug": "ai2aisync",
+ "name": "AI to AI Sync",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Android",
+  "Mac"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-ai2aisync.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-ai2aisync.html"
+ },
+ "card": {
+  "description": null,
+  "categoryLabel": null,
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/ai2aisync.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-ai2aisync.png"
+ ],
+ "storePage": "store/app.html?app=ai2aisync"
+}

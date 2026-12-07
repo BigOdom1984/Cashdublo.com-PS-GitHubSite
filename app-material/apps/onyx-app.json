@@ -1,0 +1,27 @@
+{
+ "slug": "onyx-app",
+ "name": "Onyx: the house assistant as an app",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-onyx-app.html"
+ },
+ "card": {
+  "description": "Onyx as an application you can open and use. This app carries the house assistant's features through its trained model, and doubles as a serious model workshop: drop in any trained model package and exercise it with the built-in tester, whatever its size. A model too large for the device can run from a plugged-in USB drive — slower, but with its full power and data reachable.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=onyx-app"
+}

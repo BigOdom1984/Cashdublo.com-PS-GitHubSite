@@ -1,0 +1,27 @@
+{
+ "slug": "cmd-services",
+ "name": "CMD Services",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "Linux"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-cmd-services.html"
+ },
+ "card": {
+  "description": "Every fleet operation, as a real program that actually runs. CMD Services holds the command services the CashDublo seats work by: one Linux terminal program per operation, from sending and receiving files to checking a filesystem and pulling from GitHub at a pinned ref. Each application gets its own folder and command profile, with instructions written down in one book.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cmd-services"
+}

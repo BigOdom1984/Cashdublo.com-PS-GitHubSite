@@ -1,0 +1,25 @@
+{
+ "slug": "cashdublo-website-companion",
+ "name": "CashDublo Website Companion",
+ "category": "tool",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [],
+ "companion": true,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-cashdublo-website-companion.html"
+ },
+ "card": {
+  "description": "Run the company from your phone. The CashDublo Website Companion puts the full dashboard of the CashDublo production website in app form — the websites, the front-ends, the back-ends, the app store, and the online side of the ecosystem. It is a working business tool for the President, not a showcase or a toy.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-website-companion"
+}

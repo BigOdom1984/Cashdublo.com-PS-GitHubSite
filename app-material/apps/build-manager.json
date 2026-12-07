@@ -1,0 +1,34 @@
+{
+ "slug": "build-manager",
+ "name": "Build Manager",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-build-manager.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-build-manager.html"
+ },
+ "card": {
+  "description": "Every CashDublo build, run from one desk. Build Manager is a Mac app that lists every app carrying build scripts, shows the version read from the app itself, and lets you build one app or the whole shelf while the log runs live in front of you. Results come only from real evidence — built OK, or failed with the script's own last error line.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/build-manager.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-build-manager.png"
+ ],
+ "storePage": "store/app.html?app=build-manager"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "legal-kit",
+ "name": "Legal Kit",
+ "category": "record",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "One rule book keeps every CashDublo app honest. Legal Kit gathers laws by place, a disclaimer for every app, the Master Liability Shield, the family's Acceptance Pattern, licensing standards, and the trademark file in one reference. Its hard rules protect everyone: no law ships without a named source, every text is a draft until a real lawyer reviews it, and ownership is never claimed without evidence behind it.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=legal-kit"
+}

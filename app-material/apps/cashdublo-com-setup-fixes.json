@@ -1,0 +1,22 @@
+{
+ "slug": "cashdublo-com-setup-fixes",
+ "name": "Fixes",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Never get stuck halfway through a setup again. Fixes records every browser process for the CashDublo ecosystem step by step, with a real picture of the screen at each step, written plainly enough to follow by hand. Each process lives in its own folder with its steps and stills in order, so what to click and what should happen next is always clear.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-com-setup-fixes"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "cashdublo-online-course",
+ "name": null,
+ "category": "course",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Learn to build, ship, and operate real software products, step by step. The CashDublo Online Course teaches the CashDublo Method through structured pathways with instructor scripts, demonstrations, exercises, labs, graded projects, quizzes, and a final assessment. You progress lesson by lesson toward a clear graduation standard, not just a pile of videos.",
+  "categoryLabel": "course",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-online-course"
+}

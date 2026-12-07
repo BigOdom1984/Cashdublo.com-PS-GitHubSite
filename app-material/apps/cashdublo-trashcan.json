@@ -1,0 +1,22 @@
+{
+ "slug": "cashdublo-trashcan",
+ "name": "CashDublo Trashcan — the recoverable trashcan",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Deleted does not have to mean gone forever. CashDublo Trashcan stages files other repos remove before anything is destroyed, with papers recording where each file came from, its original path, and why it was removed. Restore a file whole to its repo, or archive kept material as training data — nothing here is lost by accident.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-trashcan"
+}

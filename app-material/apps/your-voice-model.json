@@ -1,0 +1,24 @@
+{
+ "slug": "your-voice-model",
+ "name": null,
+ "category": "model",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "This model's home is where a voice becomes truly yours. Paste a link to a video or sound you own, record in the app, or bring your own file, then pick only the best parts in the clip editor as training material. Consent comes first, source audio is never stored, the model belongs to its maker alone, and every sound the trained voice makes is labeled as generated.",
+  "categoryLabel": "model",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=your-voice-model"
+}

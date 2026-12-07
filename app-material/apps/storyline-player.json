@@ -1,0 +1,28 @@
+{
+ "slug": "storyline-player",
+ "name": "Storyline Player",
+ "category": "game",
+ "status": "In Build",
+ "version": "0.3.0",
+ "platforms": [
+  "Android",
+  "iOS"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-storyline-player.html"
+ },
+ "card": {
+  "description": "Play games other people imagined. Storyline Player is the store app that lets you bring in games made in Storyline Studio and play them, with a library kept on your phone word for word and never edited. Downloads arrive in resumable chunks and are checked before they are trusted, saves are verified — and now a story can pause for a mini-game that takes over the whole screen, its win, loss, and score steering the tale down a different road.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=storyline-player"
+}

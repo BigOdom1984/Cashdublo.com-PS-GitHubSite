@@ -1,0 +1,22 @@
+{
+ "slug": "how-it-was-made",
+ "name": "How It Was Made — the overall repo",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Every CashDublo app has a story, and this is where the whole story is kept whole. How It Was Made is the master making record for the family: the President's own voice and text inputs, stored uncut, paired with what each input produced. Every app also carries its own log, cross-filed from this master, so any segment can be checked against the original and nothing about how things were built is ever lost.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=how-it-was-made"
+}

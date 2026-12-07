@@ -1,0 +1,35 @@
+{
+ "slug": "change-app-icons",
+ "name": "Change App Icons",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Mac",
+  "Windows"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-change-app-icons.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-change-app-icons.html"
+ },
+ "card": {
+  "description": "See every app icon in your repos at its real size, and change the ones you want — safely. Change App Icons for Mac and Windows shows each app with its name, description, and every icon it uses, then swaps in a real picture of the exact same size. The old icon is backed up first, the new one is read back and compared, and a mismatch puts the original back on its own.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/change-app-icons.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-change-app-icons.png"
+ ],
+ "storePage": "store/app.html?app=change-app-icons"
+}

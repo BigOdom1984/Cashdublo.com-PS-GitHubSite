@@ -1,0 +1,22 @@
+{
+ "slug": "device-compatibility-module",
+ "name": "⚠️ LEGAL CLEARANCE: NOT SCANNED — the clearance gate (patent scan, copyright/open-source scan, name/look scan) has not been run for this app. No production release until the gate clears or the President rules otherwise.",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Know honestly which devices an app can really run on. The Device Compatibility Module catalogs phones, tablets, computers, and motherboards — Android and Apple devices, Macs, Windows machines, Linux systems — with their screens, processors, RAM, and power. Its checker answers, for any app profile, which devices run it properly, which strain, and which must not ship.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=device-compatibility-module"
+}

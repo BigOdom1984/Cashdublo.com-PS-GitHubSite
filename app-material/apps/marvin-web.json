@@ -1,0 +1,28 @@
+{
+ "slug": "marvin-web",
+ "name": "Marvin",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.3.0",
+ "platforms": [
+  "Android",
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/marvin-web.html"
+ },
+ "card": {
+  "description": "Marvin's front door on the web lets you meet the bouncing globe before he ever reaches your phone. He bounces, blinks, and tells a joke from his written deck when clicked, and the gallery shows all 40 named expressions he can make. Explore how his Workshop tunes him, read his plain facts, and check the CashDublo back end's health in its own words — an honesty page that says so when it does not answer.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=marvin-web"
+}

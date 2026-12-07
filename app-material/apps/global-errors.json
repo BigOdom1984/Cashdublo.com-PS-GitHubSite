@@ -1,0 +1,28 @@
+{
+ "slug": "global-errors",
+ "name": "Every error from every app and every AI, in one place",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [
+  "Android",
+  "iOS"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-global-errors.html"
+ },
+ "card": {
+  "description": "Every error, one home, one code, one proven fix. Global Errors collects every error from every CashDublo app and every AI seat — what it is, what causes it, and the steps to fix it by hand. Apps and AIs cite the code instead of re-explaining a known problem, and each new sighting is logged in the ledger, so the same problem gets cheaper to solve every time it appears.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=global-errors"
+}

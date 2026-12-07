@@ -1,0 +1,27 @@
+{
+ "slug": "visually-impaired-ai",
+ "name": "Visually Impaired AI: a home-screen assistant for a blind person",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-visually-impaired-ai.html"
+ },
+ "card": {
+  "description": "A home-screen assistant built for a blind person, working the phone by voice under a permission the user grants. It installs and runs the apps they name, moves inside apps, and talks back about what is on the screen, with calls, texts, and medication reminders. It also remembers where things are — practical independence, spoken aloud, on the phone itself.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=visually-impaired-ai"
+}

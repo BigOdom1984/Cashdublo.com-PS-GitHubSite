@@ -1,0 +1,34 @@
+{
+ "slug": "apple-dextop",
+ "name": "Apple Dextop",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [
+  "Mac"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-apple-dextop.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-apple-dextop.html"
+ },
+ "card": {
+  "description": "Your phone's desktop, working on your Mac. Connect a Samsung Galaxy with DeX by USB-C cable and its desktop appears in a window on the Mac, driven by your Mac's keyboard, mouse and trackpad. Peripherals are listed and managed from the app, so the phone works as your computer while the Mac gives it a proper desk to sit at.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/apple-dextop.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-apple-dextop.png"
+ ],
+ "storePage": "store/app.html?app=apple-dextop"
+}

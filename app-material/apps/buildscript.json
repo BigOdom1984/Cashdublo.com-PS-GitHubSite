@@ -1,0 +1,25 @@
+{
+ "slug": "buildscript",
+ "name": "buildscript",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-buildscript.html"
+ },
+ "card": {
+  "description": "The toolbox the whole house builds with. This standing record stores the build scripts that build and update the CashDublo apps — building only what changed since the last good build, building everything with no skipping, installing finished apps on the phone, and capturing exactly why an app force closed, printed clean and ready to fix.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=buildscript"
+}

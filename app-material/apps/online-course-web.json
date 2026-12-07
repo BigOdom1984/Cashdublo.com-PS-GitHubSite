@@ -1,0 +1,24 @@
+{
+ "slug": "online-course-web",
+ "name": null,
+ "category": "course",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "The CashDublo Online Course in your browser, where lessons are read and watched on a computer-sized screen. This web app is the course player for the CashDublo course system — company training included — carrying the same jobs-and-roles-first, plain-words teaching the courses are built on. Settle in at a desk, open a lesson, and learn by doing, with the course experience built for the browser from the start.",
+  "categoryLabel": "course",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=online-course-web"
+}

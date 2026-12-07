@@ -1,0 +1,25 @@
+{
+ "slug": "block-boss-96",
+ "name": "Block Boss '96",
+ "category": "game",
+ "status": "In Build",
+ "version": "0.1.1",
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-block-boss-96.html"
+ },
+ "card": {
+  "description": "An original 3D coming-of-age neighborhood life and social sandbox, set in the 1990s. Grow up on the block, where friendships, reputations and small dramas play out in a social simulation and the neighborhood remembers what you did. Its simulation tracks trust, respect and crew bonds choice by choice. Built around the CashDublo Game Engine.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=block-boss-96"
+}

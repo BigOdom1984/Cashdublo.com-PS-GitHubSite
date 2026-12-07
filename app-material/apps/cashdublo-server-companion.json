@@ -1,0 +1,25 @@
+{
+ "slug": "cashdublo-server-companion",
+ "name": "CashDublo Server Companion",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [],
+ "companion": true,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-cashdublo-server-companion.html"
+ },
+ "card": {
+  "description": "Your CashDublo server, watched from your phone. The Server Companion puts server health, a debug view written in plain words, the credit ledger, and user lookup together in one phone dashboard. Instead of guessing how the server is doing, you can check its health and records directly and spot what needs attention fast.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-server-companion"
+}

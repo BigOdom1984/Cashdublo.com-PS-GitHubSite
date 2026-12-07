@@ -1,0 +1,35 @@
+{
+ "slug": "say",
+ "name": "SAY",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.2.4",
+ "platforms": [
+  "Android",
+  "iOS"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-say.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-say.html"
+ },
+ "card": {
+  "description": "Hear it, say it, sound right. SAY is the English-learning app where the teacher speaks, you repeat, and it corrects how you sound — real speaking practice, not just words on a screen. Built for learners who want their spoken English to land clearly in real life, it turns repeating phrases aloud into the habit that builds confidence.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/say.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-say.png"
+ ],
+ "storePage": "store/app.html?app=say"
+}

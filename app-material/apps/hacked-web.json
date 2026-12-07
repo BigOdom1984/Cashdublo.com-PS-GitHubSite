@@ -1,0 +1,24 @@
+{
+ "slug": "hacked-web",
+ "name": null,
+ "category": "game",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "The web face of the HACKED game, standing beside the main game repo as its own dedicated home. HACKED is the educational hacker game where the lessons are real, and this companion holds the staged web work for it, kept separate on purpose. The game's full record lives in the main repo; this is where its web face is built and kept.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=hacked-web"
+}

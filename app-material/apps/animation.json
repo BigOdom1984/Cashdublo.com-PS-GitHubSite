@@ -1,0 +1,22 @@
+{
+ "slug": "animation",
+ "name": "Animation",
+ "category": "record",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "The builds, told as stories. Animation is the standing record of animated shorts that tell the story of the CashDublo app builds — the house's work turned into watchable short films. Each short carries a piece of how these apps came to be, kept together in one place as the animated history of the catalog and the people building it.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=animation"
+}

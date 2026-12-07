@@ -1,0 +1,25 @@
+{
+ "slug": "name-that-flag",
+ "name": "Name That Flag",
+ "category": "game",
+ "status": "In Build",
+ "version": "0.2.0",
+ "platforms": [
+  "Android",
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Think you know the world's flags? Prove it on the flags you choose: pick one from the scrolling wall, name its country, and bank its points, knowing flags grow in value the longer everyone avoids them. Play Kids mode with friendly tap answers, Aficionados with typed answers and close-flag challenges, or Party pass-and-play on one phone. It works fully offline and your accuracy record never resets.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=name-that-flag"
+}

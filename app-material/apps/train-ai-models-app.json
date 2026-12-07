@@ -1,0 +1,27 @@
+{
+ "slug": "train-ai-models-app",
+ "name": "the training models interface app: a dashboard that touches base with the AI Training service",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-train-ai-models-app.html"
+ },
+ "card": {
+  "description": "Your window onto model training, without doing the training on the app itself. This dashboard touches base with the AI Training service to view model stats, switch models, start new training, and upload additions and changes by voice, video, or photo. The service does the heavy work; this app is the clear window and the controls in your hand.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=train-ai-models-app"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "cashdublo-com-ps-online",
+ "name": null,
+ "category": "server",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "The one address every CashDublo app talks to. The CashDublo server takes in app check-ins, error reports and update checks, and holds the doors — enrollment, the update-key gate, usage totals and download reports all pass through it. Records carrying people's device and usage details are written to a private shelf, never a public place.",
+  "categoryLabel": "server",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-com-ps-online"
+}

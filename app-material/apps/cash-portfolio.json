@@ -1,0 +1,36 @@
+{
+ "slug": "cash-portfolio",
+ "name": "Cash Portfolio",
+ "category": "app",
+ "status": "Beta",
+ "version": "0.4.5",
+ "platforms": [
+  "Android",
+  "iOS",
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-cash-portfolio.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-cash-portfolio.html"
+ },
+ "card": {
+  "description": "Load your statements, see your whole position. Cash Portfolio imports your financial CSV statements to track your holdings, stock values and news for all your stocks in one companion view. Its source also carries market-data settings, dividend information, price alerts and notifications, themes, offline handling and an AI chat — your portfolio, gathered instead of scattered.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/cash-portfolio.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-cash-portfolio.png"
+ ],
+ "storePage": "store/app.html?app=cash-portfolio"
+}

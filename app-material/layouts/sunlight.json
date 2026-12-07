@@ -1,0 +1,12 @@
+{
+ "name": "Sunlight (the site's current theme)",
+ "tokens": {
+  "--lime": "#c9ed72",
+  "--deep": "#193d39",
+  "--paper": "#f5f0e6",
+  "--ink": "#172d2b",
+  "--coral": "#f0785e",
+  "--blue": "#b8dce8"
+ },
+ "header": "green bar, CASHDUBLO first, Log in · LN · Menu pills"
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "github",
+ "name": "House templates",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": null,
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-github.html"
+ },
+ "card": {
+  "description": "One starting point for every repo's paperwork. These house templates hold the default issue forms and pull request template for all BigOdom1984 repositories: a Founder Directive form, a work-order form, and a bug-report form, plus a pull request checklist covering what changed, what was tested, and the change log. Any repo without its own templates uses these; a repo's own files always win.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=github"
+}

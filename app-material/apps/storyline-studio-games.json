@@ -1,0 +1,27 @@
+{
+ "slug": "storyline-studio-games",
+ "name": "storyline..studio..Games",
+ "category": "game",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-storyline-studio-games.html"
+ },
+ "card": {
+  "description": "This is Storyline Studio's games shelf — the home where finished Storyline Engine game files live, one folder per game. Each game keeps its own readme and manual beside its file, so a finished game is organized, described, and easy to find again. It is the family's tidy shelf for completed games, kept separate from the tools that made them.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=storyline-studio-games"
+}

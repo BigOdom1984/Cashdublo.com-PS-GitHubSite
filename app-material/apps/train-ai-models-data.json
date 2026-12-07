@@ -1,0 +1,22 @@
+{
+ "slug": "train-ai-models-data",
+ "name": "train-ai-models-data",
+ "category": "record",
+ "status": "In Build",
+ "version": "0.0.0",
+ "platforms": [],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "This is the standing record behind the training work: the training data for the production sites' AI, kept together with seat records and the session log for the CashDublo AI team. Holding that material in one named home keeps the training record organized and traceable, instead of scattered across places where its history would be lost.",
+  "categoryLabel": "record",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=train-ai-models-data"
+}

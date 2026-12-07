@@ -1,0 +1,36 @@
+{
+ "slug": "travel-journal",
+ "name": "Travel Journal",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.3.0",
+ "platforms": [
+  "Android",
+  "iOS",
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-travel-journal.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/travel-journal-web.html"
+ },
+ "card": {
+  "description": "Your trips deserve more than a camera roll. Travel Journal logs your pictures and video from each journey, backed by your own storage, so the story of a trip stays yours and stays together. Coded for iOS and Android, it gives travelers one dedicated place for the moments they collect on the road, rather than leaving them buried among everyday photos.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/travel-journal.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-travel-journal.png"
+ ],
+ "storePage": "store/app.html?app=travel-journal"
+}

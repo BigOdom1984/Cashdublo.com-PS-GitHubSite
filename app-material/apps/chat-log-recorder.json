@@ -1,0 +1,28 @@
+{
+ "slug": "chat-log-recorder",
+ "name": "Chat Log Recorder",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [
+  "Android",
+  "iOS"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-chat-log-recorder.html"
+ },
+ "card": {
+  "description": "Months of AI chats, finally findable again. Chat Log Recorder lets you paste in a chat, note, or link and keeps it on your device, parsed into turns, speakers, dates, and links — all locally. It matches copies, overlaps, continuations, and entries sharing the same link, so related conversations stay linked, explained in plain words, and searchable as one log.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=chat-log-recorder"
+}

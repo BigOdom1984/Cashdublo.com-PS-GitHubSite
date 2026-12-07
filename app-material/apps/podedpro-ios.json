@@ -1,0 +1,24 @@
+{
+ "slug": "podedpro-ios",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "ios"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "PodEdPro for iPhone looks after the earbuds an iPhone can honestly reach. Over Bluetooth LE it shows the exact battery a device reports about itself, keeps a last-seen record with the phone's place when contact ended, and can warn you when a connected device goes out of range — even after the app closes. It never guesses a battery, and it says plainly that AirPods battery on iPhone stays Apple's own.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=podedpro-ios"
+}

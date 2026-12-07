@@ -1,0 +1,34 @@
+{
+ "slug": "crash-catcher",
+ "name": "Crash Catcher",
+ "category": "Development Only",
+ "status": "In Build",
+ "version": "0.3.1",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-crash-catcher.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-crash-catcher.html"
+ },
+ "card": {
+  "description": "When an app will not run, catch the exact error instead of guessing. Crash Catcher pairs with your phone's own Wireless Debugging — no root, no computer — watches a chosen app start, streams its error output live, and reads the crash buffer. Each failure is saved as one local incident file on the phone, ready to diagnose and fix.",
+  "categoryLabel": "tool",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/crash-catcher.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-crash-catcher.png"
+ ],
+ "storePage": "store/app.html?app=crash-catcher"
+}

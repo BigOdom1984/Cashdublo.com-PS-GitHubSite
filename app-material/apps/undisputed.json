@@ -1,0 +1,28 @@
+{
+ "slug": "undisputed",
+ "name": "UNDISPUTED",
+ "category": "game",
+ "status": "In Build",
+ "version": "0.1.1",
+ "platforms": [
+  "Android",
+  "iOS"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-undisputed.html"
+ },
+ "card": {
+  "description": "A standalone 3D boxing game that treats a fight like a craft: movement, stamina, guard and punch selection decide the rounds, and knockdowns and TKOs end the argument. Train across six station-specific scoring loops, read an opponent who circles, presses and defends when he is tired, and take the match round by round. Built around the CashDublo Game Engine.",
+  "categoryLabel": "game",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=undisputed"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "cash-portfolio-web",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Cash Portfolio, opened in your browser. The web version holds the app's holdings, data and logic where you can check them on a computer: a portfolio dashboard, CSV import, portfolio totals and account subtotals, search and sorting, themes and language packs. Your CSV stays in memory unless you choose to store it — no outside service is called.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cash-portfolio-web"
+}

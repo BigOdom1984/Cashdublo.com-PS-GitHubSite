@@ -1,0 +1,24 @@
+{
+ "slug": "cashdublo-tech",
+ "name": "CashDublo Tech: the information site for the house's free-tier audit",
+ "category": "website",
+ "status": "In Build",
+ "version": "0.1.0",
+ "platforms": [
+  "web"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "Stop guessing which free tools are actually worth your time. CashDublo Tech is the information site for the house free-tier audit: every free AI and free site in use, what each does best, and the one worth paying for, all in one place. Follow along through the CashDublo Tech RSS feed and make smarter tool choices without the trial-and-error.",
+  "categoryLabel": "website",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=cashdublo-tech"
+}

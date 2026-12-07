@@ -1,0 +1,34 @@
+{
+ "slug": "pictureglobe",
+ "name": "Your photos on a globe",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.1.1",
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-pictureglobe.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-pictureglobe.html"
+ },
+ "card": {
+  "description": "Your photos already know where they have been — see them on a globe. PictureGlobe places every photo that carries a location as a pin on a spinning globe built on your phone, while unplaced photos wait on shelves by folder and date, never given a made-up place. Search by place, date, or folder, hide any photo completely, and seal checked photos into one encrypted archive you control.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/pictureglobe.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-pictureglobe.png"
+ ],
+ "storePage": "store/app.html?app=pictureglobe"
+}

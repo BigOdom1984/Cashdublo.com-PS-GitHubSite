@@ -1,0 +1,24 @@
+{
+ "slug": "say-ios",
+ "name": null,
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "ios"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": null,
+ "card": {
+  "description": "SAY on iPhone turns spare minutes into real English speaking practice. Phrase lessons are grouped by real-life category, each with a spoken-form guide that spells how it sounds and a note on when to use it. Listen, record yourself repeating, and play yourself back, then drill the words with flashcards, a quiz, and a practice chat while progress and streaks save on the phone.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=say-ios"
+}

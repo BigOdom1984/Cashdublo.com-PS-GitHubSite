@@ -1,0 +1,34 @@
+{
+ "slug": "best-mac-file-manager",
+ "name": "Best Mac File Manager",
+ "category": "app",
+ "status": "In Build",
+ "version": "0.1.3",
+ "platforms": [
+  "Mac"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": "img/icon-best-mac-file-manager.png",
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-best-mac-file-manager.html"
+ },
+ "card": {
+  "description": "Finder, fixed the way you always wanted. Best Mac File Manager gives your Mac the working habits of Windows File Explorer — tabs, an editable path bar, proper cut and paste, and a dual pane for moving files fast. Browse, copy, move, rename and organize everything without the friction, with settings for sorting, hidden files and views that stay yours.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": "apps/best-mac-file-manager.html",
+ "sections": [
+  "What this app does",
+  "Release and compatibility",
+  "Pricing and membership",
+  "Privacy and support"
+ ],
+ "screens": [
+  "../img/icon-best-mac-file-manager.png"
+ ],
+ "storePage": "store/app.html?app=best-mac-file-manager"
+}

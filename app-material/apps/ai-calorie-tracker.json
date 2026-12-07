@@ -1,0 +1,27 @@
+{
+ "slug": "ai-calorie-tracker",
+ "name": "AI Calorie Tracker",
+ "category": "app",
+ "status": "In Build",
+ "version": null,
+ "platforms": [
+  "Android"
+ ],
+ "companion": false,
+ "companionFor": null,
+ "icon": null,
+ "frontEnd": {
+  "type": "preview page in this repository",
+  "url": "front-ends/preview-ai-calorie-tracker.html"
+ },
+ "card": {
+  "description": "Stop guessing what a meal cost your day. AI Calorie Tracker counts food two ways: it imports your orders from the major food-ordering companies, and it reads a photo of your plate, measuring the portion from the picture itself. Every meal becomes an item type, a portion estimate and a calorie estimate you can actually plan around.",
+  "categoryLabel": "app",
+  "rating": null,
+  "priceLabel": null
+ },
+ "detailPage": null,
+ "sections": [],
+ "screens": [],
+ "storePage": "store/app.html?app=ai-calorie-tracker"
+}
