@@ -60,7 +60,7 @@ footer a{color:var(--lime)}
 var APPS = (window.CD_STORE_APPS || []).slice();
 var PLAT_LABELS = {android:"Android", ios:"iOS", web:"Web", desktop:"Desktop", windows:"Windows", linux:"Linux", macos:"Mac"};
 function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
-function available(a){ return a.status === "Builds and stable" || a.status === "Live"; }
+function available(a){ return a.status === "Production"; }
 function priceLine(a){
   if (a.price !== null && a.price !== undefined && a.price !== "") {
     return { main: "$" + a.price, sub: a.price_model ? esc(a.price_model) : "" };

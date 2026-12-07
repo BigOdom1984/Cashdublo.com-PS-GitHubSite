@@ -83,15 +83,7 @@ footer a{color:var(--lime)}
 <p class="muted" data-cd-i18n="store.k020">Addressed to cash.dublo@gmail.com, the public CashDublo address — the same address the footer carries.</p>
 </form>
 </section>
-<section id="about-this-store"><h2 data-cd-i18n="store.k021" data-cd-anchor="s1" data-cd-anchor-mode="after">About this store — the platform behind the shelves</h2>
-<p data-cd-i18n="store.k022">A platform for developers to present their apps, distribute approved builds, manage customer purchases and subscriptions, handle licensing, and deliver updates through one coordinated service. The shelves above are that platform's catalogue, live on the web.</p>
-<div class="info-grid">
-<article class="info-card"><h3 data-cd-i18n="store.k023">App catalogue</h3><p data-cd-i18n="store.k024">Product pages, app metadata, platform compatibility, release channels and approved downloads.</p></article>
-<article class="info-card"><h3 data-cd-i18n="store.k025">Commerce and licensing</h3><p data-cd-i18n="store.k026">One-time purchases, subscriptions, receipts, refunds, entitlements and license status.</p></article>
-<article class="info-card"><h3 data-cd-i18n="store.k027">Distribution and updates</h3><p data-cd-i18n="store.k028">Version manifests, package integrity checks, staged releases, device enrollment and update delivery.</p></article>
-</div>
-<p><span class="tag" data-cd-i18n="store.k029">Development and availability status: to be confirmed</span></p>
-</section>
+
 <section><h2 data-cd-i18n="store.k030">Product-specific pricing</h2><p data-cd-i18n="store.k031">The App Store is the catalogue, checkout, licensing and delivery layer. It does not impose a separate platform membership just to browse or purchase an app. Each product owns its own price and customer entitlement: app memberships belong to apps; engine and studio licences belong to their development platforms; published games and web apps own their own purchase or access terms.</p><p class="muted"><span data-cd-i18n="store.k032">See the </span><a href="memberships.html#platform-pricing" data-cd-i18n="store.k033">CashDublo commercial architecture and pricing guide</a><span data-cd-i18n="store.k034"> for product ownership, proposed prices and items whose prices have not yet been set.</span></p></section>
 <section><h2 data-cd-i18n="store.k035">Security and customer protections</h2><p data-cd-i18n="store.k036">Signing operations are handled only through the designated protected service. This public page intentionally contains no private signing material or operational key details. Customer access is controlled by documented entitlements, notices, grace periods and appeal procedures. Local customer data must not be destroyed or held hostage when a hosted entitlement is suspended.</p><p data-cd-i18n="store.k037">Lawful criticism, negative reviews and complaints are not grounds for suspension or fees. Enforcement is limited to genuine material breaches such as fraud, security abuse or unlawful use, under clear published terms.</p></section>
 <section><h2 data-cd-i18n="store.k038">Availability</h2><p data-cd-i18n="store.k039">This page is the storefront; purchases complete through the CashDublo server shelf. Do not treat a listing as purchasable until the platform, payment processing, licensing, support terms and release status have been verified for it.</p>
@@ -108,7 +100,7 @@ var CAT_LABELS = {app:"Apps", game:"Games", tool:"Tools", course:"Courses"};
 var PLAT_LABELS = {android:"Android", ios:"iOS", web:"Web", desktop:"Desktop", windows:"Windows", linux:"Linux", macos:"Mac"};
 var state = { q:"", cat:"all", plat:"all" };
 function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
-function available(a){ return a.status === "Builds and stable" || a.status === "Live"; }
+function available(a){ return a.status === "Production"; }
 function priceLine(a){
   if (a.price !== null && a.price !== undefined && a.price !== "") {
     return { main: "$" + a.price, sub: a.price_model ? esc(a.price_model) : "" };

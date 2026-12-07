@@ -21,7 +21,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "ace-of-the-sky",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.7.0",
   "webStore": "cashdublo-app-store.html",
@@ -45,7 +45,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "ai-calorie-tracker",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "health"
   ],
@@ -73,7 +73,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "ai-cash-portfolio",
-  "status": "Beta, big change in progress",
+  "status": "Beta",
   "subcategories": [
    "finance"
   ],
@@ -101,7 +101,7 @@ window.CD_APPS = {
    "iOS"
   ],
   "slug": "ai-credit-dashboard",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "finance"
   ],
@@ -127,7 +127,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "ai-dj-model",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "music"
   ],
@@ -153,7 +153,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "ai-lawyer",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "business"
   ],
@@ -179,7 +179,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "ai-teacher",
-  "status": "Builds and stable",
+  "status": "Production",
   "subcategories": [
    "educational"
   ],
@@ -207,7 +207,7 @@ window.CD_APPS = {
    "Mac"
   ],
   "slug": "ai2aisync",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [
    "records"
   ],
@@ -237,7 +237,7 @@ window.CD_APPS = {
    "Linux"
   ],
   "slug": "airplay-cast",
-  "status": "Proposed",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.0.0",
   "webStore": "cashdublo-app-store.html",
@@ -261,7 +261,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "all-app-manual",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.0.0",
   "webStore": "cashdublo-app-store.html",
@@ -281,7 +281,7 @@ window.CD_APPS = {
   "name": "Animation",
   "platforms": [],
   "slug": "animation",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -301,7 +301,7 @@ window.CD_APPS = {
   "name": "App news, laws, and rules \u2014 the archive",
   "platforms": [],
   "slug": "app-news-laws-rules-archives",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -325,7 +325,7 @@ window.CD_APPS = {
    "Mac"
   ],
   "slug": "app-translator",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "utility"
   ],
@@ -351,7 +351,7 @@ window.CD_APPS = {
    "Mac"
   ],
   "slug": "apple-dextop",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.0",
   "webStore": "apps/apple-dextop.html",
@@ -376,7 +376,7 @@ window.CD_APPS = {
    "Windows"
   ],
   "slug": "apple2player",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "music"
   ],
@@ -402,7 +402,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "application-cli-files-doc",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "reference"
   ],
@@ -424,7 +424,7 @@ window.CD_APPS = {
   "name": "Arduino for the ESP32",
   "platforms": [],
   "slug": "arduino-for-the-esp32",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "hardware"
   ],
@@ -446,7 +446,7 @@ window.CD_APPS = {
   "name": "Baller Wars",
   "platforms": [],
   "slug": "baller-wars",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.0",
   "webStore": "cashdublo-app-store.html",
@@ -470,7 +470,7 @@ window.CD_APPS = {
    "Mac"
   ],
   "slug": "best-mac-file-manager",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "utility"
   ],
@@ -492,7 +492,7 @@ window.CD_APPS = {
   "name": "Block Boss '96",
   "platforms": [],
   "slug": "block-boss-96",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.1",
   "webStore": "cashdublo-app-store.html",
@@ -516,7 +516,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "build-manager",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "builder",
    "dashboard"
@@ -543,7 +543,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "build-scripts-enhanced",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "builder"
   ],
@@ -565,7 +565,7 @@ window.CD_APPS = {
   "name": "buildscript",
   "platforms": [],
   "slug": "buildscript",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [
    "builder"
   ],
@@ -587,7 +587,7 @@ window.CD_APPS = {
   "name": "Business Model",
   "platforms": [],
   "slug": "business-model",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -611,7 +611,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "cash-grants",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "finance",
    "business"
@@ -640,7 +640,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "cash-portfolio",
-  "status": "Beta, big change in progress",
+  "status": "Beta",
   "subcategories": [
    "finance"
   ],
@@ -664,7 +664,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "cashdublo-app-course",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.0",
   "webStore": "cashdublo-app-store.html",
@@ -690,7 +690,7 @@ window.CD_APPS = {
    "iOS"
   ],
   "slug": "cashdublo-app-store",
-  "status": "Builds and stable",
+  "status": "Production",
   "subcategories": [],
   "version": "0.2.0",
   "webStore": "cashdublo-app-store.html",
@@ -716,7 +716,7 @@ window.CD_APPS = {
    "Windows"
   ],
   "slug": "cashdublo-coder",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.0.0",
   "webStore": "apps/cashdublo-coder.html",
@@ -740,7 +740,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "cashdublo-coin",
-  "status": "In design",
+  "status": "In Build",
   "subcategories": [
    "finance"
   ],
@@ -762,7 +762,7 @@ window.CD_APPS = {
   "name": "CashDublo Legal Toolkit",
   "platforms": [],
   "slug": "cashdublo-com-legal-toolkit",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -806,7 +806,7 @@ window.CD_APPS = {
   "name": "Fixes",
   "platforms": [],
   "slug": "cashdublo-com-setup-fixes",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -826,7 +826,7 @@ window.CD_APPS = {
   "name": "CashDublo Game Engine",
   "platforms": [],
   "slug": "cashdublo-game-engine",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [
    "engine"
   ],
@@ -852,7 +852,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "cashdublo-internet-ai",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -876,7 +876,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "cashdublo-offline-ai",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.0.0",
   "webStore": "cashdublo-app-store.html",
@@ -896,7 +896,7 @@ window.CD_APPS = {
   "name": "CashDublo Server Companion",
   "platforms": [],
   "slug": "cashdublo-server-companion",
-  "status": "Spec stage",
+  "status": "In Build",
   "subcategories": [
    "utility"
   ],
@@ -920,7 +920,7 @@ window.CD_APPS = {
    "desktop"
   ],
   "slug": "cashdublo-star-runner",
-  "status": "In design",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.0",
   "webStore": "cashdublo-app-store.html",
@@ -942,7 +942,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "cashdublo-tech",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.0",
   "webStore": "cashdublo-app-store.html",
@@ -962,7 +962,7 @@ window.CD_APPS = {
   "name": "CashDublo Trashcan \u2014 the recoverable trashcan",
   "platforms": [],
   "slug": "cashdublo-trashcan",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -986,7 +986,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "cashdublo-updates",
-  "status": "Live",
+  "status": "Production",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -1006,7 +1006,7 @@ window.CD_APPS = {
   "name": "CashDublo Website Companion",
   "platforms": [],
   "slug": "cashdublo-website-companion",
-  "status": "Spec stage",
+  "status": "In Build",
   "subcategories": [
    "business"
   ],
@@ -1034,7 +1034,7 @@ window.CD_APPS = {
    "Windows"
   ],
   "slug": "change-app-icons",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "utility"
   ],
@@ -1062,7 +1062,7 @@ window.CD_APPS = {
    "iOS"
   ],
   "slug": "chat-log-recorder",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "utility"
   ],
@@ -1088,7 +1088,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "chatgpt-ai-cash-portfolio",
-  "status": "In design",
+  "status": "In Build",
   "subcategories": [
    "finance"
   ],
@@ -1114,7 +1114,7 @@ window.CD_APPS = {
    "Linux"
   ],
   "slug": "cmd-services",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [
    "utility"
   ],
@@ -1140,7 +1140,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "connection-fixer",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.0",
   "webStore": "cashdublo-app-store.html",
@@ -1165,7 +1165,7 @@ window.CD_APPS = {
    "iOS"
   ],
   "slug": "contracts",
-  "status": "Builds and stable",
+  "status": "Production",
   "subcategories": [
    "business"
   ],
@@ -1191,7 +1191,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "course-companion",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "educational"
   ],
@@ -1217,7 +1217,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "crash-catcher",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "testing"
   ],
@@ -1243,7 +1243,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "crescent-keyboard",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.0.1",
   "webStore": "cashdublo-app-store.html",
@@ -1263,7 +1263,7 @@ window.CD_APPS = {
   "name": "Daily Reports",
   "platforms": [],
   "slug": "daily-reports",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -1287,7 +1287,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "darkweb-surfer",
-  "status": "Spec stage",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.0",
   "webStore": "cashdublo-app-store.html",
@@ -1311,7 +1311,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "data-rebellion",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "apps/data-rebellion.html",
@@ -1336,7 +1336,7 @@ window.CD_APPS = {
    "iOS"
   ],
   "slug": "dear-idea",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.3.0",
   "webStore": "apps/dear-idea.html",
@@ -1362,7 +1362,7 @@ window.CD_APPS = {
    "Windows"
   ],
   "slug": "dear-idea-desktop",
-  "status": "Builds and stable",
+  "status": "Production",
   "subcategories": [],
   "version": "0.0.0",
   "webStore": "apps/dear-idea-desktop.html",
@@ -1382,7 +1382,7 @@ window.CD_APPS = {
   "name": "\u26a0\ufe0f LEGAL CLEARANCE: NOT SCANNED \u2014 the clearance gate (patent scan, copyright/open-source scan, name/look scan) has not been run for this app. No production release until the gate clears or the President rules otherwise.",
   "platforms": [],
   "slug": "device-compatibility-module",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -1413,7 +1413,7 @@ window.CD_APPS = {
    "Linux"
   ],
   "slug": "everyday-extraordinary",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.1",
   "webStore": "cashdublo-app-store.html",
@@ -1437,7 +1437,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "fix-my-feed",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "social"
   ],
@@ -1463,7 +1463,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "food-ai-model",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "health"
   ],
@@ -1485,7 +1485,7 @@ window.CD_APPS = {
   "name": "Free AI research \u2014 what fits the CashDublo business",
   "platforms": [],
   "slug": "free-ai-research",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -1509,7 +1509,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "galaxy-repeat",
-  "status": "Builds and stable",
+  "status": "Production",
   "subcategories": [
    "creative"
   ],
@@ -1536,7 +1536,7 @@ window.CD_APPS = {
    "iOS"
   ],
   "slug": "gallery-auto-sorter",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "utility"
   ],
@@ -1558,7 +1558,7 @@ window.CD_APPS = {
   "name": "House templates",
   "platforms": [],
   "slug": "github",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [
    "templates"
   ],
@@ -1584,7 +1584,7 @@ window.CD_APPS = {
    "Mac"
   ],
   "slug": "github-hq",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "dashboard"
   ],
@@ -1612,7 +1612,7 @@ window.CD_APPS = {
    "iOS"
   ],
   "slug": "global-errors",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [
    "records"
   ],
@@ -1639,7 +1639,7 @@ window.CD_APPS = {
    "iOS"
   ],
   "slug": "go",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "travel"
   ],
@@ -1665,7 +1665,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "god-mode-training-course",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -1690,7 +1690,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "hacked",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "educational"
   ],
@@ -1714,7 +1714,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "hacked-web-app",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "educational"
   ],
@@ -1740,7 +1740,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "hair-studio-3d",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "creative"
   ],
@@ -1762,7 +1762,7 @@ window.CD_APPS = {
   "name": "Hardware Apps",
   "platforms": [],
   "slug": "hardware-apps",
-  "status": "In design",
+  "status": "In Build",
   "subcategories": [
    "design",
    "hardware"
@@ -1790,7 +1790,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "hit-record",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "music",
    "educational"
@@ -1813,7 +1813,7 @@ window.CD_APPS = {
   "name": "How It Was Made \u2014 the overall repo",
   "platforms": [],
   "slug": "how-it-was-made",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -1837,7 +1837,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "how-to-harvest",
-  "status": "In design",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.0.0",
   "webStore": "cashdublo-app-store.html",
@@ -1857,7 +1857,7 @@ window.CD_APPS = {
   "name": "Icon Save",
   "platforms": [],
   "slug": "icon-save",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -1881,7 +1881,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "ig-watch",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "social"
   ],
@@ -1907,7 +1907,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "indy-travel",
-  "status": "Builds and stable",
+  "status": "Production",
   "subcategories": [
    "travel"
   ],
@@ -1929,7 +1929,7 @@ window.CD_APPS = {
   "name": "IP Protection",
   "platforms": [],
   "slug": "ip-protection",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -1953,7 +1953,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "jobping",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "business"
   ],
@@ -1980,7 +1980,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "kali-linux",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -2004,7 +2004,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "launcher-home-ui-app",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.1",
   "webStore": "cashdublo-app-store.html",
@@ -2026,7 +2026,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "legal-kit",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [
    "business"
   ],
@@ -2053,7 +2053,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "marvin",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.3.0",
   "webStore": "apps/marvin.html",
@@ -2078,7 +2078,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "marvin-web",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.3.0",
   "webStore": "cashdublo-app-store.html",
@@ -2098,7 +2098,7 @@ window.CD_APPS = {
   "name": "Memoirs",
   "platforms": [],
   "slug": "memoirs",
-  "status": "Spec stage",
+  "status": "In Build",
   "subcategories": [
    "creative"
   ],
@@ -2124,7 +2124,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "military-ai",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.0",
   "webStore": "cashdublo-app-store.html",
@@ -2148,7 +2148,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "mixology",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.4.0",
   "webStore": "apps/mixology.html",
@@ -2172,7 +2172,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "mobile-dev-kits",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "reference"
   ],
@@ -2198,7 +2198,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "mobile-test-generation",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "educational"
   ],
@@ -2220,7 +2220,7 @@ window.CD_APPS = {
   "name": "CashDublo Reusable Development Foundation",
   "platforms": [],
   "slug": "my-modules",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [
    "library"
   ],
@@ -2247,7 +2247,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "name-that-flag",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.2.0",
   "webStore": "cashdublo-app-store.html",
@@ -2271,7 +2271,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "offline-password-vault",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "security"
   ],
@@ -2295,7 +2295,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "online-course",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -2315,7 +2315,7 @@ window.CD_APPS = {
   "name": "Onyx",
   "platforms": [],
   "slug": "onyx",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -2339,7 +2339,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "onyx-app",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.0",
   "webStore": "cashdublo-app-store.html",
@@ -2363,7 +2363,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "operation-ai-phase-one",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "testing"
   ],
@@ -2389,7 +2389,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "patent-it",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "educational",
    "business"
@@ -2412,7 +2412,7 @@ window.CD_APPS = {
   "name": "Patent Research",
   "platforms": [],
   "slug": "patent-research",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -2432,7 +2432,7 @@ window.CD_APPS = {
   "name": "Pcb Design",
   "platforms": [],
   "slug": "pcb-design",
-  "status": "In design",
+  "status": "In Build",
   "subcategories": [
    "design",
    "hardware"
@@ -2461,7 +2461,7 @@ window.CD_APPS = {
    "iOS"
   ],
   "slug": "phone-hub",
-  "status": "Spec stage",
+  "status": "In Build",
   "subcategories": [
    "utility"
   ],
@@ -2487,7 +2487,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "pictureglobe",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.1",
   "webStore": "apps/pictureglobe.html",
@@ -2512,7 +2512,7 @@ window.CD_APPS = {
    "iOS"
   ],
   "slug": "player",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "music"
   ],
@@ -2538,7 +2538,7 @@ window.CD_APPS = {
    "iOS"
   ],
   "slug": "podedpro",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.2.0",
   "webStore": "apps/podedpro.html",
@@ -2560,7 +2560,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "production-course",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -2590,7 +2590,7 @@ window.CD_APPS = {
    "Linux"
   ],
   "slug": "production-server-emulator",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "testing"
   ],
@@ -2616,7 +2616,7 @@ window.CD_APPS = {
    "Mac"
   ],
   "slug": "rebuild-all",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "utility"
   ],
@@ -2638,7 +2638,7 @@ window.CD_APPS = {
   "name": "Repo registry",
   "platforms": [],
   "slug": "repo-registry",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [
    "records"
   ],
@@ -2660,7 +2660,7 @@ window.CD_APPS = {
   "name": "Repo Undo Backup Log",
   "platforms": [],
   "slug": "repo-undo-backup-log",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [
    "records"
   ],
@@ -2687,7 +2687,7 @@ window.CD_APPS = {
    "iOS"
   ],
   "slug": "say",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "educational"
   ],
@@ -2713,7 +2713,7 @@ window.CD_APPS = {
    "Mac"
   ],
   "slug": "script-installer",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "utility"
   ],
@@ -2741,7 +2741,7 @@ window.CD_APPS = {
    "Mac"
   ],
   "slug": "secure-terminal",
-  "status": "In design",
+  "status": "In Build",
   "subcategories": [
    "security"
   ],
@@ -2763,7 +2763,7 @@ window.CD_APPS = {
   "name": "Current-Production-Server",
   "platforms": [],
   "slug": "server",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.0",
   "webStore": "cashdublo-app-store.html",
@@ -2785,7 +2785,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "showcase",
-  "status": "Live",
+  "status": "Production",
   "subcategories": [],
   "version": "0.0.0",
   "webStore": "cashdublo-app-store.html",
@@ -2805,7 +2805,7 @@ window.CD_APPS = {
   "name": "CashDublo app ads",
   "platforms": [],
   "slug": "social-media",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -2829,7 +2829,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "split-screen",
-  "status": "Proposed",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.0.0",
   "webStore": "apps/split-screen.html",
@@ -2853,7 +2853,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "storyline-engine",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "engine"
   ],
@@ -2877,7 +2877,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "storyline-engine-web-studio",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -2903,7 +2903,7 @@ window.CD_APPS = {
    "iOS"
   ],
   "slug": "storyline-player",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.3.0",
   "webStore": "cashdublo-app-store.html",
@@ -2927,7 +2927,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "storyline-studio-games",
-  "status": "Still being built",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -2955,7 +2955,7 @@ window.CD_APPS = {
    "Linux"
   ],
   "slug": "storyline-studios",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "creative"
   ],
@@ -2981,7 +2981,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "teaching-games",
-  "status": "In design",
+  "status": "In Build",
   "subcategories": [
    "educational"
   ],
@@ -3007,7 +3007,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "testra-accuracy",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "educational"
   ],
@@ -3033,7 +3033,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "theme-studio",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "design"
   ],
@@ -3059,7 +3059,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "time-clock",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.1",
   "webStore": "cashdublo-app-store.html",
@@ -3083,7 +3083,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "train-ai-models-app",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "dashboard"
   ],
@@ -3105,7 +3105,7 @@ window.CD_APPS = {
   "name": "train-ai-models-data",
   "platforms": [],
   "slug": "train-ai-models-data",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.0.0",
   "webStore": "cashdublo-app-store.html",
@@ -3129,7 +3129,7 @@ window.CD_APPS = {
    "Mac"
   ],
   "slug": "translator",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "utility"
   ],
@@ -3157,7 +3157,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "travel-journal",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "travel"
   ],
@@ -3179,7 +3179,7 @@ window.CD_APPS = {
   "name": "Travel Journal Visa Info",
   "platforms": [],
   "slug": "travel-journal-visa-info",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.0",
   "webStore": "cashdublo-app-store.html",
@@ -3205,7 +3205,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "travel-journal-web",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "travel"
   ],
@@ -3232,7 +3232,7 @@ window.CD_APPS = {
    "iOS"
   ],
   "slug": "tts-widget",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.5.0",
   "webStore": "apps/tts-widget.html",
@@ -3258,7 +3258,7 @@ window.CD_APPS = {
    "iOS"
   ],
   "slug": "undisputed",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.1",
   "webStore": "cashdublo-app-store.html",
@@ -3284,7 +3284,7 @@ window.CD_APPS = {
    "Linux"
   ],
   "slug": "usb-file-transfer",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -3308,7 +3308,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "visually-impaired-ai",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.0",
   "webStore": "cashdublo-app-store.html",
@@ -3332,7 +3332,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "voice-model",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.1.0",
   "webStore": "apps/voice-model.html",
@@ -3356,7 +3356,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "voice-recorder",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.0.0",
   "webStore": "cashdublo-app-store.html",
@@ -3380,7 +3380,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "we-got-tickets",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "social"
   ],
@@ -3404,7 +3404,7 @@ window.CD_APPS = {
    "web"
   ],
   "slug": "websites-and-dedicated-hosting",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "business"
   ],
@@ -3430,7 +3430,7 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "wifi-tether",
-  "status": "Builds and stable",
+  "status": "Production",
   "subcategories": [],
   "version": "0.7.0",
   "webStore": "apps/wifi-tether.html",
@@ -3450,7 +3450,7 @@ window.CD_APPS = {
   "name": "Work Log",
   "platforms": [],
   "slug": "work-log",
-  "status": "Standing record",
+  "status": "In Build",
   "subcategories": [],
   "version": null,
   "webStore": "cashdublo-app-store.html",
@@ -3474,7 +3474,7 @@ window.CD_APPS = {
    "Mac"
   ],
   "slug": "xnot-apk-signer",
-  "status": "In build",
+  "status": "In Build",
   "subcategories": [
    "signing",
    "builder"
@@ -3483,4 +3483,4 @@ window.CD_APPS = {
   "webStore": "cashdublo-app-store.html",
   "webVersion": false
  }
-};
+}
