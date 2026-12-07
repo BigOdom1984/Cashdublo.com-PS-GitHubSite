@@ -4,6 +4,7 @@
  * small and a little less tall across the board. This file loads after
  * the older header styles and settles the bar; the acceptance target is
  * Chrome on an Android phone at 360–390px wide. */
+:root{--accent:#7BAFD4}
 .cd-site-header{display:flex!important;grid-template-columns:none!important;align-items:center!important;justify-content:flex-start!important;gap:10px!important;height:auto!important;min-height:58px!important;padding:8px clamp(10px,3vw,42px)!important;flex-wrap:nowrap!important}
 .cd-site-brand{position:relative!important;grid-column:auto!important;justify-self:auto!important;text-align:left!important;flex:0 1 auto!important;font-size:1.52rem!important;letter-spacing:-.04em!important;line-height:1.05;min-width:0}
 .cd-site-brand .cd-brand-llc{color:#fffdf8;font-weight:700;font-size:.62em;letter-spacing:.02em;margin-left:.28em;white-space:nowrap}

@@ -5,5 +5,6 @@
   "paper",
   "sunlight"
  ],
- "note": "Prepared options only. Nothing on the live site reads these files yet; switching is the Founder's decision."
+ "note": "Carolina Blue is the site's default layout — the Founder's decision, 2026-12-07. The other layouts stay here as options.",
+ "default": "carolina-blue"
 }
