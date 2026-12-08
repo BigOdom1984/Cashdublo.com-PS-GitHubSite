@@ -190,6 +190,14 @@
       nameLink.href = relPrefix() + course.url;
       nameLink.className = "cd-course-name";
       nameLink.style.cssText = "color:inherit;text-decoration:none";
+      /* The name text moves into the link; the title's i18n key moves
+         with it, so the language applier (which sets textContent on
+         [data-cd-i18n] elements) writes into the link instead of
+         wiping it out of the title. */
+      if (title.hasAttribute("data-cd-i18n")) {
+        nameLink.setAttribute("data-cd-i18n", title.getAttribute("data-cd-i18n"));
+        title.removeAttribute("data-cd-i18n");
+      }
       title.parentNode.insertBefore(head, title);
       head.appendChild(rail);
       head.appendChild(title);
