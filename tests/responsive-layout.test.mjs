@@ -46,5 +46,7 @@ assert.equal(JSON.parse(readFileSync("vercel.json", "utf8")).trailingSlash, fals
 assert.match(readFileSync("netlify.toml", "utf8"), /publish = "\."/);
 assert.match(readFileSync("wrangler.toml", "utf8"), /pages_build_output_dir = "\."/);
 assert.match(readFileSync("_headers", "utf8"), /X-Content-Type-Options: nosniff/);
+assert.match(readFileSync("_headers", "utf8"), /Strict-Transport-Security: max-age=31536000/);
+assert.ok(JSON.parse(readFileSync("vercel.json", "utf8")).headers[0].headers.some(header => header.key === "Strict-Transport-Security" && header.value === "max-age=31536000"));
 assert.match(readFileSync("HOSTING.md", "utf8"), /GitHub Pages.*Cloudflare Pages.*Vercel.*Netlify/s);
 console.log("PASS: NAVIGATION-STANDARD v2 integration, preserved unique routes, responsive breakpoints, keyboard/pointer behavior, and four static hosting configurations.");
