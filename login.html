@@ -102,13 +102,17 @@ a{color:#245d50;font-weight:750}.small{font-size:.8rem;color:var(--muted)}
    setEnabled(true);say("Sign-in is available. Choose a provider or use your email and password.");
    const {data:{session}}=await client.auth.getSession();
    if(session)showSession(session);
-   client.auth.onAuthStateChange((_event,session)=>{if(session)showSession(session);});
+   client.auth.onAuthStateChange((_event,session)=>{if(session)showSession(session);else showSignedOut();});
   }catch(error){setEnabled(false);say("Could not reach CashDublo sign-in configuration. Please try again later.");}
  }
  function showSession(session){
   document.getElementById("signed-in").hidden=false;
   document.getElementById("account-email").textContent="Signed in as "+(session.user.email||"your CashDublo account")+".";
   say("Your CashDublo account session is active in this browser.");
+ }
+ function showSignedOut(){
+  document.getElementById("signed-in").hidden=true;
+  document.getElementById("account-email").textContent="";
  }
  providerButtons.forEach(button=>button.addEventListener("click",async()=>{
   if(!client)return;
@@ -139,7 +143,7 @@ a{color:#245d50;font-weight:750}.small{font-size:.8rem;color:var(--muted)}
  });
  document.getElementById("sign-out").addEventListener("click",async()=>{
   if(!client)return;const {error}=await client.auth.signOut();
-  document.getElementById("signed-in").hidden=true;say(error?"Could not sign out: "+error.message:"You are signed out.");
+  if(error)say("Could not sign out: "+error.message);else{showSignedOut();say("You are signed out.");}
  });
  boot();
 })();
