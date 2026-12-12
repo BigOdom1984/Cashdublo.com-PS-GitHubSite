@@ -39,7 +39,8 @@ function ensureFooterLinks(){
 }
 function loadSharedDrawer(){
  const css=R("/assets/cashdublo-nav.css"),script=R("/assets/cashdublo-nav.js");
- if(!document.querySelector('link[data-cd-nav-css]')||[...document.querySelectorAll('link[rel="stylesheet"]')].find(l=>l.href.endsWith('/assets/cashdublo-nav.css'))){const link=document.createElement("link");link.rel="stylesheet";link.href=css;link.dataset.cdNavCss="1";document.head.appendChild(link);}
+ const navCssExists=[...document.querySelectorAll('link[rel="stylesheet"]')].some(l=>l.href.endsWith('/assets/cashdublo-nav.css'));
+ if(!navCssExists){const link=document.createElement("link");link.rel="stylesheet";link.href=css;link.dataset.cdNavCss="1";document.head.appendChild(link);}
  if(window.CashDubloNav){window.CashDubloNav.init();return;}
  const existing=document.querySelector('script[data-cd-nav-js]')||[...document.querySelectorAll('script[src]')].find(l=>l.src.endsWith('/assets/cashdublo-nav.js'));
  if(existing){existing.addEventListener("load",()=>window.CashDubloNav?.init(),{once:true});return;}
