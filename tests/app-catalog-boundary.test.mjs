@@ -5,22 +5,22 @@ import vm from "node:vm";
 
 const root = process.cwd();
 const html = readFileSync(path.join(root, "apps.html"), "utf8");
-const cards = [...html.matchAll(/<article\\b[\\s\\S]*?<\\/article>/gi)].map((m) => m[0]);
+const cards = [...html.matchAll(/<article\b[\s\S]*?<\/article>/gi)].map((m) => m[0]);
 assert.ok(cards.length > 0, "app catalogue must contain app cards");
 
-const ids = cards.map((card) => card.match(/\\bid="([^"]+)"/)?.[1]);
+const ids = cards.map((card) => card.match(/\bid="([^"]+)"/)?.[1]);
 assert.ok(ids.every(Boolean), "every app card must have a stable ID");
 assert.equal(new Set(ids).size, ids.length, "app card IDs must be unique");
 
 function localPath(value) {
-  const clean = decodeURIComponent(value.split(/[?#]/, 1)[0]).replace(/^\\.\\//, "");
-  const resolved = path.resolve(root, clean.replace(/^\\//, ""));
+  const clean = decodeURIComponent(value.split(/[?#]/, 1)[0]).replace(/^\.\//, "");
+  const resolved = path.resolve(root, clean.replace(/^\//, ""));
   assert.ok(resolved === root || resolved.startsWith(root + path.sep), "catalogue reference must stay inside the site: " + value);
   return resolved;
 }
 
 for (const [index, card] of cards.entries()) {
-  for (const match of card.matchAll(/\\b(?:href|src)="([^"]+)"/g)) {
+  for (const match of card.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
     const value = match[1];
     if (/^(?:https?:|mailto:|tel:|#|data:|javascript:)/i.test(value)) continue;
     assert.ok(existsSync(localPath(value)), "broken local app-card reference in " + ids[index] + ": " + value);
