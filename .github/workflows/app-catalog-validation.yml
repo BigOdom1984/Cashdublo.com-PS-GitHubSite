@@ -35,5 +35,7 @@ jobs:
           node-version: 20
       - name: Check generated app registry syntax
         run: node --check assets/apps-data.js
+      - name: Check app catalog test syntax
+        run: node --check tests/app-catalog-boundary.test.mjs
       - name: Test app catalog boundaries
         run: node tests/app-catalog-boundary.test.mjs
