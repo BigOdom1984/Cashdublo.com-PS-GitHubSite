@@ -42,7 +42,11 @@ for (const page of ["apps.html", "front-ends.html"]) {
   assert.match(html, /width:99px;height:99px/, page + " icons must be enlarged by about 30 percent");
   assert.match(html, /grid-column:2/, page + " app name/status must sit in the right column");
 }
-assert.equal(JSON.parse(readFileSync("vercel.json", "utf8")).trailingSlash, false);
+const vercel = JSON.parse(readFileSync("vercel.json", "utf8"));
+assert.equal(vercel.trailingSlash, false);
+assert.ok(vercel.headers.some(rule => rule.source === "/(.*)" && rule.headers.some(header => header.key === "Strict-Transport-Security" && header.value.includes("max-age=31536000"))));
+assert.match(readFileSync("_headers", "utf8"), /Strict-Transport-Security: max-age=31536000/);
+assert.match(readFileSync("index.html", "utf8"), /<section class="hero" id="about">/);
 assert.match(readFileSync("netlify.toml", "utf8"), /publish = "\."/);
 assert.match(readFileSync("wrangler.toml", "utf8"), /pages_build_output_dir = "\."/);
 assert.match(readFileSync("_headers", "utf8"), /X-Content-Type-Options: nosniff/);
