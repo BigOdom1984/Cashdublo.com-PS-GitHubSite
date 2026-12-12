@@ -1,0 +1,39 @@
+name: CashDublo app catalog validation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "apps.html"
+      - "app-material/**"
+      - "assets/apps-data.js"
+      - "front-ends/**"
+      - "apps/**"
+      - "tests/app-catalog-boundary.test.mjs"
+      - ".github/workflows/app-catalog-validation.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "apps.html"
+      - "app-material/**"
+      - "assets/apps-data.js"
+      - "front-ends/**"
+      - "apps/**"
+      - "tests/app-catalog-boundary.test.mjs"
+      - ".github/workflows/app-catalog-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  app-catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check generated app registry syntax
+        run: node --check assets/apps-data.js
+      - name: Test app catalog boundaries
+        run: node tests/app-catalog-boundary.test.mjs
