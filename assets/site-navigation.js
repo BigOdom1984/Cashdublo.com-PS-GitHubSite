@@ -33,8 +33,8 @@ function ensureFooterLinks(){
  privacy.href=R('/privacy.html');privacy.textContent='Privacy Policy';privacy.setAttribute('data-cd-i18n','privacyPolicy');
  const contact=group.querySelector('a[href^="mailto:"]')||footer.querySelector('a[href^="mailto:"]')||document.createElement('a');
  if(!contact.getAttribute('href'))contact.href='mailto:cash.dublo@gmail.com';contact.textContent='Contact Us';contact.setAttribute('data-cd-i18n','contactUs');
- const about=group.querySelector('a[href="/index.html#about"]')||footer.querySelector('a[href="/index.html#about"]')||document.createElement('a');
- about.href=R('/index.html#about');about.textContent='About Us';about.setAttribute('data-cd-i18n','aboutUs');
+ const about=group.querySelector('a[href="/about.html"]')||footer.querySelector('a[href="/about.html"]')||document.createElement('a');
+ about.href=R('/about.html');about.textContent='About Us';about.setAttribute('data-cd-i18n','aboutUs');
  group.replaceChildren(privacy,document.createTextNode(' — '),contact,document.createTextNode(' — '),about);
 }
 function loadSharedDrawer(){
@@ -56,7 +56,7 @@ function ensurePrimaryNav(){
   primary.className='cd-primary-nav';
   primary.dataset.cdPrimaryNav='1';
   primary.setAttribute('aria-label','Primary navigation');
-  primary.innerHTML='<a href="'+R('/index.html')+'" data-cd-i18n="featuredApps">Featured apps</a><a href="'+R('/apps.html')+'" data-cd-i18n="allApps">All apps</a><a href="'+R('/rss.html')+'" data-cd-i18n="rssFeeds">RSS Feeds</a><a href="'+R('/cashdublo-app-store.html')+'" data-cd-i18n="appStore">App Store</a>';
+  primary.innerHTML='<a href="'+R('/index.html#featured')+'" data-cd-i18n="featuredApps">Featured apps</a><a href="'+R('/apps.html')+'" data-cd-i18n="allApps">All apps</a><a href="'+R('/rss.html')+'" data-cd-i18n="rssFeeds">RSS Feeds</a><a href="'+R('/cashdublo-app-store.html')+'" data-cd-i18n="appStore">App Store</a>';
   header.insertAdjacentElement('afterend',primary);
  }
  let style=document.getElementById('cd-primary-nav-style');
@@ -75,7 +75,7 @@ function ensurePrimaryNav(){
  const hash=location.hash.toLowerCase();
  primary.querySelectorAll('a').forEach(a=>{
   const href=a.getAttribute('href');
-  const active=(href===R('/index.html#about')&&hash==='#about')||(href===R('/index.html#featured')&&hash==='#featured')||(href===R('/apps.html')&&current.endsWith('/apps.html'))||(href===R('/chatgpt/rss-receiver.html')&&current.endsWith('/chatgpt/rss-receiver.html'))||(href===R('/privacy.html')&&current.endsWith('/privacy.html'));
+  const active=(href===R('/index.html#featured')&&hash==='#featured')||(href===R('/apps.html')&&current.endsWith('/apps.html'))||(href===R('/chatgpt/rss-receiver.html')&&current.endsWith('/chatgpt/rss-receiver.html'))||(href===R('/privacy.html')&&current.endsWith('/privacy.html'));
   if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
  });
 }
