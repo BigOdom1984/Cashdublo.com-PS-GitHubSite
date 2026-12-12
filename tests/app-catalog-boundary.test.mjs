@@ -28,7 +28,7 @@ for (const [index, card] of cards.entries()) {
 }
 
 const registrySource = readFileSync(path.join(root, "assets/apps-data.js"), "utf8");
-const sandbox = {};
+const sandbox = { window: {} };
 vm.runInNewContext(registrySource, sandbox, { timeout: 1000 });
 const registry = sandbox.window?.CD_APPS;
 assert.ok(registry && typeof registry === "object", "generated app registry must load");
