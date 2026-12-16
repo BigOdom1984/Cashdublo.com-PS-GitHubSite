@@ -77,7 +77,7 @@ window.CD_APPS = {
   "subcategories": [
    "finance"
   ],
-  "version": "0.4.5",
+  "version": "0.4.6",
   "webStore": "apps/ai-cash-portfolio.html",
   "webVersion": true
  },
