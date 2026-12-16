@@ -3,9 +3,9 @@
  "name": null,
  "category": "app",
  "status": "In Build",
- "version": null,
+ "version": "0.5.0",
  "platforms": [
-  "android"
+  "Android"
  ],
  "companion": false,
  "companionFor": null,
