@@ -1221,7 +1221,7 @@ window.CD_APPS = {
   "subcategories": [
    "testing"
   ],
-  "version": "0.3.1",
+  "version": "0.4.8",
   "webStore": "apps/crash-catcher.html",
   "webVersion": false
  },
