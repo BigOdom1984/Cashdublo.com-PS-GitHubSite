@@ -1362,7 +1362,7 @@ window.CD_APPS = {
    "Windows"
   ],
   "slug": "dear-idea-desktop",
-  "status": "Production",
+  "status": "In Build",
   "subcategories": [],
   "version": "0.4.0",
   "webStore": "apps/dear-idea-desktop.html",
