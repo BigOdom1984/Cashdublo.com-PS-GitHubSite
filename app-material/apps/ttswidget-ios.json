@@ -2,8 +2,8 @@
  "slug": "ttswidget-ios",
  "name": null,
  "category": "app",
- "status": "In Build",
- "version": null,
+ "status": "Planned",
+ "version": "0.5.0",
  "platforms": [
   "ios"
  ],
