@@ -53,7 +53,7 @@ class SyncVersionsTests(unittest.TestCase):
             self.assertIn('"version": "0.4.4"', (base / "assets" / "apps-data.js").read_text(encoding="utf-8"))
             detail = (base / "apps" / "player.html").read_text(encoding="utf-8")
             self.assertIn("Version 0.4.4", detail)
-            self.assertIn("Displayed version:</strong> 0.4.4.", detail)
+            self.assertIn("Displayed version:</strong><span> 0.4.4.", detail)
             self.assertNotIn('data-cd-i18n="app.player.versionline__2"', detail)
             self.assertNotIn('data-cd-i18n="detail.k011"', detail)
             self.assertIn('version="0.4.4"', (base / "make_platform_pages.py").read_text(encoding="utf-8"))
