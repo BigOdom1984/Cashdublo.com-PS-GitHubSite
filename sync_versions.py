@@ -10,13 +10,12 @@ import json
 import re
 import sys
 from pathlib import Path
-from typing import Any
 
 
 def _replace_version_text(value: str, version: str) -> str:
-    updated = re.sub(r"\\b\\d+\\.\\d+\\.\\d+\\b", version, value)
+    updated = re.sub(r"\b\d+\.\d+\.\d+\b", version, value)
     if updated == value:
-        updated = re.sub(r"\\bNot tagged\\b", version, value, count=1, flags=re.IGNORECASE)
+        updated = re.sub(r"\bNot tagged\b", version, value, count=1, flags=re.IGNORECASE)
     return updated
 
 
@@ -38,7 +37,7 @@ def _sync_apps_html(base: Path, versions: dict[str, str], changed: list[str]) ->
         if not found:
             return block
         opening, body, closing = found.groups()
-        opening = re.sub(r'\\sdata-cd-i18n="app\\.' + re.escape(slug) + r'\\.versionline"', "", opening)
+        opening = re.sub(r'\sdata-cd-i18n="app\.' + re.escape(slug) + r'\.versionline"', "", opening)
         new_body = _replace_version_text(body, version)
         if new_body != body:
             changed.append(f"apps.html card {slug} -> {version}")
@@ -46,7 +45,7 @@ def _sync_apps_html(base: Path, versions: dict[str, str], changed: list[str]) ->
         return block[:found.start()] + opening + new_body + closing + block[found.end():]
 
     article_pattern = re.compile(
-        r'<article\\b(?P<attrs>[^>]*?)\\bid="(?P<slug>[a-z0-9-]+)"[^>]*>.*?</article>',
+        r'<article\b(?P<attrs>[^>]*?)\bid="(?P<slug>[a-z0-9-]+)"[^>]*>.*?</article>',
         re.S | re.I,
     )
     updated = article_pattern.sub(update_article, source)
@@ -60,7 +59,7 @@ def _sync_apps_data(base: Path, versions: dict[str, str], changed: list[str]) ->
     if not path.exists():
         return set()
     source = path.read_text(encoding="utf-8")
-    assignment = re.search(r"(window\\.CD_APPS\\s*=\\s*)(\\{.*\\})(\\s*)$", source, re.S)
+    assignment = re.search(r"(window\.CD_APPS\s*=\s*)(\{.*\})(\s*)$", source, re.S)
     if not assignment:
         raise ValueError("assets/apps-data.js does not contain a JSON window.CD_APPS object")
     data = json.loads(assignment.group(2))
@@ -90,7 +89,7 @@ def _sync_app_material(base: Path, versions: dict[str, str], changed: list[str])
         data = json.loads(path.read_text(encoding="utf-8"))
         if data.get("version") != version:
             data["version"] = version
-            path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\\n", encoding="utf-8")
+            path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
             changed.append(f"app-material/apps/{slug}.json -> {version}")
         matched.add(slug)
     return matched
@@ -108,14 +107,14 @@ def _sync_detail_pages(base: Path, versions: dict[str, str], changed: list[str])
 
         def update_version_span(match: re.Match[str]) -> str:
             opening, body, closing = match.groups()
-            opening = re.sub(r'\\sdata-cd-i18n="[^"]*versionline[^"]*"', "", opening)
+            opening = re.sub(r'\sdata-cd-i18n="[^"]*versionline[^"]*"', "", opening)
             return opening + _replace_version_text(body, version) + closing
 
-        hero_pattern = re.compile(r'(<span\\b[^>]*>)(Version\\s+[^<]+)(</span>)', re.I)
+        hero_pattern = re.compile(r'(<span\b[^>]*>)(Version\s+[^<]+)(</span>)', re.I)
         updated, hero_count = hero_pattern.subn(update_version_span, updated, count=1)
 
         detail_pattern = re.compile(
-            r'(<strong[^>]*>\\s*Displayed version:\\s*</strong>\\s*)(<span\\b[^>]*>)?([^<]+)(</span>)?',
+            r'(<strong[^>]*>\s*Displayed version:\s*</strong>\s*)(<span\b[^>]*>)?([^<]+)(</span>)?',
             re.I,
         )
 
@@ -124,7 +123,7 @@ def _sync_detail_pages(base: Path, versions: dict[str, str], changed: list[str])
             opening = opening or ""
             closing = closing or ""
             if opening:
-                opening = re.sub(r'\\sdata-cd-i18n="[^"]*"', "", opening)
+                opening = re.sub(r'\sdata-cd-i18n="[^"]*"', "", opening)
             return prefix + opening + _replace_version_text(body, version) + closing
 
         updated, detail_count = detail_pattern.subn(update_detail, updated, count=1)
@@ -144,7 +143,7 @@ def _sync_generator(base: Path, versions: dict[str, str], changed: list[str]) ->
     matched: set[str] = set()
     for slug, version in versions.items():
         pattern = re.compile(
-            r'(dict\\(slug="' + re.escape(slug) + r'", name="[^"]+",\\s*\\n?\\s*version=")[0-9]+\\.[0-9]+\\.[0-9]+(")'
+            r'(dict\(slug="' + re.escape(slug) + r'", name="[^"]+",\s*\n?\s*version=")[0-9]+\.[0-9]+\.[0-9]+(")'
         )
         updated, count = pattern.subn(lambda m: m.group(1) + version + m.group(2), source)
         if count:
@@ -161,8 +160,10 @@ def sync_versions(base_dir: str | Path) -> tuple[list[str], list[str]]:
     register_path = base / "versions.json"
     register = json.loads(register_path.read_text(encoding="utf-8"))
     versions = {key: value for key, value in register.items() if not key.startswith("_")}
-    invalid = {key: value for key, value in versions.items()
-               if not isinstance(value, str) or not re.fullmatch(r"\\d+\\.\\d+\\.\\d+(?:[-+][0-9A-Za-z.-]+)?", value)}
+    invalid = {
+        key: value for key, value in versions.items()
+        if not isinstance(value, str) or not re.fullmatch(r"\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?", value)
+    }
     if invalid:
         raise ValueError(f"Invalid semantic versions in versions.json: {invalid}")
 
