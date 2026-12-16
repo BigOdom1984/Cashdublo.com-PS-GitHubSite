@@ -1820,7 +1820,7 @@ window.CD_STORE_APPS = [
   "slug": "crash-catcher",
   "display_name": "Crash Catcher",
   "tagline": "an app that watches other apps as they start and catches the error when one will not run.",
-  "version": "0.1.0",
+  "version": "0.4.8",
   "status": "In Build",
   "description": "When an app will not run, catch the exact error instead of guessing. Crash Catcher pairs with your phone's own Wireless Debugging — no root, no computer — watches a chosen app start, streams its error output live, and reads the crash buffer. Each failure is saved as one local incident file on the phone, ready to diagnose and fix.",
   "platforms": [
@@ -1834,7 +1834,7 @@ window.CD_STORE_APPS = [
   "get_links": {
    "web_store": "store/app.html?app=crash-catcher"
   },
-  "whats_new": "Created platform-support.yml. Android is the declared Crash Catcher app target.",
+  "whats_new": "Updated the Android build to compile and target API 36 using the compatible AGP 8.11.1 / Gradle 8.13 / Kotlin 2.2.20 toolchain. Build and device verification remain pending.",
   "last_code_at": "2026-11-24T11:47:12Z",
   "price_model": null,
   "price": null,
