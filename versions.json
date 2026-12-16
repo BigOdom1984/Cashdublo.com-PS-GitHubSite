@@ -26,5 +26,7 @@
   "travel-journal-web": "0.3.1",
   "tts-widget": "0.5.0",
   "ttswidget": "0.5.0",
-  "ttswidget-ios": "0.5.0"
+  "ttswidget-ios": "0.5.0",
+  "say": "0.2.4",
+  "say-ios": "0.2.4"
 }
