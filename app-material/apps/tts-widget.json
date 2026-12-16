@@ -5,8 +5,7 @@
  "status": "In Build",
  "version": "0.5.0",
  "platforms": [
-  "Android",
-  "iOS"
+  "Android"
  ],
  "companion": false,
  "companionFor": null,

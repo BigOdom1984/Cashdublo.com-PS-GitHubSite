@@ -12,9 +12,14 @@ assert.equal(buttons.length, 4, "all four advertised providers must remain prese
 assert.equal(disabledButtons.length, 4, "providers must remain disabled until public auth configuration is loaded");
 
 assert.ok(html.includes("https://cashdublo.vercel.app/api/auth-config"), "customer login must use the public auth configuration endpoint");
-const authListener = html.slice(html.indexOf("onAuthStateChange"), html.indexOf("function showSession"));
+const authListenerStart = html.indexOf("client.auth.onAuthStateChange");
+assert.ok(authListenerStart >= 0, "the customer page must subscribe to auth-state changes");
+const authListenerEnd = html.indexOf("});", authListenerStart);
+const authListener = html.slice(authListenerStart, authListenerEnd >= 0 ? authListenerEnd : undefined);
 assert.ok(authListener.includes("else showSignedOut()"), "signed-out auth events must clear the customer session display");
-const signedOut = html.slice(html.indexOf("function showSignedOut"), html.indexOf("providerButtons.forEach"));
+const signedOutStart = html.indexOf("function showSignedOut");
+const signedOutEnd = html.indexOf("providerButtons.forEach", signedOutStart);
+const signedOut = html.slice(signedOutStart, signedOutEnd >= 0 ? signedOutEnd : undefined);
 assert.ok(signedOut.includes('getElementById("signed-in").hidden=true'), "signed-out UI must hide the active-session panel");
 const signOut = html.slice(html.indexOf('getElementById("sign-out")'));
 assert.ok(signOut.includes("if(error)") && signOut.includes("showSignedOut()"), "failed sign-out must not falsely clear the session UI");

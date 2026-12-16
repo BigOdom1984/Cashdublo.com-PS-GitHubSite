@@ -2,8 +2,8 @@
  "slug": "say-ios",
  "name": null,
  "category": "app",
- "status": "In Build",
- "version": null,
+ "status": "Planned",
+ "version": "0.2.4",
  "platforms": [
   "ios"
  ],

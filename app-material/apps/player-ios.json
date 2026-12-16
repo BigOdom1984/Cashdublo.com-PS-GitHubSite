@@ -3,7 +3,7 @@
  "name": null,
  "category": "app",
  "status": "In Build",
- "version": null,
+ "version": "0.4.4",
  "platforms": [
   "ios"
  ],

@@ -1,5 +1,5 @@
 {
-  "_about": "Collected app versions — the website's single source, written from the Version Register (train-ai-models-data/VERSION-REGISTER.md). Audits collect versions from each app's own files; this file is refreshed from the register, and sync_versions.py applies it to the site during every website change. Only collected versions stand here — a slug with no entry keeps the site's stated version until its audit collects the real one.",
+  "_about": "Selected product versions, projected from the central Version Register. Highest valid, explicitly assigned SemVer wins across approved sources; every value must retain provenance. Version alignment is not release or device-verification approval.",
   "podedpro": "0.5.0",
   "contracts": "0.4.0",
   "ai-teacher": "0.1.0",
@@ -9,5 +9,24 @@
   "galaxy-repeat": "0.4.0",
   "connection-fixer": "0.1.0",
   "gallery-auto-sorter": "0.1.0",
-  "production-emulator": "0.3.0"
+  "production-emulator": "0.3.0",
+  "mixology": "0.4.0",
+  "marvin": "0.4.0",
+  "marvin-web": "0.4.0",
+  "player": "0.4.4",
+  "player-ios": "0.4.4",
+  "cash-portfolio": "0.4.5",
+  "cash-portfolio-ios": "0.4.5",
+  "ai-cash-portfolio": "0.4.6",
+  "dear-idea": "0.4.0",
+  "dear-idea-ios": "0.4.0",
+  "dear-idea-desktop": "0.4.0",
+  "travel-journal": "0.3.1",
+  "travel-journal-ios": "0.3.1",
+  "travel-journal-web": "0.3.1",
+  "tts-widget": "0.5.0",
+  "ttswidget": "0.5.0",
+  "ttswidget-ios": "0.5.0",
+  "say": "0.2.4",
+  "say-ios": "0.2.4"
 }
