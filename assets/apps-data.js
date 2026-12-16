@@ -3228,8 +3228,7 @@ window.CD_APPS = {
   "langBuilds": [],
   "name": "TTS Widget",
   "platforms": [
-   "Android",
-   "iOS"
+   "Android"
   ],
   "slug": "tts-widget",
   "status": "In Build",
