@@ -2,8 +2,8 @@
  "slug": "dear-idea-desktop",
  "name": "Dear Idea for Mac and Windows",
  "category": "app",
- "status": "Production",
- "version": "0.0.0",
+ "status": "In Build",
+ "version": "0.4.0",
  "platforms": [
   "Mac",
   "Windows"
