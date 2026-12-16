@@ -1289,7 +1289,7 @@ window.CD_APPS = {
   "slug": "darkweb-surfer",
   "status": "In Build",
   "subcategories": [],
-  "version": "0.1.0",
+  "version": "0.1.1",
   "webStore": "cashdublo-app-store.html",
   "webVersion": false
  },
