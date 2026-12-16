@@ -298,7 +298,7 @@ window.CD_APPS = {
   },
   "group": "app-news-laws-rules-archives",
   "langBuilds": [],
-  "name": "App news, laws, and rules \u2014 the archive",
+  "name": "App news, laws, and rules — the archive",
   "platforms": [],
   "slug": "app-news-laws-rules-archives",
   "status": "In Build",
@@ -959,7 +959,7 @@ window.CD_APPS = {
   },
   "group": "cashdublo-trashcan",
   "langBuilds": [],
-  "name": "CashDublo Trashcan \u2014 the recoverable trashcan",
+  "name": "CashDublo Trashcan — the recoverable trashcan",
   "platforms": [],
   "slug": "cashdublo-trashcan",
   "status": "In Build",
@@ -1338,7 +1338,7 @@ window.CD_APPS = {
   "slug": "dear-idea",
   "status": "In Build",
   "subcategories": [],
-  "version": "0.3.0",
+  "version": "0.4.0",
   "webStore": "apps/dear-idea.html",
   "webVersion": false
  },
@@ -1364,7 +1364,7 @@ window.CD_APPS = {
   "slug": "dear-idea-desktop",
   "status": "Production",
   "subcategories": [],
-  "version": "0.0.0",
+  "version": "0.4.0",
   "webStore": "apps/dear-idea-desktop.html",
   "webVersion": false
  },
@@ -1379,7 +1379,7 @@ window.CD_APPS = {
   },
   "group": "device-compatibility-module",
   "langBuilds": [],
-  "name": "\u26a0\ufe0f LEGAL CLEARANCE: NOT SCANNED \u2014 the clearance gate (patent scan, copyright/open-source scan, name/look scan) has not been run for this app. No production release until the gate clears or the President rules otherwise.",
+  "name": "⚠️ LEGAL CLEARANCE: NOT SCANNED — the clearance gate (patent scan, copyright/open-source scan, name/look scan) has not been run for this app. No production release until the gate clears or the President rules otherwise.",
   "platforms": [],
   "slug": "device-compatibility-module",
   "status": "In Build",
@@ -1482,7 +1482,7 @@ window.CD_APPS = {
   },
   "group": "free-ai-research",
   "langBuilds": [],
-  "name": "Free AI research \u2014 what fits the CashDublo business",
+  "name": "Free AI research — what fits the CashDublo business",
   "platforms": [],
   "slug": "free-ai-research",
   "status": "In Build",
@@ -1810,7 +1810,7 @@ window.CD_APPS = {
   },
   "group": "how-it-was-made",
   "langBuilds": [],
-  "name": "How It Was Made \u2014 the overall repo",
+  "name": "How It Was Made — the overall repo",
   "platforms": [],
   "slug": "how-it-was-made",
   "status": "In Build",
@@ -2055,7 +2055,7 @@ window.CD_APPS = {
   "slug": "marvin",
   "status": "In Build",
   "subcategories": [],
-  "version": "0.3.0",
+  "version": "0.4.0",
   "webStore": "apps/marvin.html",
   "webVersion": true
  },
@@ -2080,7 +2080,7 @@ window.CD_APPS = {
   "slug": "marvin-web",
   "status": "In Build",
   "subcategories": [],
-  "version": "0.3.0",
+  "version": "0.4.0",
   "webStore": "cashdublo-app-store.html",
   "webVersion": true
  },
@@ -2872,7 +2872,7 @@ window.CD_APPS = {
   },
   "group": "storyline-engine-web-studio",
   "langBuilds": [],
-  "name": "Storyline Engine Studio \u2014 web interface",
+  "name": "Storyline Engine Studio — web interface",
   "platforms": [
    "web"
   ],
@@ -3161,7 +3161,7 @@ window.CD_APPS = {
   "subcategories": [
    "travel"
   ],
-  "version": "0.3.0",
+  "version": "0.3.1",
   "webStore": "apps/travel-journal.html",
   "webVersion": true
  },
@@ -3209,7 +3209,7 @@ window.CD_APPS = {
   "subcategories": [
    "travel"
   ],
-  "version": "0.3.0",
+  "version": "0.3.1",
   "webStore": "cashdublo-app-store.html",
   "webVersion": true
  },
