@@ -2533,7 +2533,7 @@ window.CD_APPS = {
   "slug": "poded-pro",
   "status": "In Development",
   "subcategories": ["audio", "accessories"],
-  "version": "0.5.9",
+  "version": "0.6.0",
   "webStore": "apps/podedpro.html",
   "webVersion": false
  },
