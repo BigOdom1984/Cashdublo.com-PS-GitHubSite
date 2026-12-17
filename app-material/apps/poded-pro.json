@@ -12,7 +12,7 @@
   "icon": "img/icon-podedpro.png",
   "frontEnd": null,
   "card": {
-    "description": "Native Android app that scans nearby BLE and classic Bluetooth devices, lets you select and pair supported earbuds through Android's secure system pairing prompt, monitors the battery/status data each accessory exposes, and checks Apple Support plus MacRumors and 9to5Mac for firmware-release reports. It can notify about public release reports and compare known versions; Android cannot install AirPods firmware or guarantee the instant a staged rollout reaches a specific device. Spatial-audio reporting is limited to Android's system spatializer, not Apple's Personalized Spatial Audio. Battery-health scores, measured charging current, and on-demand case beeping are not available.",
+    "description": "Native Android app that scans nearby BLE and classic Bluetooth devices, lets you select and pair supported earbuds through Android's secure system pairing prompt, monitors the battery/status data each accessory exposes, and checks Apple Support plus MacRumors and 9to5Mac for firmware-release reports. Notifications are filtered to the selected model family when known, and newer public versions update the comparison cache. Android cannot install AirPods firmware or guarantee the instant a staged rollout reaches a specific device. Spatial-audio reporting is limited to Android's system spatializer, not Apple's Personalized Spatial Audio. Battery-health scores, measured charging current, and on-demand case beeping are not available.",
     "categoryLabel": "app",
     "rating": null,
     "priceLabel": null
