@@ -104,7 +104,7 @@ window.CD_STORE_APPS = [
   "slug": "ai-cash-portfolio",
   "display_name": "AI Cash Portfolio",
   "tagline": "the portfolio app with its AI desk.",
-  "version": "0.4.1",
+  "version": "0.4.6",
   "status": "Beta",
   "description": "Your portfolio, with a desk that does the watching. AI Cash Portfolio brings stock prices, dividends and finance news together in one app for Android and iOS, with its AI assistant alongside your holdings. Everything runs through the CashDublo API on the app's own scoped token, so the app itself holds no API keys at all.",
   "platforms": [
@@ -119,7 +119,7 @@ window.CD_STORE_APPS = [
    "web_store": "store/app.html?app=ai-cash-portfolio"
   },
   "whats_new": "UPGRADE — the app is fitted to themes-module 0.6.1 (the house three-part form of the module's 0.0.6.1 stamp), a new capability: the module's record system, choice model,…",
-  "last_code_at": "2026-11-22T19:22:38Z",
+  "last_code_at": "2026-12-18T00:00:00Z",
   "price_model": null,
   "price": null,
   "trial_length": null,
