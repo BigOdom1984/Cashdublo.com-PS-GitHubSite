@@ -3,7 +3,7 @@
  "name": "TTS Widget",
  "category": "app",
  "status": "In Build",
- "version": "0.5.0",
+ "version": "0.5.1",
  "platforms": [
   "Android",
   "iOS"
@@ -16,7 +16,7 @@
   "url": "front-ends/preview-tts-widget.html"
  },
  "card": {
-  "description": null,
+  "description": "Type or paste text and your phone reads it aloud. Media controls keep spoken text out of notification and lock-screen content; secure credential storage is being hardened in the current source update.",
   "categoryLabel": null,
   "rating": null,
   "priceLabel": null

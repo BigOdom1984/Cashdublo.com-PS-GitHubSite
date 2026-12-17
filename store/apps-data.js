@@ -895,7 +895,7 @@ window.CD_STORE_APPS = [
   "slug": "cash-portfolio",
   "display_name": "Cash Portfolio",
   "tagline": "load your financial CSV statements to track stock value and news for all your stocks.",
-  "version": "0.4.2",
+  "version": "0.4.6",
   "status": "Beta",
   "description": "Load your statements, see your whole position. Cash Portfolio imports your financial CSV statements to track your holdings, stock values and news for all your stocks in one companion view. Its source also carries market-data settings, dividend information, price alerts and notifications, themes, offline handling and an AI chat — your portfolio, gathered instead of scattered.",
   "platforms": [
@@ -909,7 +909,7 @@ window.CD_STORE_APPS = [
   "get_links": {
    "web_store": "store/app.html?app=cash-portfolio"
   },
-  "whats_new": "UPGRADE (a new capability, under the house Impact Scale): fitted the app to themes-module 0.6.1 (the module's four-part 0.0.6.1 under the house three-part scheme).",
+  "whats_new": "Source-only 0.4.6 update: hardened protected credential storage and conflict-preserving legacy migration. Verification pending; not a released build.",
   "last_code_at": "2026-11-24T09:51:28Z",
   "price_model": null,
   "price": null,
@@ -3705,8 +3705,8 @@ window.CD_STORE_APPS = [
   "slug": "poded-pro",
   "display_name": "PodEdPro",
   "tagline": "an app that brings the AirPods experience to Android phones: earbud and case battery levels.",
-  "version": "0.5.0",
-  "status": "Production",
+  "version": "0.6.4",
+  "status": "In Development",
   "description": "Android gives AirPods no home — PodEdPro builds them one, honestly. It listens for the public Bluetooth signal and shows earbud and case battery, charging, in-ear, and lid state with no setup, and on phones that allow it opens the deep channel for exact battery and noise-control switching. It now works with other makers' earbuds too, and every number carries the tier of how it was known.",
   "platforms": [
    "android"
@@ -4735,7 +4735,7 @@ window.CD_STORE_APPS = [
   "slug": "ttswidget",
   "display_name": "TTS Widget",
   "tagline": "Paste text and have it read aloud, with music-style controls from the notification.",
-  "version": "0.4.1",
+  "version": "0.5.1",
   "status": "In Build",
   "description": "Paste it, hear it. TTS Widget reads your text aloud with the phone's built-in speech engine — fast, offline, and with no key to set up. Its tiny home-screen widget opens a confirmation showing your clipboard's start; confirm and it speaks right away without opening the app. In the app, paste from the clipboard and shape the voice with speed and pitch sliders.",
   "platforms": [
@@ -4747,7 +4747,7 @@ window.CD_STORE_APPS = [
   "get_links": {
    "web_store": "store/app.html?app=ttswidget"
   },
-  "whats_new": "Migrated the family ThemeManager system onto the themes-module (recorded as version 0.6.1 under the house three-part scheme), APP SIDE ONLY.",
+  "whats_new": "Source-only 0.5.1 update: secure credential module 0.0.16 synchronized and notification/lock-screen content remains generic; tests and Android device verification pending.",
   "last_code_at": "2026-11-24T19:45:01Z",
   "price_model": null,
   "price": null,

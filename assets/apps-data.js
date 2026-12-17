@@ -644,7 +644,7 @@ window.CD_APPS = {
   "subcategories": [
    "finance"
   ],
-  "version": "0.4.5",
+  "version": "0.4.6",
   "webStore": "apps/cash-portfolio.html",
   "webVersion": true
  },
@@ -2533,7 +2533,7 @@ window.CD_APPS = {
   "slug": "poded-pro",
   "status": "In Development",
   "subcategories": ["audio", "accessories"],
-  "version": "0.6.3",
+  "version": "0.6.4",
   "webStore": "apps/podedpro.html",
   "webVersion": false
  },
@@ -3251,7 +3251,7 @@ window.CD_APPS = {
   "slug": "tts-widget",
   "status": "In Build",
   "subcategories": [],
-  "version": "0.5.0",
+  "version": "0.5.1",
   "webStore": "apps/tts-widget.html",
   "webVersion": false
  },
