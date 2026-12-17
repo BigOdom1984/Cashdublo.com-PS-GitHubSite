@@ -1,24 +1,24 @@
 {
- "slug": "poded-pro",
- "name": null,
- "category": "app",
- "status": "Production",
- "version": null,
- "platforms": [
-  "android"
- ],
- "companion": false,
- "companionFor": null,
- "icon": null,
- "frontEnd": null,
- "card": {
-  "description": "Android gives AirPods no home — PodEdPro builds them one, honestly. It listens for the public Bluetooth signal and shows earbud and case battery, charging, in-ear, and lid state with no setup, and on phones that allow it opens the deep channel for exact battery and noise-control switching. It now works with other makers' earbuds too, and every number carries the tier of how it was known.",
-  "categoryLabel": "app",
-  "rating": null,
-  "priceLabel": null
- },
- "detailPage": null,
- "sections": [],
- "screens": [],
- "storePage": "store/app.html?app=poded-pro"
+  "slug": "poded-pro",
+  "name": "PodEdPro for Android",
+  "category": "app",
+  "status": "In Development",
+  "version": "0.5.9",
+  "platforms": [
+    "Android"
+  ],
+  "companion": false,
+  "companionFor": null,
+  "icon": "img/icon-podedpro.png",
+  "frontEnd": null,
+  "card": {
+    "description": "Native Android app for AirPods and supported Bluetooth earbuds. Shows public battery steps and reported states, uses exact AAP readings only when the deep channel responds, and records last-seen/loss events locally. Battery health scores, measured charging current, and on-demand case beeping are not claimed.",
+    "categoryLabel": "app",
+    "rating": null,
+    "priceLabel": null
+  },
+  "detailPage": "apps/podedpro.html",
+  "sections": [],
+  "screens": [],
+  "storePage": "store/app.html?app=poded-pro"
 }
