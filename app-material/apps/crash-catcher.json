@@ -31,5 +31,5 @@
     "../img/icon-crash-catcher.png"
   ],
   "storePage": "store/app.html?app=crash-catcher",
-  "description": "Android diagnostics with a local incident dashboard and unified timeline, source-frame tracing, and advisory repair/regression planning."
+  "description": "Android diagnostics with a local incident dashboard, unified timeline, privacy-limited fleet SDK coverage, source-frame tracing, and advisory repair/regression planning."
 }
