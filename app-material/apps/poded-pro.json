@@ -3,7 +3,7 @@
   "name": "PodEdPro for Android",
   "category": "app",
   "status": "In Development",
-  "version": "0.5.9",
+  "version": "0.6.0",
   "platforms": [
     "Android"
   ],
@@ -12,7 +12,7 @@
   "icon": "img/icon-podedpro.png",
   "frontEnd": null,
   "card": {
-    "description": "Native Android app for AirPods and supported Bluetooth earbuds. Shows public battery steps and reported states, uses exact AAP readings only when the deep channel responds, and records last-seen/loss events locally. Battery health scores, measured charging current, and on-demand case beeping are not claimed.",
+    "description": "Native Android app that scans nearby BLE and classic Bluetooth devices, lets you select and pair supported earbuds through Android's secure system pairing prompt, monitors the battery/status data each accessory exposes, and checks Apple Support plus MacRumors and 9to5Mac for firmware-release reports. It can notify about public release reports and compare known versions; Android cannot install AirPods firmware or guarantee the instant a staged rollout reaches a specific device. Spatial-audio reporting is limited to Android's system spatializer, not Apple's Personalized Spatial Audio. Battery-health scores, measured charging current, and on-demand case beeping are not available.",
     "categoryLabel": "app",
     "rating": null,
     "priceLabel": null
