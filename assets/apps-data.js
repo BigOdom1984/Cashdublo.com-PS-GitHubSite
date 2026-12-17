@@ -2520,6 +2520,23 @@ window.CD_APPS = {
   "webStore": "apps/player.html",
   "webVersion": false
  },
+ "poded-pro": {
+  "category": "app",
+  "companion": false,
+  "companionFor": null,
+  "families": ["Apple"],
+  "frontEnd": null,
+  "group": "podedpro-android",
+  "langBuilds": [],
+  "name": "PodEdPro for Android",
+  "platforms": ["Android"],
+  "slug": "poded-pro",
+  "status": "In Development",
+  "subcategories": ["audio", "accessories"],
+  "version": "0.5.9",
+  "webStore": "apps/podedpro.html",
+  "webVersion": false
+ },
  "podedpro": {
   "category": "app",
   "companion": false,
@@ -2533,12 +2550,12 @@ window.CD_APPS = {
   },
   "group": "podedpro",
   "langBuilds": [],
-  "name": "Podedpro Ios",
+  "name": "PodEdPro for iOS",
   "platforms": [
    "iOS"
   ],
   "slug": "podedpro",
-  "status": "In Build",
+  "status": "Paused",
   "subcategories": [],
   "version": "0.2.0",
   "webStore": "apps/podedpro.html",
