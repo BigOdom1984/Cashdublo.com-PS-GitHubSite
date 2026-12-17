@@ -3,7 +3,7 @@
   "name": "Crash Catcher",
   "category": "Development Only",
   "status": "In Build",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "platforms": [
     "Android"
   ],
@@ -15,7 +15,7 @@
     "url": "front-ends/preview-crash-catcher.html"
   },
   "card": {
-    "description": "When an app will not run, catch the exact error instead of guessing. Crash Catcher pairs with your phone's own Wireless Debugging — no root, no computer — watches a chosen app start, streams its error output live, and reads the crash buffer. Each failure is saved as one local incident file on the phone, ready to diagnose and fix. Its read-only project audit also checks source and configuration for likely secrets, incomplete code, risky permissions, cleartext traffic, dependency drift, and missing automation indicators.",
+    "description": "When an app will not run, catch the exact error instead of guessing. Crash Catcher pairs with your phone's own Wireless Debugging — no root, no computer — watches a chosen app start, streams its error output live, and reads the crash buffer. Each failure is saved as one local incident file on the phone, ready to diagnose and fix. Its read-only project audit also checks source and configuration for likely secrets, incomplete code, risky permissions, cleartext traffic, dependency drift, and missing automation indicators. The diagnostics screen now opens with a read-only local overview of saved incidents and Android-reported Crash Catcher process exits.",
     "categoryLabel": "tool",
     "rating": null,
     "priceLabel": null
@@ -31,5 +31,5 @@
     "../img/icon-crash-catcher.png"
   ],
   "storePage": "store/app.html?app=crash-catcher",
-  "description": "Android diagnostics with local incident capture, source-frame tracing, and advisory repair/regression planning."
+  "description": "Android diagnostics with a local incident dashboard, source-frame tracing, and advisory repair/regression planning."
 }
