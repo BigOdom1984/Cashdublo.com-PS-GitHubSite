@@ -3,7 +3,7 @@
   "name": "Crash Catcher",
   "category": "Development Only",
   "status": "In Build",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "platforms": [
     "Android"
   ],
@@ -30,5 +30,6 @@
   "screens": [
     "../img/icon-crash-catcher.png"
   ],
-  "storePage": "store/app.html?app=crash-catcher"
+  "storePage": "store/app.html?app=crash-catcher",
+  "description": "Android diagnostics with local incident capture, source-frame tracing, and advisory repair/regression planning."
 }
