@@ -2,8 +2,8 @@
   "slug": "crash-catcher",
   "name": "Crash Catcher",
   "category": "Development Only",
-  "status": "In Build",
-  "version": "0.6.3",
+  "status": "In Development",
+  "version": "0.6.5",
   "platforms": [
     "Android"
   ],
@@ -15,7 +15,7 @@
     "url": "front-ends/preview-crash-catcher.html"
   },
   "card": {
-    "description": "When an app will not run, catch the exact error instead of guessing. Crash Catcher pairs with your phone's own Wireless Debugging — no root, no computer — watches a chosen app start, streams its error output live, and reads the crash buffer. Each failure is saved as one local incident file on the phone, ready to diagnose and fix. Its read-only project audit also checks source and configuration for likely secrets, incomplete code, risky permissions, cleartext traffic, dependency drift, and missing automation indicators. The diagnostics screen now opens with a read-only local overview of saved incidents and Android-reported Crash Catcher process exits. The diagnostics screen includes a chronological local timeline and a fleet coverage panel for visible SDK-integrated CashDublo apps. It reads only app/SDK versions, initialization state, bounded event count and last diagnostic-event time through a signature-protected provider; private logs and stack traces remain inaccessible.",
+    "description": "When an app will not run, catch the exact error instead of guessing. Crash Catcher pairs with your phone's own Wireless Debugging — no root, no computer — watches a chosen app start, streams its error output live, and reads the crash buffer. Each failure is saved as one local incident file on the phone, ready to diagnose and fix. Its read-only project audit also checks source and configuration for likely secrets, incomplete code, risky permissions, cleartext traffic, dependency drift, and missing automation indicators. The diagnostics screen now opens with a read-only local overview of saved incidents and Android-reported Crash Catcher process exits. The diagnostics screen includes a chronological local timeline and a fleet coverage panel for visible SDK-integrated CashDublo apps. It reads only app/SDK versions, initialization state, bounded event count and last diagnostic-event time through a signature-protected provider; private logs and stack traces remain inaccessible. The sweep picker uses app search instead of a redundant CashDublo-only filter, supports selecting all matching results, and preserves scroll while selecting. Incident ZIPs can be shared to ChatGPT, Muse, or another compatible installed app.",
     "categoryLabel": "tool",
     "rating": null,
     "priceLabel": null
