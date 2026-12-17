@@ -3,7 +3,7 @@
  "name": "Darkweb Surfer",
  "category": "app",
  "status": "In Build",
- "version": "0.1.0",
+ "version": "0.1.2",
  "platforms": [
   "Android"
  ],
@@ -15,7 +15,7 @@
   "url": "front-ends/preview-darkweb-surfer.html"
  },
  "card": {
-  "description": "Browse .onion sites with a guide at your side. Darkweb Surfer is an AI-assisted Tor browser that opens hidden sites in its own browser, keeps a local directory of hidden sites on the device, and forwards the latest bookmarks and directory list from the CashDublo server. Its AI helper can see the screen only while switched on and runs searches in the open, on screen.",
+  "description": "Android browser prototype with a native, on-device Tor service and an optional AI research panel. Browser access is gated until WebView confirms the Tor HTTP proxy is active; if Tor drops, browsing is blocked. A local onion directory, bookmarks, server sync, persistent history and autonomous browsing are not implemented. This is not Tor Browser or a system-wide VPN; WebView anti-fingerprinting and real-device leak behavior remain unverified.",
   "categoryLabel": "app",
   "rating": null,
   "priceLabel": null
