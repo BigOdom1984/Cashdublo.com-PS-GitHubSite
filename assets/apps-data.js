@@ -1217,11 +1217,11 @@ window.CD_APPS = {
    "Android"
   ],
   "slug": "crash-catcher",
-  "status": "In Build",
+  "status": "In Development",
   "subcategories": [
    "testing"
   ],
-  "version": "0.4.8",
+  "version": "0.6.5",
   "webStore": "apps/crash-catcher.html",
   "webVersion": false
  },
