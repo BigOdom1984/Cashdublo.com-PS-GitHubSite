@@ -910,7 +910,7 @@ window.CD_STORE_APPS = [
    "web_store": "store/app.html?app=cash-portfolio"
   },
   "whats_new": "Source-only 0.4.6 update: hardened protected credential storage and conflict-preserving legacy migration. Verification pending; not a released build.",
-  "last_code_at": "2026-11-24T09:51:28Z",
+  "last_code_at": "2026-12-18T00:00:00Z",
   "price_model": null,
   "price": null,
   "trial_length": null,
@@ -3721,7 +3721,7 @@ window.CD_STORE_APPS = [
    "web_store": "store/app.html?app=poded-pro"
   },
   "whats_new": null,
-  "last_code_at": "2026-11-24T13:31:42Z",
+  "last_code_at": "2026-12-18T00:00:00Z",
   "price_model": null,
   "price": null,
   "trial_length": null,
@@ -4748,7 +4748,7 @@ window.CD_STORE_APPS = [
    "web_store": "store/app.html?app=ttswidget"
   },
   "whats_new": "Source-only 0.5.1 update: secure credential module 0.0.16 synchronized and notification/lock-screen content remains generic; tests and Android device verification pending.",
-  "last_code_at": "2026-11-24T19:45:01Z",
+  "last_code_at": "2026-12-18T00:00:00Z",
   "price_model": null,
   "price": null,
   "trial_length": null,
