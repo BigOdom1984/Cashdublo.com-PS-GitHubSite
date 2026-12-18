@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="description" content="Privacy notice for the Darkweb Surfer Android browser by CashDublo.">
+<meta name="theme-color" content="#111111">
+<title>Darkweb Surfer Privacy Notice — CashDublo</title>
+<style>
+:root{color-scheme:dark;--bg:#111;--panel:#1b1b1b;--text:#f4efdf;--muted:#c3baa5;--gold:#d4af37;--line:#39352b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+header,main,footer{width:min(860px,calc(100% - 32px));margin:auto}
+header{padding:28px 0 12px}
+header a, a{color:var(--gold)}
+main{padding:22px 24px 32px;background:var(--panel);border:1px solid var(--line);border-radius:16px}
+h1,h2{line-height:1.2}
+h1{font-size:clamp(1.9rem,5vw,2.7rem);margin-top:0}
+h2{font-size:1.25rem;margin-top:2rem;color:var(--gold)}
+p,li{color:var(--muted)}
+.dated{font-size:.9rem}
+footer{padding:24px 0 42px}
+</style>
+</head>
+<body>
+<header><a href="privacy.html">CashDublo Privacy</a></header>
+<main>
+<h1>Darkweb Surfer — App Privacy Notice</h1>
+<p class="dated">Last updated: December 19, 2026 · Applies to the Android development build 0.1.12.</p>
+<p>This notice describes the current Darkweb Surfer Android app. It supplements the general CashDublo privacy notice. The app is a Tor-routed browser; it does not host websites or marketplace content.</p>
+
+<h2>Information kept on your device</h2>
+<p>The app's local library uses encrypted storage for bookmarks, browsing history, the local onion directory, and saved tab URLs and titles. The browser does not save cookies, page cache, DOM storage, form contents, or WebView back/forward stacks as part of its session restore. Your AI provider API key is held in app memory for the current app session and is not written to the app's saved library.</p>
+
+<h2>Tor browsing and search</h2>
+<p>When Tor is connected, browser page requests and the app's built-in web research requests are routed through the app's local Tor connection. Search terms are sent to the search service used by the app through Tor. Tor changes the network path; it does not make information you submit to a website anonymous, and it does not prevent a destination website from retaining information you provide there.</p>
+
+<h2>AI page and screen analysis</h2>
+<p>AI features use an AI provider endpoint and API key that you enter. When you approve a page-analysis request, the app sends your question and extracted page text and links to that provider through Tor. The provider handles that information under its own privacy policy and retention rules.</p>
+<p>On Android, screen awareness is off by default. Turning it on opens Android's system screen-sharing consent flow for each new session. Android lets you choose whether to share this app or the whole display. Choose this app to limit the capture scope. While active, the app captures downscaled screen frames into temporary memory and shows an in-app watching indicator and a foreground-service notification with a Stop action. Frames are not written to local files and are not sent to an AI provider automatically.</p>
+<p>A screen frame is sent to your configured AI provider only when you select screen analysis, check the separate in-app approval, and submit your question. The frame and question travel through Tor. The selected provider may retain or process submitted images under its own terms. Avoid sharing screens that contain passwords, payment information, private messages, recovery codes, or other sensitive material. Stop capture from the app, the foreground notification, or Android's screen-sharing controls. Captured frames are cleared from app memory when capture stops or the native module is destroyed.</p>
+<p>Screen awareness is currently an Android feature. It is not implemented on iOS.</p>
+
+<h2>Permissions</h2>
+<p>The app uses internet access for Tor connectivity and declares Android foreground-service permissions for the user-consented screen-capture session. Android's screen-sharing system dialog is required before each capture session. The app does not use screen capture as a background monitoring feature without that system consent.</p>
+
+<h2>Information sent to CashDublo</h2>
+<p>The current Darkweb Surfer source does not implement CashDublo directory synchronization or a Darkweb Surfer-specific update check-in. Do not assume that future versions have the same data practices; this notice must be updated before any such feature is released.</p>
+
+<h2>Retention and choices</h2>
+<p>Local library records remain on your device until you clear them or uninstall the app. Screen frames are temporary in-memory data and are cleared when capture ends. AI requests are sent only after your approval, but the external provider may retain submitted data according to its own policy. You can stop screen awareness at any time using the in-app Stop control or Android's system controls.</p>
+
+<h2>Contact</h2>
+<p>For privacy questions, contact <a href="mailto:cash.dublo@gmail.com">cash.dublo@gmail.com</a>.</p>
+<p>This notice describes the current development source and is not a statement that the app is approved for release. Store disclosures and the published policy must be rechecked against the final built app and all enabled integrations before submission.</p>
+</main>
+<footer><a href="privacy.html">Read the general CashDublo privacy notice</a></footer>
+</body>
+</html>
